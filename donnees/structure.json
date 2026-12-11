@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "311 Films",
+  "url": "https://311films-maquette.vercel.app/",
+  "email": "jean@311films.com",
+  "telephone": "+33662198835",
+  "address": { "@type": "PostalAddress", "streetAddress": "3 place Jules-Ferry", "postalCode": "92120", "addressLocality": "Montrouge", "addressCountry": "FR" },
+  "sameAs": ["https://www.instagram.com/311_films/"],
+  "founder": { "@type": "Person", "name": "Jean Klotz", "jobTitle": "Producteur créatif" },
+  "description": { "fr": "Société de production audiovisuelle : publicités TV, films digitaux, formats verticaux, photo et print, de la conception à la post-production." }
+}

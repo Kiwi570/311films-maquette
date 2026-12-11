@@ -1,0 +1,4917 @@
+{
+  "logo-311": {
+    "nom": "logo-311",
+    "source": "recu/logo/logo-311-blanc.png",
+    "role": "logo",
+    "alt": "311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "c4f7d432998457c2",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-311-240.webp",
+      "logo-311-480.webp"
+    ],
+    "poids": {
+      "logo-311-240.webp": 4604,
+      "logo-311-480.webp": 11550
+    },
+    "media": "c.media({ nom: 'logo-311', alt: \"311 Films\", sizes: '240px' })"
+  },
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/site/311films-recu/tv-digital-10.png",
+    "role": "ouverture",
+    "alt": "Un joueur en maillot lève les yeux dans une salle de sport vide : plan d'un film produit par 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f110ee16bcf92148",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 27%"
+    },
+    "cadrage": "53% 27%",
+    "sujet": {
+      "x": 32.1,
+      "y": 0,
+      "l": 42.1,
+      "h": 79.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1924,
+      "height": 1082,
+      "source": [
+        1990,
+        1082
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "accueil-ouverture-640.webp",
+      "accueil-ouverture-1280.webp",
+      "accueil-ouverture-1920.webp",
+      "accueil-ouverture-mobile-640.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-640.webp": 15378,
+      "accueil-ouverture-1280.webp": 32662,
+      "accueil-ouverture-1920.webp": 53546,
+      "accueil-ouverture-mobile-640.webp": 23522
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Un joueur en maillot lève les yeux dans une salle de sport vide : plan d'un film produit par 311 Films\", cadrage: '53% 27%', cadrageMobile: '50% 27%', sizes: '100vw', priorite: true })"
+  },
+  "real-tv-1": {
+    "nom": "real-tv-1",
+    "source": "recu/site/311films-recu/tv-digital.jpg",
+    "role": "galerie",
+    "alt": "Cinq jeunes sautent de joie sur une pelouse au pied d'un immeuble",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a3b1fd78daee9827",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 44.2,
+      "y": 29.2,
+      "l": 13.3,
+      "h": 69.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 143,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-1-480.webp",
+      "real-tv-1-960.webp",
+      "real-tv-1-1600.webp"
+    ],
+    "poids": {
+      "real-tv-1-480.webp": 25858,
+      "real-tv-1-960.webp": 87536,
+      "real-tv-1-1600.webp": 190330
+    },
+    "media": "c.media({ nom: 'real-tv-1', alt: \"Cinq jeunes sautent de joie sur une pelouse au pied d'un immeuble\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-2": {
+    "nom": "real-tv-2",
+    "source": "recu/site/311films-recu/tv-digital-2.png",
+    "role": "galerie",
+    "alt": "Un plongeur et des confettis de couleur dans le ciel au-dessus d'une façade d'église",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2adac7af65115237",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 58%",
+    "sujet": {
+      "x": 6.4,
+      "y": 43.7,
+      "l": 46.9,
+      "h": 52.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 11,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1136
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-2-480.webp",
+      "real-tv-2-960.webp",
+      "real-tv-2-1600.webp"
+    ],
+    "poids": {
+      "real-tv-2-480.webp": 17308,
+      "real-tv-2-960.webp": 43536,
+      "real-tv-2-1600.webp": 77208
+    },
+    "media": "c.media({ nom: 'real-tv-2', alt: \"Un plongeur et des confettis de couleur dans le ciel au-dessus d'une façade d'église\", cadrage: '42% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-3": {
+    "nom": "real-tv-3",
+    "source": "recu/site/311films-recu/tv-digital-3.png",
+    "role": "galerie",
+    "alt": "Un groupe de jeunes serré devant l'objectif, campagne « L'appli 100 % bons plans »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cf1ff4e510372eb7",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 51%",
+    "sujet": {
+      "x": 63.5,
+      "y": 34.9,
+      "l": 36,
+      "h": 64.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 4,
+      "top": 0,
+      "width": 1996,
+      "height": 1123,
+      "source": [
+        2000,
+        1123
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-3-480.webp",
+      "real-tv-3-960.webp",
+      "real-tv-3-1600.webp"
+    ],
+    "poids": {
+      "real-tv-3-480.webp": 20164,
+      "real-tv-3-960.webp": 48488,
+      "real-tv-3-1600.webp": 85798
+    },
+    "media": "c.media({ nom: 'real-tv-3', alt: \"Un groupe de jeunes serré devant l'objectif, campagne « L'appli 100 % bons plans »\", cadrage: '57% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-5": {
+    "nom": "real-tv-5",
+    "source": "recu/site/311films-recu/tv-digital-5.jpg",
+    "role": "galerie",
+    "alt": "Une femme devant un écran de portrait animé dans un espace Snapchat",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a37d1242bb4c4802",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 55%",
+    "sujet": {
+      "x": 47.1,
+      "y": 37,
+      "l": 26.4,
+      "h": 62.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1982,
+      "height": 1115,
+      "source": [
+        2000,
+        1115
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-5-480.webp",
+      "real-tv-5-960.webp",
+      "real-tv-5-1600.webp"
+    ],
+    "poids": {
+      "real-tv-5-480.webp": 7728,
+      "real-tv-5-960.webp": 17944,
+      "real-tv-5-1600.webp": 33746
+    },
+    "media": "c.media({ nom: 'real-tv-5', alt: \"Une femme devant un écran de portrait animé dans un espace Snapchat\", cadrage: '49% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-6": {
+    "nom": "real-tv-6",
+    "source": "recu/site/311films-recu/tv-digital-6.jpg",
+    "role": "galerie",
+    "alt": "Vue du dessus d'une cour d'école couverte de dessins à la craie, des enfants courent",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "da8651fe21b17f4a",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "54% 38%",
+    "sujet": {
+      "x": 29.1,
+      "y": 19.1,
+      "l": 49.8,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 52,
+      "top": 0,
+      "width": 1948,
+      "height": 1096,
+      "source": [
+        2000,
+        1096
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-6-480.webp",
+      "real-tv-6-960.webp",
+      "real-tv-6-1600.webp"
+    ],
+    "poids": {
+      "real-tv-6-480.webp": 12736,
+      "real-tv-6-960.webp": 33420,
+      "real-tv-6-1600.webp": 68090
+    },
+    "media": "c.media({ nom: 'real-tv-6', alt: \"Vue du dessus d'une cour d'école couverte de dessins à la craie, des enfants courent\", cadrage: '54% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-7": {
+    "nom": "real-tv-7",
+    "source": "recu/site/311films-recu/tv-digital-7.jpg",
+    "role": "galerie",
+    "alt": "Un homme barbu lève les yeux, lumière douce de fin de journée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4028d59c9ddabdd8",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "68% 32%",
+    "sujet": {
+      "x": 51.2,
+      "y": 0,
+      "l": 33.8,
+      "h": 64.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 46,
+      "top": 0,
+      "width": 1954,
+      "height": 1099,
+      "source": [
+        2000,
+        1099
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-7-480.webp",
+      "real-tv-7-960.webp",
+      "real-tv-7-1600.webp"
+    ],
+    "poids": {
+      "real-tv-7-480.webp": 4754,
+      "real-tv-7-960.webp": 11942,
+      "real-tv-7-1600.webp": 23844
+    },
+    "media": "c.media({ nom: 'real-tv-7', alt: \"Un homme barbu lève les yeux, lumière douce de fin de journée\", cadrage: '68% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-8": {
+    "nom": "real-tv-8",
+    "source": "recu/site/311films-recu/tv-digital-8.jpg",
+    "role": "galerie",
+    "alt": "Deux visages de femmes montés côte à côte, l'une en tenue de sport",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "2ee8eb5336815c3e",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 26.3,
+      "y": 0,
+      "l": 47.6,
+      "h": 90.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 10,
+      "top": 0,
+      "width": 1940,
+      "height": 1091,
+      "source": [
+        2000,
+        1091
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-8-480.webp",
+      "real-tv-8-960.webp",
+      "real-tv-8-1600.webp"
+    ],
+    "poids": {
+      "real-tv-8-480.webp": 7462,
+      "real-tv-8-960.webp": 17320,
+      "real-tv-8-1600.webp": 32752
+    },
+    "media": "c.media({ nom: 'real-tv-8', alt: \"Deux visages de femmes montés côte à côte, l'une en tenue de sport\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-10": {
+    "nom": "real-tv-10",
+    "source": "recu/site/311films-recu/tv-digital-10.png",
+    "role": "galerie",
+    "alt": "Un joueur en maillot lève les yeux dans une salle de sport vide",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c89a229707a61be3",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 27%",
+    "sujet": {
+      "x": 29.3,
+      "y": 0,
+      "l": 42.1,
+      "h": 79.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 53,
+      "top": 0,
+      "width": 1924,
+      "height": 1082,
+      "source": [
+        1990,
+        1082
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-10-480.webp",
+      "real-tv-10-960.webp",
+      "real-tv-10-1600.webp"
+    ],
+    "poids": {
+      "real-tv-10-480.webp": 10516,
+      "real-tv-10-960.webp": 23914,
+      "real-tv-10-1600.webp": 42740
+    },
+    "media": "c.media({ nom: 'real-tv-10', alt: \"Un joueur en maillot lève les yeux dans une salle de sport vide\", cadrage: '50% 27%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-25": {
+    "nom": "real-tv-25",
+    "source": "recu/site/311films-recu/tv-digital-25.png",
+    "role": "galerie",
+    "alt": "Un SUV Citroën vert dont on retire la bâche sur un stand",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e0440bda7775b7f9",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "76% 53%",
+    "sujet": {
+      "x": 54.4,
+      "y": 29.9,
+      "l": 36.8,
+      "h": 43
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 42,
+      "width": 900,
+      "height": 506,
+      "source": [
+        900,
+        548
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600",
+      "900 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-tv-25-480.webp",
+      "real-tv-25-960.webp"
+    ],
+    "poids": {
+      "real-tv-25-480.webp": 15904,
+      "real-tv-25-960.webp": 36012
+    },
+    "media": "c.media({ nom: 'real-tv-25', alt: \"Un SUV Citroën vert dont on retire la bâche sur un stand\", cadrage: '76% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-14": {
+    "nom": "real-tv-14",
+    "source": "recu/site/311films-recu/tv-digital-14.jpg",
+    "role": "galerie",
+    "alt": "Campagne LABAZ : « T'es titulaire sur le banc et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bcbb47930a23ceb5",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 52%",
+    "sujet": {
+      "x": 38.9,
+      "y": 8.5,
+      "l": 42.7,
+      "h": 81.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-14-480.webp",
+      "real-tv-14-960.webp",
+      "real-tv-14-1600.webp"
+    ],
+    "poids": {
+      "real-tv-14-480.webp": 23116,
+      "real-tv-14-960.webp": 57556,
+      "real-tv-14-1600.webp": 103714
+    },
+    "media": "c.media({ nom: 'real-tv-14', alt: \"Campagne LABAZ : « T'es titulaire sur le banc et c'est OK »\", cadrage: '60% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-15": {
+    "nom": "real-tv-15",
+    "source": "recu/site/311films-recu/tv-digital-15.jpg",
+    "role": "galerie",
+    "alt": "Campagne LABAZ : « Tu dis j'arrive alors que t'es pas partie et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3664c6758fbd7a65",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 52%",
+    "sujet": {
+      "x": 22.3,
+      "y": 2.4,
+      "l": 49.5,
+      "h": 94
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-15-480.webp",
+      "real-tv-15-960.webp",
+      "real-tv-15-1600.webp"
+    ],
+    "poids": {
+      "real-tv-15-480.webp": 23690,
+      "real-tv-15-960.webp": 57464,
+      "real-tv-15-1600.webp": 103774
+    },
+    "media": "c.media({ nom: 'real-tv-15', alt: \"Campagne LABAZ : « Tu dis j'arrive alors que t'es pas partie et c'est OK »\", cadrage: '47% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-16": {
+    "nom": "real-tv-16",
+    "source": "recu/site/311films-recu/tv-digital-16.jpg",
+    "role": "galerie",
+    "alt": "Campagne LABAZ : « T'es plus en file d'attente qu'en concert et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1c398d4f779ad3eb",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 30.3,
+      "y": 13,
+      "l": 38.7,
+      "h": 73.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-16-480.webp",
+      "real-tv-16-960.webp",
+      "real-tv-16-1600.webp"
+    ],
+    "poids": {
+      "real-tv-16-480.webp": 24894,
+      "real-tv-16-960.webp": 58588,
+      "real-tv-16-1600.webp": 101608
+    },
+    "media": "c.media({ nom: 'real-tv-16', alt: \"Campagne LABAZ : « T'es plus en file d'attente qu'en concert et c'est OK »\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-17": {
+    "nom": "real-tv-17",
+    "source": "recu/site/311films-recu/tv-digital-17.jpg",
+    "role": "galerie",
+    "alt": "Campagne LABAZ : « Pour toi Voltaire c'est une station de métro et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aa4bd872c9f8a807",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 58%",
+    "sujet": {
+      "x": 40.5,
+      "y": 18.7,
+      "l": 39.2,
+      "h": 74.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-17-480.webp",
+      "real-tv-17-960.webp",
+      "real-tv-17-1600.webp"
+    ],
+    "poids": {
+      "real-tv-17-480.webp": 22346,
+      "real-tv-17-960.webp": 51708,
+      "real-tv-17-1600.webp": 91352
+    },
+    "media": "c.media({ nom: 'real-tv-17', alt: \"Campagne LABAZ : « Pour toi Voltaire c'est une station de métro et c'est OK »\", cadrage: '60% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "real-tv-9": {
+    "nom": "real-tv-9",
+    "source": "recu/site/311films-recu/tv-digital-9.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : des voitures empilées dans une tour lumineuse sur un stand",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3474172805068b9f",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 0.6,
+      "y": 4.8,
+      "l": 78.5,
+      "h": 87.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1124,
+      "height": 1998,
+      "source": [
+        1124,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-9-360.webp",
+      "real-tv-9-540.webp",
+      "real-tv-9-1080.webp"
+    ],
+    "poids": {
+      "real-tv-9-360.webp": 24132,
+      "real-tv-9-540.webp": 40294,
+      "real-tv-9-1080.webp": 86742
+    },
+    "media": "c.media({ nom: 'real-tv-9', alt: \"Citroën, format vertical : des voitures empilées dans une tour lumineuse sur un stand\", cadrage: '47% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-11": {
+    "nom": "real-tv-11",
+    "source": "recu/site/311films-recu/tv-digital-11.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un intérieur de voiture filmé de près",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "dd76d137c03156ef",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "38% 29%",
+    "sujet": {
+      "x": 17.6,
+      "y": 7.4,
+      "l": 39.7,
+      "h": 47.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1922
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-11-360.webp",
+      "real-tv-11-540.webp",
+      "real-tv-11-1080.webp"
+    ],
+    "poids": {
+      "real-tv-11-360.webp": 9544,
+      "real-tv-11-540.webp": 15226,
+      "real-tv-11-1080.webp": 37360
+    },
+    "media": "c.media({ nom: 'real-tv-11', alt: \"Citroën, format vertical : un intérieur de voiture filmé de près\", cadrage: '38% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-12": {
+    "nom": "real-tv-12",
+    "source": "recu/site/311films-recu/tv-digital-12.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : le coffre ouvert d'une voiture bleue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0676ab84a09320b8",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "42% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 37.2,
+      "l": 83.8,
+      "h": 62.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 2,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1922
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-12-360.webp",
+      "real-tv-12-540.webp",
+      "real-tv-12-1080.webp"
+    ],
+    "poids": {
+      "real-tv-12-360.webp": 15330,
+      "real-tv-12-540.webp": 24318,
+      "real-tv-12-1080.webp": 56706
+    },
+    "media": "c.media({ nom: 'real-tv-12', alt: \"Citroën, format vertical : le coffre ouvert d'une voiture bleue\", cadrage: '42% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-13": {
+    "nom": "real-tv-13",
+    "source": "recu/site/311films-recu/tv-digital-13.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un présentateur devant une voiture verte",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "718c94c2b0cfee56",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "48% 27%",
+    "sujet": {
+      "x": 26.9,
+      "y": 12.9,
+      "l": 42.9,
+      "h": 31.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1922
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-13-360.webp",
+      "real-tv-13-540.webp",
+      "real-tv-13-1080.webp"
+    ],
+    "poids": {
+      "real-tv-13-360.webp": 13692,
+      "real-tv-13-540.webp": 22064,
+      "real-tv-13-1080.webp": 49156
+    },
+    "media": "c.media({ nom: 'real-tv-13', alt: \"Citroën, format vertical : un présentateur devant une voiture verte\", cadrage: '48% 27%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-18": {
+    "nom": "real-tv-18",
+    "source": "recu/site/311films-recu/tv-digital-18.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : une voiture rouge sur un stand de salon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3da1c284058f85d8",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "48% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 44.1,
+      "l": 86.2,
+      "h": 42
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-18-360.webp",
+      "real-tv-18-540.webp",
+      "real-tv-18-1080.webp"
+    ],
+    "poids": {
+      "real-tv-18-360.webp": 24752,
+      "real-tv-18-540.webp": 43516,
+      "real-tv-18-1080.webp": 106918
+    },
+    "media": "c.media({ nom: 'real-tv-18', alt: \"Citroën, format vertical : une voiture rouge sur un stand de salon\", cadrage: '48% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-19": {
+    "nom": "real-tv-19",
+    "source": "recu/site/311films-recu/tv-digital-19.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un détail de carrosserie sous les projecteurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "266ec70d478331a1",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "55% 39%",
+    "sujet": {
+      "x": 32.4,
+      "y": 17.6,
+      "l": 50,
+      "h": 42.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-19-360.webp",
+      "real-tv-19-540.webp",
+      "real-tv-19-1080.webp"
+    ],
+    "poids": {
+      "real-tv-19-360.webp": 18132,
+      "real-tv-19-540.webp": 28676,
+      "real-tv-19-1080.webp": 64710
+    },
+    "media": "c.media({ nom: 'real-tv-19', alt: \"Citroën, format vertical : un détail de carrosserie sous les projecteurs\", cadrage: '55% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-20": {
+    "nom": "real-tv-20",
+    "source": "recu/site/311films-recu/tv-digital-20.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : une voiture vert foncé filmée de face",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4920e0c8860f3055",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "54% 52%",
+    "sujet": {
+      "x": 27.7,
+      "y": 31.6,
+      "l": 58,
+      "h": 28.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-20-360.webp",
+      "real-tv-20-540.webp",
+      "real-tv-20-1080.webp"
+    ],
+    "poids": {
+      "real-tv-20-360.webp": 20588,
+      "real-tv-20-540.webp": 34038,
+      "real-tv-20-1080.webp": 78426
+    },
+    "media": "c.media({ nom: 'real-tv-20', alt: \"Citroën, format vertical : une voiture vert foncé filmée de face\", cadrage: '54% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-21": {
+    "nom": "real-tv-21",
+    "source": "recu/site/311films-recu/tv-digital-21.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un présentateur au volant",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "59ad9dfc6bfa13d4",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "72% 14%",
+    "sujet": {
+      "x": 60.4,
+      "y": 6.7,
+      "l": 23.1,
+      "h": 17.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-21-360.webp",
+      "real-tv-21-540.webp",
+      "real-tv-21-1080.webp"
+    ],
+    "poids": {
+      "real-tv-21-360.webp": 14160,
+      "real-tv-21-540.webp": 22444,
+      "real-tv-21-1080.webp": 53952
+    },
+    "media": "c.media({ nom: 'real-tv-21', alt: \"Citroën, format vertical : un présentateur au volant\", cadrage: '72% 14%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-22": {
+    "nom": "real-tv-22",
+    "source": "recu/site/311films-recu/tv-digital-22.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un présentateur sur le stand",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19665ae61f6ad8d1",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "58% 29%",
+    "sujet": {
+      "x": 12.4,
+      "y": 11.7,
+      "l": 87.6,
+      "h": 39.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-22-360.webp",
+      "real-tv-22-540.webp",
+      "real-tv-22-1080.webp"
+    ],
+    "poids": {
+      "real-tv-22-360.webp": 19170,
+      "real-tv-22-540.webp": 31170,
+      "real-tv-22-1080.webp": 71636
+    },
+    "media": "c.media({ nom: 'real-tv-22', alt: \"Citroën, format vertical : un présentateur sur le stand\", cadrage: '58% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-23": {
+    "nom": "real-tv-23",
+    "source": "recu/site/311films-recu/tv-digital-23.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : un présentateur installé à l'arrière d'une voiture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "39904251c8aa82f4",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "66% 37%",
+    "sujet": {
+      "x": 47.4,
+      "y": 24.7,
+      "l": 38.1,
+      "h": 28.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-23-360.webp",
+      "real-tv-23-540.webp",
+      "real-tv-23-1080.webp"
+    ],
+    "poids": {
+      "real-tv-23-360.webp": 16538,
+      "real-tv-23-540.webp": 28412,
+      "real-tv-23-1080.webp": 68946
+    },
+    "media": "c.media({ nom: 'real-tv-23', alt: \"Citroën, format vertical : un présentateur installé à l'arrière d'une voiture\", cadrage: '66% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-tv-24": {
+    "nom": "real-tv-24",
+    "source": "recu/site/311films-recu/tv-digital-24.jpg",
+    "role": "galerie",
+    "alt": "Citroën, format vertical : une présentatrice sur le stand",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b5091e2515ef1e66",
+    "ratio": "9:16",
+    "largeurs": [
+      360,
+      540,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "46% 30%",
+    "sujet": {
+      "x": 12.9,
+      "y": 9,
+      "l": 66.9,
+      "h": 49.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1920,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-tv-24-360.webp",
+      "real-tv-24-540.webp",
+      "real-tv-24-1080.webp"
+    ],
+    "poids": {
+      "real-tv-24-360.webp": 21902,
+      "real-tv-24-540.webp": 36824,
+      "real-tv-24-1080.webp": 84038
+    },
+    "media": "c.media({ nom: 'real-tv-24', alt: \"Citroën, format vertical : une présentatrice sur le stand\", cadrage: '46% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "real-print-1": {
+    "nom": "real-print-1",
+    "source": "recu/site/311films-recu/photo-print.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « T'es plus en file d'attente qu'en concert et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6319efcb69e47d36",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "66% 43%",
+    "sujet": {
+      "x": 40.9,
+      "y": 29.9,
+      "l": 42.8,
+      "h": 46.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 14,
+      "top": 0,
+      "width": 1400,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-1-480.webp",
+      "real-print-1-800.webp",
+      "real-print-1-1400.webp"
+    ],
+    "poids": {
+      "real-print-1-480.webp": 47018,
+      "real-print-1-800.webp": 90720,
+      "real-print-1-1400.webp": 173466
+    },
+    "media": "c.media({ nom: 'real-print-1', alt: \"Affiche de la Région Île-de-France, « T'es plus en file d'attente qu'en concert et c'est OK »\", cadrage: '66% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-2": {
+    "nom": "real-print-2",
+    "source": "recu/site/311films-recu/photo-print-2.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « Tu dis j'arrive alors que t'es pas partie et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9caffef2d449a06c",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "57% 47%",
+    "sujet": {
+      "x": 50.2,
+      "y": 31.1,
+      "l": 27.9,
+      "h": 56.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 14,
+      "top": 0,
+      "width": 1400,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-2-480.webp",
+      "real-print-2-800.webp",
+      "real-print-2-1400.webp"
+    ],
+    "poids": {
+      "real-print-2-480.webp": 44140,
+      "real-print-2-800.webp": 83918,
+      "real-print-2-1400.webp": 161518
+    },
+    "media": "c.media({ nom: 'real-print-2', alt: \"Affiche de la Région Île-de-France, « Tu dis j'arrive alors que t'es pas partie et c'est OK »\", cadrage: '57% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-3": {
+    "nom": "real-print-3",
+    "source": "recu/site/311films-recu/photo-print-3.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « T'es titulaire sur le banc et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "07afea7fae2bd2f3",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "60% 44%",
+    "sujet": {
+      "x": 41.2,
+      "y": 31.3,
+      "l": 43,
+      "h": 46.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 14,
+      "top": 0,
+      "width": 1400,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-3-480.webp",
+      "real-print-3-800.webp",
+      "real-print-3-1400.webp"
+    ],
+    "poids": {
+      "real-print-3-480.webp": 50058,
+      "real-print-3-800.webp": 101532,
+      "real-print-3-1400.webp": 199314
+    },
+    "media": "c.media({ nom: 'real-print-3', alt: \"Affiche de la Région Île-de-France, « T'es titulaire sur le banc et c'est OK »\", cadrage: '60% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-4": {
+    "nom": "real-print-4",
+    "source": "recu/site/311films-recu/photo-print-4.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « Pour toi Voltaire c'est une station de métro et c'est OK »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e81af0ada4ee6649",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "60% 46%",
+    "sujet": {
+      "x": 45.2,
+      "y": 30.7,
+      "l": 26.5,
+      "h": 58.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 14,
+      "top": 0,
+      "width": 1400,
+      "height": 2000,
+      "source": [
+        1414,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-4-480.webp",
+      "real-print-4-800.webp",
+      "real-print-4-1400.webp"
+    ],
+    "poids": {
+      "real-print-4-480.webp": 50536,
+      "real-print-4-800.webp": 93994,
+      "real-print-4-1400.webp": 177592
+    },
+    "media": "c.media({ nom: 'real-print-4', alt: \"Affiche de la Région Île-de-France, « Pour toi Voltaire c'est une station de métro et c'est OK »\", cadrage: '60% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-5": {
+    "nom": "real-print-5",
+    "source": "recu/site/311films-recu/photo-print-5.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Karim, policier municipal : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eb86868aa800bd6c",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "61% 31%",
+    "sujet": {
+      "x": 44.7,
+      "y": 14.2,
+      "l": 26.8,
+      "h": 69.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-5-480.webp",
+      "real-print-5-960.webp",
+      "real-print-5-1600.webp"
+    ],
+    "poids": {
+      "real-print-5-480.webp": 16630,
+      "real-print-5-960.webp": 47168,
+      "real-print-5-1600.webp": 104404
+    },
+    "media": "c.media({ nom: 'real-print-5', alt: \"Affiche de la Région Île-de-France, Karim, policier municipal : « Ça change la vie »\", cadrage: '61% 31%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-6": {
+    "nom": "real-print-6",
+    "source": "recu/site/311films-recu/photo-print-6.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Sophie, infirmière : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e126e395d0178ac2",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "67% 30%",
+    "sujet": {
+      "x": 50.4,
+      "y": 12.8,
+      "l": 28.2,
+      "h": 71.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-6-480.webp",
+      "real-print-6-960.webp",
+      "real-print-6-1600.webp"
+    ],
+    "poids": {
+      "real-print-6-480.webp": 20778,
+      "real-print-6-960.webp": 58810,
+      "real-print-6-1600.webp": 111102
+    },
+    "media": "c.media({ nom: 'real-print-6', alt: \"Affiche de la Région Île-de-France, Sophie, infirmière : « Ça change la vie »\", cadrage: '67% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-7": {
+    "nom": "real-print-7",
+    "source": "recu/site/311films-recu/photo-print-7.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Agnès, agricultrice : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a76532aa7b722a4f",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "64% 29%",
+    "sujet": {
+      "x": 56.3,
+      "y": 13.6,
+      "l": 22.9,
+      "h": 64.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-7-480.webp",
+      "real-print-7-960.webp",
+      "real-print-7-1600.webp"
+    ],
+    "poids": {
+      "real-print-7-480.webp": 27448,
+      "real-print-7-960.webp": 83808,
+      "real-print-7-1600.webp": 163472
+    },
+    "media": "c.media({ nom: 'real-print-7', alt: \"Affiche de la Région Île-de-France, Agnès, agricultrice : « Ça change la vie »\", cadrage: '64% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-8": {
+    "nom": "real-print-8",
+    "source": "recu/site/311films-recu/photo-print-8.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Eliott, 16 ans : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a5b085c2872253bd",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 29%",
+    "sujet": {
+      "x": 48.4,
+      "y": 12.1,
+      "l": 18.5,
+      "h": 72.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-8-480.webp",
+      "real-print-8-960.webp",
+      "real-print-8-1600.webp"
+    ],
+    "poids": {
+      "real-print-8-480.webp": 19418,
+      "real-print-8-960.webp": 59176,
+      "real-print-8-1600.webp": 123878
+    },
+    "media": "c.media({ nom: 'real-print-8', alt: \"Affiche de la Région Île-de-France, Eliott, 16 ans : « Ça change la vie »\", cadrage: '60% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-9": {
+    "nom": "real-print-9",
+    "source": "recu/site/311films-recu/photo-print-9.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, France et Claude, retraités : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "968a4af57e933176",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "36% 54%",
+    "sujet": {
+      "x": 3.5,
+      "y": 46.3,
+      "l": 43,
+      "h": 28.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 14,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-9-480.webp",
+      "real-print-9-960.webp",
+      "real-print-9-1600.webp"
+    ],
+    "poids": {
+      "real-print-9-480.webp": 25748,
+      "real-print-9-960.webp": 87892,
+      "real-print-9-1600.webp": 192456
+    },
+    "media": "c.media({ nom: 'real-print-9', alt: \"Affiche de la Région Île-de-France, France et Claude, retraités : « Ça change la vie »\", cadrage: '36% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-10": {
+    "nom": "real-print-10",
+    "source": "recu/site/311films-recu/photo-print-10.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Inès, para-athlète : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "acb9e6a25021fad7",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "67% 25%",
+    "sujet": {
+      "x": 61.7,
+      "y": 17.4,
+      "l": 9.7,
+      "h": 18.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-10-480.webp",
+      "real-print-10-960.webp",
+      "real-print-10-1600.webp"
+    ],
+    "poids": {
+      "real-print-10-480.webp": 23638,
+      "real-print-10-960.webp": 83492,
+      "real-print-10-1600.webp": 191044
+    },
+    "media": "c.media({ nom: 'real-print-10', alt: \"Affiche de la Région Île-de-France, Inès, para-athlète : « Ça change la vie »\", cadrage: '67% 25%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-11": {
+    "nom": "real-print-11",
+    "source": "recu/site/311films-recu/photo-print-11.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Kylian, entrepreneur : « Ça change la vie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "899c76373867c29e",
+    "ratio": "10:7",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "64% 31%",
+    "sujet": {
+      "x": 49.8,
+      "y": 15.8,
+      "l": 22.9,
+      "h": 58.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1400,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-11-480.webp",
+      "real-print-11-960.webp",
+      "real-print-11-1600.webp"
+    ],
+    "poids": {
+      "real-print-11-480.webp": 26240,
+      "real-print-11-960.webp": 94788,
+      "real-print-11-1600.webp": 194190
+    },
+    "media": "c.media({ nom: 'real-print-11', alt: \"Affiche de la Région Île-de-France, Kylian, entrepreneur : « Ça change la vie »\", cadrage: '64% 31%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '10 / 7' })"
+  },
+  "real-print-12": {
+    "nom": "real-print-12",
+    "source": "recu/site/311films-recu/photo-print-12.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Matthieu, Laura et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "16ed7fa0d25b7142",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "42% 57%",
+    "sujet": {
+      "x": 20.3,
+      "y": 48,
+      "l": 42.9,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-12-480.webp",
+      "real-print-12-800.webp",
+      "real-print-12-1400.webp"
+    ],
+    "poids": {
+      "real-print-12-480.webp": 41320,
+      "real-print-12-800.webp": 88864,
+      "real-print-12-1400.webp": 170726
+    },
+    "media": "c.media({ nom: 'real-print-12', alt: \"Affiche de la Région Île-de-France, Pour Matthieu, Laura et les Jeux\", cadrage: '42% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-13": {
+    "nom": "real-print-13",
+    "source": "recu/site/311films-recu/photo-print-13.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Lou, Antoine, Williams, Inès, Damien et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3b0b8f80f93f29e2",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "49% 34%",
+    "sujet": {
+      "x": 26.5,
+      "y": 5.9,
+      "l": 50,
+      "h": 54.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-13-480.webp",
+      "real-print-13-800.webp",
+      "real-print-13-1400.webp"
+    ],
+    "poids": {
+      "real-print-13-480.webp": 41632,
+      "real-print-13-800.webp": 87808,
+      "real-print-13-1400.webp": 167948
+    },
+    "media": "c.media({ nom: 'real-print-13', alt: \"Affiche de la Région Île-de-France, Pour Lou, Antoine, Williams, Inès, Damien et les Jeux\", cadrage: '49% 34%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-14": {
+    "nom": "real-print-14",
+    "source": "recu/site/311films-recu/photo-print-14.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Caroline, Ulysse et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a0b5cefba3bc0198",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 45.5,
+      "y": 43,
+      "l": 20.7,
+      "h": 32
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-14-480.webp",
+      "real-print-14-800.webp",
+      "real-print-14-1400.webp"
+    ],
+    "poids": {
+      "real-print-14-480.webp": 41048,
+      "real-print-14-800.webp": 94058,
+      "real-print-14-1400.webp": 198648
+    },
+    "media": "c.media({ nom: 'real-print-14', alt: \"Affiche de la Région Île-de-France, Pour Caroline, Ulysse et les Jeux\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-15": {
+    "nom": "real-print-15",
+    "source": "recu/site/311films-recu/photo-print-15.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Dominique, Pierre-Louis et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3e72c7f14c0ab755",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 33.6,
+      "y": 41.4,
+      "l": 30.1,
+      "h": 34.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-15-480.webp",
+      "real-print-15-800.webp",
+      "real-print-15-1400.webp"
+    ],
+    "poids": {
+      "real-print-15-480.webp": 30618,
+      "real-print-15-800.webp": 59126,
+      "real-print-15-1400.webp": 111012
+    },
+    "media": "c.media({ nom: 'real-print-15', alt: \"Affiche de la Région Île-de-France, Pour Dominique, Pierre-Louis et les Jeux\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-16": {
+    "nom": "real-print-16",
+    "source": "recu/site/311films-recu/photo-print-16.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Mélanie, Mehdi et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cbbb8cbc83d9661f",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 38.1,
+      "y": 40.2,
+      "l": 27.4,
+      "h": 33.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-16-480.webp",
+      "real-print-16-800.webp",
+      "real-print-16-1400.webp"
+    ],
+    "poids": {
+      "real-print-16-480.webp": 36724,
+      "real-print-16-800.webp": 77092,
+      "real-print-16-1400.webp": 150160
+    },
+    "media": "c.media({ nom: 'real-print-16', alt: \"Affiche de la Région Île-de-France, Pour Mélanie, Mehdi et les Jeux\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-17": {
+    "nom": "real-print-17",
+    "source": "recu/site/311films-recu/photo-print-17.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Nicole, Sergei, Stella et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a4543efb70cad723",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "51% 54%",
+    "sujet": {
+      "x": 37.4,
+      "y": 42.8,
+      "l": 27.2,
+      "h": 36.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-17-480.webp",
+      "real-print-17-800.webp",
+      "real-print-17-1400.webp"
+    ],
+    "poids": {
+      "real-print-17-480.webp": 47634,
+      "real-print-17-800.webp": 102304,
+      "real-print-17-1400.webp": 198038
+    },
+    "media": "c.media({ nom: 'real-print-17', alt: \"Affiche de la Région Île-de-France, Pour Nicole, Sergei, Stella et les Jeux\", cadrage: '51% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-18": {
+    "nom": "real-print-18",
+    "source": "recu/site/311films-recu/photo-print-18.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Ibrahima et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d4a58b0645aa5167",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "49% 57%",
+    "sujet": {
+      "x": 41.2,
+      "y": 51.1,
+      "l": 20.8,
+      "h": 20.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-18-480.webp",
+      "real-print-18-800.webp",
+      "real-print-18-1400.webp"
+    ],
+    "poids": {
+      "real-print-18-480.webp": 34740,
+      "real-print-18-800.webp": 74424,
+      "real-print-18-1400.webp": 146522
+    },
+    "media": "c.media({ nom: 'real-print-18', alt: \"Affiche de la Région Île-de-France, Pour Ibrahima et les Jeux\", cadrage: '49% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-19": {
+    "nom": "real-print-19",
+    "source": "recu/site/311films-recu/photo-print-19.jpg",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, Pour Yann, Malka, Inès et les Jeux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "51ca2eecab5403e1",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "54% 53%",
+    "sujet": {
+      "x": 32.3,
+      "y": 41.5,
+      "l": 42.6,
+      "h": 38.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 1394,
+      "height": 1991,
+      "source": [
+        1394,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-19-480.webp",
+      "real-print-19-800.webp",
+      "real-print-19-1400.webp"
+    ],
+    "poids": {
+      "real-print-19-480.webp": 49090,
+      "real-print-19-800.webp": 112542,
+      "real-print-19-1400.webp": 234238
+    },
+    "media": "c.media({ nom: 'real-print-19', alt: \"Affiche de la Région Île-de-France, Pour Yann, Malka, Inès et les Jeux\", cadrage: '54% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-20": {
+    "nom": "real-print-20",
+    "source": "recu/site/311films-recu/photo-print-20.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand t'as 100 € pour t'acheter un vélo »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "244bff1d47ae95f3",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 25%",
+    "sujet": {
+      "x": 38,
+      "y": 5.8,
+      "l": 31.8,
+      "h": 72.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1596,
+      "height": 1197,
+      "source": [
+        1596,
+        1212
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-20-480.webp",
+      "real-print-20-960.webp",
+      "real-print-20-1600.webp"
+    ],
+    "poids": {
+      "real-print-20-480.webp": 36122,
+      "real-print-20-960.webp": 97304,
+      "real-print-20-1600.webp": 187848
+    },
+    "media": "c.media({ nom: 'real-print-20', alt: \"Affiche de la Région Île-de-France, LABAZ : « Quand t'as 100 € pour t'acheter un vélo »\", cadrage: '46% 25%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "real-print-21": {
+    "nom": "real-print-21",
+    "source": "recu/site/311films-recu/photo-print-21.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu ne rates aucun bon plan de ta Région »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "912efe267d1f16ba",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 40%",
+    "sujet": {
+      "x": 4.4,
+      "y": 11.9,
+      "l": 30.6,
+      "h": 75.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1596,
+      "height": 1197,
+      "source": [
+        1596,
+        1210
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-21-480.webp",
+      "real-print-21-960.webp",
+      "real-print-21-1600.webp"
+    ],
+    "poids": {
+      "real-print-21-480.webp": 35866,
+      "real-print-21-960.webp": 100568,
+      "real-print-21-1600.webp": 203118
+    },
+    "media": "c.media({ nom: 'real-print-21', alt: \"Affiche de la Région Île-de-France, LABAZ : « Quand tu ne rates aucun bon plan de ta Région »\", cadrage: '47% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "real-print-22": {
+    "nom": "real-print-22",
+    "source": "recu/site/311films-recu/photo-print-22.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu as le talent et LABAZ »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d44a94400bdad9a9",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "31% 36%",
+    "sujet": {
+      "x": 17.4,
+      "y": 16.1,
+      "l": 42.6,
+      "h": 64.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1024,
+      "height": 1463,
+      "source": [
+        1024,
+        1512
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,37 fois (source de 1024 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-print-22-480.webp",
+      "real-print-22-800.webp",
+      "real-print-22-1400.webp"
+    ],
+    "poids": {
+      "real-print-22-480.webp": 37710,
+      "real-print-22-800.webp": 73640,
+      "real-print-22-1400.webp": 140860
+    },
+    "media": "c.media({ nom: 'real-print-22', alt: \"Affiche de la Région Île-de-France, LABAZ : « Quand tu as le talent et LABAZ »\", cadrage: '31% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-23": {
+    "nom": "real-print-23",
+    "source": "recu/site/311films-recu/photo-print-23.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu payes juste le pop-corn »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1a1ccae52a605677",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "52% 47%",
+    "sujet": {
+      "x": 21.8,
+      "y": 33.2,
+      "l": 35.3,
+      "h": 47.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1018,
+      "height": 1454,
+      "source": [
+        1018,
+        1512
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,38 fois (source de 1018 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-print-23-480.webp",
+      "real-print-23-800.webp",
+      "real-print-23-1400.webp"
+    ],
+    "poids": {
+      "real-print-23-480.webp": 37424,
+      "real-print-23-800.webp": 72876,
+      "real-print-23-1400.webp": 145550
+    },
+    "media": "c.media({ nom: 'real-print-23', alt: \"Affiche de la Région Île-de-France, LABAZ : « Quand tu payes juste le pop-corn »\", cadrage: '52% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-24": {
+    "nom": "real-print-24",
+    "source": "recu/site/311films-recu/photo-print-24.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « Maintenant c'est à vous » : le métro",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3bf89536bc7f493b",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "46% 60%",
+    "sujet": {
+      "x": 37.5,
+      "y": 51.4,
+      "l": 17.8,
+      "h": 29.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 40,
+      "width": 892,
+      "height": 1274,
+      "source": [
+        892,
+        1314
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1400"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-24-480.webp",
+      "real-print-24-800.webp"
+    ],
+    "poids": {
+      "real-print-24-480.webp": 38038,
+      "real-print-24-800.webp": 74186
+    },
+    "media": "c.media({ nom: 'real-print-24', alt: \"Affiche de la Région Île-de-France, « Maintenant c'est à vous » : le métro\", cadrage: '46% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "real-print-25": {
+    "nom": "real-print-25",
+    "source": "recu/site/311films-recu/photo-print-25.png",
+    "role": "galerie",
+    "alt": "Affiche de la Région Île-de-France, « Maintenant c'est à vous » : un groupe d'amis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "217aa444fa341a8a",
+    "ratio": "7:10",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "53% 53%",
+    "sujet": {
+      "x": 25.2,
+      "y": 39.5,
+      "l": 55.8,
+      "h": 42.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 38,
+      "width": 892,
+      "height": 1274,
+      "source": [
+        892,
+        1312
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1400"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-print-25-480.webp",
+      "real-print-25-800.webp"
+    ],
+    "poids": {
+      "real-print-25-480.webp": 63976,
+      "real-print-25-800.webp": 146350
+    },
+    "media": "c.media({ nom: 'real-print-25', alt: \"Affiche de la Région Île-de-France, « Maintenant c'est à vous » : un groupe d'amis\", cadrage: '53% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '7 / 10' })"
+  },
+  "grok/savoir-faire-plateau": {
+    "nom": "grok/savoir-faire-plateau",
+    "source": "recu/grok/savoir-faire-plateau.jpg",
+    "role": "ouverture",
+    "alt": "Un plateau de tournage la nuit : caméra sur travelling, lumières et fumée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "14391aeee0dfdff0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 37%"
+    },
+    "cadrage": "70% 38%",
+    "sujet": {
+      "x": 56.3,
+      "y": 22.2,
+      "l": 21.9,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.97,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/savoir-faire-plateau-640.webp",
+      "grok/savoir-faire-plateau-1280.webp",
+      "grok/savoir-faire-plateau-1920.webp",
+      "grok/savoir-faire-plateau-mobile-640.webp",
+      "grok/savoir-faire-plateau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/savoir-faire-plateau-640.webp": 9754,
+      "grok/savoir-faire-plateau-1280.webp": 25374,
+      "grok/savoir-faire-plateau-1920.webp": 41380,
+      "grok/savoir-faire-plateau-mobile-640.webp": 29112,
+      "grok/savoir-faire-plateau-mobile-1080.webp": 62494
+    },
+    "media": "c.media({ nom: 'grok/savoir-faire-plateau', alt: \"Un plateau de tournage la nuit : caméra sur travelling, lumières et fumée\", cadrage: '70% 38%', cadrageMobile: '46% 37%', sizes: '100vw', priorite: true })"
+  },
+  "grok/creation": {
+    "nom": "grok/creation",
+    "source": "recu/grok/creation.jpg",
+    "role": "carte-service",
+    "alt": "Un story-board au crayon épinglé au mur, un viseur de réalisateur sur la table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "17f14e72733dc515",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "36% 72%",
+    "sujet": {
+      "x": 12.5,
+      "y": 27.3,
+      "l": 46.9,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/creation-480.webp",
+      "grok/creation-640.webp",
+      "grok/creation-1168.webp"
+    ],
+    "poids": {
+      "grok/creation-480.webp": 10220,
+      "grok/creation-640.webp": 15458,
+      "grok/creation-1168.webp": 34444
+    },
+    "media": "c.media({ nom: 'grok/creation', alt: \"Un story-board au crayon épinglé au mur, un viseur de réalisateur sur la table\", cadrage: '36% 72%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/production": {
+    "nom": "grok/production",
+    "source": "recu/grok/production.jpg",
+    "role": "carte-service",
+    "alt": "Une caméra de cinéma en gros plan sur un plateau, bague de mise au point",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e58049a94c8d9268",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "80% 39%",
+    "sujet": {
+      "x": 46.9,
+      "y": 9.1,
+      "l": 46.9,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/production-480.webp",
+      "grok/production-640.webp",
+      "grok/production-1168.webp"
+    ],
+    "poids": {
+      "grok/production-480.webp": 10184,
+      "grok/production-640.webp": 14972,
+      "grok/production-1168.webp": 34916
+    },
+    "media": "c.media({ nom: 'grok/production', alt: \"Une caméra de cinéma en gros plan sur un plateau, bague de mise au point\", cadrage: '80% 39%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/post-production": {
+    "nom": "grok/post-production",
+    "source": "recu/grok/post-production.jpg",
+    "role": "carte-service",
+    "alt": "Une salle d'étalonnage : pupitre à trois boules et grands écrans",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "20c45d59096a8011",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 52%",
+    "sujet": {
+      "x": 21.9,
+      "y": 27.3,
+      "l": 71.9,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/post-production-480.webp",
+      "grok/post-production-640.webp",
+      "grok/post-production-1168.webp"
+    ],
+    "poids": {
+      "grok/post-production-480.webp": 7652,
+      "grok/post-production-640.webp": 11156,
+      "grok/post-production-1168.webp": 23936
+    },
+    "media": "c.media({ nom: 'grok/post-production', alt: \"Une salle d'étalonnage : pupitre à trois boules et grands écrans\", cadrage: '47% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/table-de-montage": {
+    "nom": "grok/table-de-montage",
+    "source": "recu/grok/table-de-montage.jpg",
+    "role": "ouverture",
+    "alt": "Une table de montage ancienne, bobines de pellicule 35 mm",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "70e6b221d6c4d01c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "68% 43%",
+    "sujet": {
+      "x": 53.1,
+      "y": 5.6,
+      "l": 31.3,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/table-de-montage-640.webp",
+      "grok/table-de-montage-1280.webp",
+      "grok/table-de-montage-1920.webp",
+      "grok/table-de-montage-mobile-640.webp",
+      "grok/table-de-montage-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/table-de-montage-640.webp": 17376,
+      "grok/table-de-montage-1280.webp": 53940,
+      "grok/table-de-montage-1920.webp": 90562,
+      "grok/table-de-montage-mobile-640.webp": 49126,
+      "grok/table-de-montage-mobile-1080.webp": 91958
+    },
+    "media": "c.media({ nom: 'grok/table-de-montage', alt: \"Une table de montage ancienne, bobines de pellicule 35 mm\", cadrage: '68% 43%', cadrageMobile: '50% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/contact": {
+    "nom": "grok/contact",
+    "source": "recu/grok/contact.jpg",
+    "role": "ouverture",
+    "alt": "Un clap vierge, un scénario et un café sur une table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2edcb0d686195019",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 32%"
+    },
+    "cadrage": "28% 32%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 37.5,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-640.webp",
+      "grok/contact-1280.webp",
+      "grok/contact-1920.webp",
+      "grok/contact-mobile-640.webp",
+      "grok/contact-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-640.webp": 17288,
+      "grok/contact-1280.webp": 62084,
+      "grok/contact-1920.webp": 109346,
+      "grok/contact-mobile-640.webp": 41118,
+      "grok/contact-mobile-1080.webp": 83648
+    },
+    "media": "c.media({ nom: 'grok/contact', alt: \"Un clap vierge, un scénario et un café sur une table\", cadrage: '28% 32%', cadrageMobile: '50% 32%', sizes: '100vw', priorite: true })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "404",
+    "alt": "Une chaise de réalisateur vide sous un projecteur",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d4b1420f1e1d4499",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "48% 58%",
+    "sujet": {
+      "x": 34.4,
+      "y": 0,
+      "l": 37.5,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-1600.webp",
+      "grok/404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 8462,
+      "grok/404-1280.webp": 27292,
+      "grok/404-1600.webp": 39202,
+      "grok/404-mobile-640.webp": 29276
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Une chaise de réalisateur vide sous un projecteur\", cadrage: '48% 58%', cadrageMobile: '50% 58%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "image-film-1": {
+    "nom": "image-film-1",
+    "source": "recu/images-films/image-1.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1bde78bf87eaae56",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "67% 36%",
+    "sujet": {
+      "x": 16.7,
+      "y": 0,
+      "l": 83.3,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1922
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-1-360.webp",
+      "image-film-1-600.webp"
+    ],
+    "poids": {
+      "image-film-1-360.webp": 4462,
+      "image-film-1-600.webp": 8274
+    },
+    "media": "c.media({ nom: 'image-film-1', alt: \"Image extraite d'un film de 311 Films\", cadrage: '67% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-2": {
+    "nom": "image-film-2",
+    "source": "recu/images-films/image-2.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "092f29a2a74e6dc5",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "54% 43%",
+    "sujet": {
+      "x": 16.7,
+      "y": 0,
+      "l": 66.7,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-2-360.webp",
+      "image-film-2-600.webp"
+    ],
+    "poids": {
+      "image-film-2-360.webp": 6584,
+      "image-film-2-600.webp": 11560
+    },
+    "media": "c.media({ nom: 'image-film-2', alt: \"Image extraite d'un film de 311 Films\", cadrage: '54% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-3": {
+    "nom": "image-film-3",
+    "source": "recu/images-films/image-3.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "57e335bc9da7d2d6",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "74% 48%",
+    "sujet": {
+      "x": 38.9,
+      "y": 13.4,
+      "l": 61.1,
+      "h": 75.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.84,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-3-360.webp",
+      "image-film-3-600.webp"
+    ],
+    "poids": {
+      "image-film-3-360.webp": 5980,
+      "image-film-3-600.webp": 11156
+    },
+    "media": "c.media({ nom: 'image-film-3', alt: \"Image extraite d'un film de 311 Films\", cadrage: '74% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-4": {
+    "nom": "image-film-4",
+    "source": "recu/images-films/image-4.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b38c8342d8776435",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "50% 30%",
+    "sujet": {
+      "x": 0,
+      "y": 6.7,
+      "l": 100,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-4-360.webp",
+      "image-film-4-600.webp"
+    ],
+    "poids": {
+      "image-film-4-360.webp": 14756,
+      "image-film-4-600.webp": 24660
+    },
+    "media": "c.media({ nom: 'image-film-4', alt: \"Image extraite d'un film de 311 Films\", cadrage: '50% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-5": {
+    "nom": "image-film-5",
+    "source": "recu/images-films/image-5.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "95413c3d98f4c18d",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "60% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 30,
+      "width": 608,
+      "height": 760,
+      "source": [
+        608,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "608 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-5-360.webp",
+      "image-film-5-600.webp"
+    ],
+    "poids": {
+      "image-film-5-360.webp": 9358,
+      "image-film-5-600.webp": 16862
+    },
+    "media": "c.media({ nom: 'image-film-5', alt: \"Image extraite d'un film de 311 Films\", cadrage: '60% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-6": {
+    "nom": "image-film-6",
+    "source": "recu/images-films/image-6.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c3dd44877b855c27",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "49% 56%",
+    "sujet": {
+      "x": 11.1,
+      "y": 0,
+      "l": 88.9,
+      "h": 97.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 180,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-6-360.webp",
+      "image-film-6-600.webp"
+    ],
+    "poids": {
+      "image-film-6-360.webp": 8128,
+      "image-film-6-600.webp": 14326
+    },
+    "media": "c.media({ nom: 'image-film-6', alt: \"Image extraite d'un film de 311 Films\", cadrage: '49% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-7": {
+    "nom": "image-film-7",
+    "source": "recu/images-films/image-7.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0a99beee2a272e83",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 16.7,
+      "y": 0,
+      "l": 77.8,
+      "h": 81.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 160,
+      "width": 608,
+      "height": 760,
+      "source": [
+        608,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "608 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-7-360.webp",
+      "image-film-7-600.webp"
+    ],
+    "poids": {
+      "image-film-7-360.webp": 19828,
+      "image-film-7-600.webp": 35112
+    },
+    "media": "c.media({ nom: 'image-film-7', alt: \"Image extraite d'un film de 311 Films\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-8": {
+    "nom": "image-film-8",
+    "source": "recu/images-films/image-8.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ec21299de1788bc2",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "60% 30%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1922
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-8-360.webp",
+      "image-film-8-600.webp"
+    ],
+    "poids": {
+      "image-film-8-360.webp": 6858,
+      "image-film-8-600.webp": 12882
+    },
+    "media": "c.media({ nom: 'image-film-8', alt: \"Image extraite d'un film de 311 Films\", cadrage: '60% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-9": {
+    "nom": "image-film-9",
+    "source": "recu/images-films/image-9.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "09b291752e360cc1",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 2.1,
+      "l": 94.4,
+      "h": 97.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 93,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-9-360.webp",
+      "image-film-9-600.webp"
+    ],
+    "poids": {
+      "image-film-9-360.webp": 13518,
+      "image-film-9-600.webp": 24314
+    },
+    "media": "c.media({ nom: 'image-film-9', alt: \"Image extraite d'un film de 311 Films\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "image-film-10": {
+    "nom": "image-film-10",
+    "source": "recu/images-films/image-10.jpg",
+    "role": "galerie",
+    "alt": "Image extraite d'un film de 311 Films",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3e1be7dbc7ffa69a",
+    "ratio": "4:5",
+    "largeurs": [
+      360,
+      600
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 94.4,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 121,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "image-film-10-360.webp",
+      "image-film-10-600.webp"
+    ],
+    "poids": {
+      "image-film-10-360.webp": 13404,
+      "image-film-10-600.webp": 23346
+    },
+    "media": "c.media({ nom: 'image-film-10', alt: \"Image extraite d'un film de 311 Films\", cadrage: '53% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/post-production-plat": {
+    "nom": "grok/post-production-plat",
+    "source": "recu/grok/post-production-plat.jpg",
+    "role": "carte-service",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "60e87987dd52605b",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 52%",
+    "sujet": {
+      "x": 21.9,
+      "y": 27.3,
+      "l": 71.9,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/post-production-plat-480.webp",
+      "grok/post-production-plat-640.webp",
+      "grok/post-production-plat-1168.webp"
+    ],
+    "poids": {
+      "grok/post-production-plat-480.webp": 6118,
+      "grok/post-production-plat-640.webp": 8900,
+      "grok/post-production-plat-1168.webp": 19310
+    },
+    "media": "c.media({ nom: 'grok/post-production-plat', alt: \"\", cadrage: '47% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  }
+}

@@ -1,0 +1,149 @@
+{
+ "generique": [
+  [
+   "Formation",
+   "La Fémis, production · Paris 1 Panthéon-Sorbonne"
+  ],
+  [
+   "Assistant de production",
+   "Hatari · Pelléas"
+  ],
+  [
+   "Coordination des défilés",
+   "Issey Miyake"
+  ],
+  [
+   "Assistant",
+   "Loïc Prigent"
+  ],
+  [
+   "Lecteur de scénarios",
+   "CNC · StudioCanal"
+  ],
+  [
+   "Producteur délégué",
+   "Forbach · La Tête froide"
+  ],
+  [
+   "Directeur de production",
+   "Cagole Forever · Canal+"
+  ],
+  [
+   "Webséries",
+   "TV5 Monde, avec Aurore Vincenti"
+  ],
+  [
+   "Brand content",
+   "Twitter · Renault · Dyson · Nikon · Guerlain"
+  ],
+  [
+   "Fondateur",
+   "311 Films"
+  ]
+ ],
+ "savoir.creation.liste": [
+  "Films digitaux",
+  "Publicités TV",
+  "Photographie",
+  "Graphisme",
+  "Live stream multicam",
+  "Films d’animation",
+  "Motion design",
+  "Reportages et captations d’événements"
+ ],
+ "savoir.production.liste": [
+  "Fictions",
+  "Documentaires",
+  "Prise de vue réelle",
+  "Motion design",
+  "Animation"
+ ],
+ "savoir.post.liste": [
+  "Habillage graphique",
+  "Sous-titrage",
+  "Création musicale",
+  "Retouche photo",
+  "Design sonore",
+  "Étalonnage"
+ ],
+ "jean.parcours.etapes": [
+  [
+   "La Fémis",
+   "Diplômé en production ; magistère de gestion financière et bancaire à Paris 1 Panthéon-Sorbonne."
+  ],
+  [
+   "Plateaux",
+   "Assistant de production sur les films Hatari et Pelléas."
+  ],
+  [
+   "Mode",
+   "Coordinateur général des défilés chez Issey Miyake, assistant de Loïc Prigent."
+  ],
+  [
+   "Scénarios",
+   "Lecteur pour le CNC et StudioCanal, membre de commission au CNC."
+  ],
+  [
+   "Production",
+   "Producteur délégué de Forbach et de La Tête froide ; directeur de production de Cagole Forever pour Canal+."
+  ],
+  [
+   "Formats courts",
+   "Contenus pour Twitter, Renault, Dyson, Nikon et Guerlain ; deux webséries pour TV5 Monde."
+  ],
+  [
+   "311 Films",
+   "Une société pour le brand content et les contenus culturels."
+  ]
+ ],
+ "jean.filmo.films": [
+  [
+   "La Tête froide",
+   "Court métrage",
+   "Producteur délégué. Primé à Clermont-Ferrand : Grand Prix et prix du meilleur court métrage."
+  ],
+  [
+   "Forbach",
+   "Court métrage",
+   "Producteur délégué."
+  ],
+  [
+   "Cagole Forever",
+   "Documentaire · Canal+",
+   "Directeur de production."
+  ],
+  [
+   "Parlons peu parlons bien",
+   "Websérie · TV5 Monde",
+   "Avec la linguiste Aurore Vincenti."
+  ],
+  [
+   "Gros mots",
+   "Websérie · TV5 Monde",
+   "Avec la linguiste Aurore Vincenti."
+  ]
+ ],
+ "jean.marques.liste": [
+  "Twitter",
+  "Renault",
+  "Dyson",
+  "Nikon",
+  "Guerlain"
+ ],
+ "contact.brief.types": [
+  "Publicité TV",
+  "Film digital",
+  "Format vertical",
+  "Photo & print",
+  "Live multicam",
+  "Animation, motion design",
+  "Captation d’événement",
+  "Autre"
+ ],
+ "contact.brief.delais": [
+  "Dans le mois",
+  "D’ici trois mois",
+  "Plus tard",
+  "Je ne sais pas encore"
+ ]
+}

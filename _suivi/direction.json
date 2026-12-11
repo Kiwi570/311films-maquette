@@ -1,0 +1,22 @@
+{
+  "client": "311films",
+  "nom": "Plateau de nuit",
+  "ambiance": "cinematic, nocturnal, quiet and precise",
+  "palette": "deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red",
+  "lumiere": "low-key practical lighting with soft haze, warm tungsten pools and deep shadows",
+  "matieres": "matte black metal, worn gaffer tape, film stock, brushed aluminium, wood",
+  "saison": "a winter evening",
+  "lieu": "a film production set or post-production room, never a recognisable real place",
+  "sujet": "professional film-making equipment at rest",
+  "lieux_reels": ["Montrouge", "Paris", "Île-de-France", "Clermont-Ferrand"],
+  "lieu_du_client": [],
+  "polices": { "titres": "Antonio", "texte": "Schibsted Grotesk" },
+  "couleurs": { "fond": "#0F0E0D", "fond2": "#1B1915", "clair": "#EFEAE0", "accent": "#D7301F" },
+  "titres": "unis",
+  "moment": {
+    "nom": "La claquette",
+    "famille": "geste",
+    "forme": "main",
+    "phrase": "Le visiteur fait claquer le clap : à chaque claquement, coupe franche au film suivant de 311, qui se lance en plein écran, et le cadre prend le format du film (16:9, vertical 9:16, affiche) pendant que l'ardoise s'écrit (marque, format, prise). Il comprend l'étendue du travail : 17 marques en TV & digital, 6 en photo & print, des films pour tous les écrans. Il peut ensuite ouvrir les réalisations ou lancer sa propre prise."
+  }
+}

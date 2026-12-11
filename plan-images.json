@@ -1,0 +1,880 @@
+[
+ {
+  "source": "recu/logo/logo-311-blanc.png",
+  "nom": "logo-311",
+  "role": "logo",
+  "alt": "311 Films"
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-10.png",
+  "nom": "accueil-ouverture",
+  "role": "ouverture",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "beaute": 5,
+  "page": "accueil",
+  "alt": "Un joueur en maillot lève les yeux dans une salle de sport vide : plan d'un film produit par 311 Films"
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital.jpg",
+  "nom": "real-tv-1",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 4,
+  "alt": "Cinq jeunes sautent de joie sur une pelouse au pied d'un immeuble",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-2.png",
+  "nom": "real-tv-2",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 4,
+  "alt": "Un plongeur et des confettis de couleur dans le ciel au-dessus d'une façade d'église",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-3.png",
+  "nom": "real-tv-3",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Un groupe de jeunes serré devant l'objectif, campagne « L'appli 100 % bons plans »",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-5.jpg",
+  "nom": "real-tv-5",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Une femme devant un écran de portrait animé dans un espace Snapchat",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-6.jpg",
+  "nom": "real-tv-6",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 2,
+  "alt": "Vue du dessus d'une cour d'école couverte de dessins à la craie, des enfants courent",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-7.jpg",
+  "nom": "real-tv-7",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Un homme barbu lève les yeux, lumière douce de fin de journée",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-8.jpg",
+  "nom": "real-tv-8",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 2,
+  "alt": "Deux visages de femmes montés côte à côte, l'une en tenue de sport",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-10.png",
+  "nom": "real-tv-10",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 5,
+  "alt": "Un joueur en maillot lève les yeux dans une salle de sport vide",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-25.png",
+  "nom": "real-tv-25",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Un SUV Citroën vert dont on retire la bâche sur un stand",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-14.jpg",
+  "nom": "real-tv-14",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Campagne LABAZ : « T'es titulaire sur le banc et c'est OK »",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-15.jpg",
+  "nom": "real-tv-15",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Campagne LABAZ : « Tu dis j'arrive alors que t'es pas partie et c'est OK »",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-16.jpg",
+  "nom": "real-tv-16",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Campagne LABAZ : « T'es plus en file d'attente qu'en concert et c'est OK »",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-17.jpg",
+  "nom": "real-tv-17",
+  "role": "galerie",
+  "ratio": "16:9",
+  "beaute": 3,
+  "alt": "Campagne LABAZ : « Pour toi Voltaire c'est une station de métro et c'est OK »",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-9.jpg",
+  "nom": "real-tv-9",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : des voitures empilées dans une tour lumineuse sur un stand",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-11.jpg",
+  "nom": "real-tv-11",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 2,
+  "alt": "Citroën, format vertical : un intérieur de voiture filmé de près",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-12.jpg",
+  "nom": "real-tv-12",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 4,
+  "alt": "Citroën, format vertical : le coffre ouvert d'une voiture bleue",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-13.jpg",
+  "nom": "real-tv-13",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : un présentateur devant une voiture verte",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-18.jpg",
+  "nom": "real-tv-18",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 4,
+  "alt": "Citroën, format vertical : une voiture rouge sur un stand de salon",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-19.jpg",
+  "nom": "real-tv-19",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : un détail de carrosserie sous les projecteurs",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-20.jpg",
+  "nom": "real-tv-20",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : une voiture vert foncé filmée de face",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-21.jpg",
+  "nom": "real-tv-21",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : un présentateur au volant",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-22.jpg",
+  "nom": "real-tv-22",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : un présentateur sur le stand",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-23.jpg",
+  "nom": "real-tv-23",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : un présentateur installé à l'arrière d'une voiture",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/tv-digital-24.jpg",
+  "nom": "real-tv-24",
+  "role": "galerie",
+  "ratio": "9:16",
+  "beaute": 3,
+  "alt": "Citroën, format vertical : une présentatrice sur le stand",
+  "largeurs": [
+   360,
+   540,
+   1080
+  ]
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print.jpg",
+  "nom": "real-print-1",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « T'es plus en file d'attente qu'en concert et c'est OK »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-2.jpg",
+  "nom": "real-print-2",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « Tu dis j'arrive alors que t'es pas partie et c'est OK »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-3.jpg",
+  "nom": "real-print-3",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « T'es titulaire sur le banc et c'est OK »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-4.jpg",
+  "nom": "real-print-4",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « Pour toi Voltaire c'est une station de métro et c'est OK »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-5.jpg",
+  "nom": "real-print-5",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Karim, policier municipal : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-6.jpg",
+  "nom": "real-print-6",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Sophie, infirmière : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-7.jpg",
+  "nom": "real-print-7",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Agnès, agricultrice : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-8.jpg",
+  "nom": "real-print-8",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Eliott, 16 ans : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-9.jpg",
+  "nom": "real-print-9",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, France et Claude, retraités : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-10.jpg",
+  "nom": "real-print-10",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Inès, para-athlète : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-11.jpg",
+  "nom": "real-print-11",
+  "role": "galerie",
+  "ratio": "10:7",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, Kylian, entrepreneur : « Ça change la vie »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-12.jpg",
+  "nom": "real-print-12",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Matthieu, Laura et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-13.jpg",
+  "nom": "real-print-13",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Lou, Antoine, Williams, Inès, Damien et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-14.jpg",
+  "nom": "real-print-14",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Caroline, Ulysse et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-15.jpg",
+  "nom": "real-print-15",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Dominique, Pierre-Louis et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-16.jpg",
+  "nom": "real-print-16",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Mélanie, Mehdi et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-17.jpg",
+  "nom": "real-print-17",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Nicole, Sergei, Stella et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-18.jpg",
+  "nom": "real-print-18",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Ibrahima et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-19.jpg",
+  "nom": "real-print-19",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, Pour Yann, Malka, Inès et les Jeux"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-20.png",
+  "nom": "real-print-20",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand t'as 100 € pour t'acheter un vélo »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-21.png",
+  "nom": "real-print-21",
+  "role": "galerie",
+  "ratio": "4:3",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu ne rates aucun bon plan de ta Région »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-22.png",
+  "nom": "real-print-22",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu as le talent et LABAZ »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-23.png",
+  "nom": "real-print-23",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, LABAZ : « Quand tu payes juste le pop-corn »"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-24.png",
+  "nom": "real-print-24",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « Maintenant c'est à vous » : le métro"
+ },
+ {
+  "source": "recu/site/311films-recu/photo-print-25.png",
+  "nom": "real-print-25",
+  "role": "galerie",
+  "ratio": "7:10",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   800,
+   1400
+  ],
+  "alt": "Affiche de la Région Île-de-France, « Maintenant c'est à vous » : un groupe d'amis"
+ },
+ {
+  "source": "recu/grok/savoir-faire-plateau.jpg",
+  "nom": "grok/savoir-faire-plateau",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "page": "savoir-faire",
+  "emplacement": "Ouverture de la page Savoir-faire (à droite du titre)",
+  "priorite": "Indispensable",
+  "consigne_scene": "A film set at night seen from a low angle: a cinema camera on a dolly track in the foreground, a large soft light and a black flag on stands, a few C-stands, light haze catching warm tungsten beams, two crew members far in the background as soft out-of-focus silhouettes, deep black surroundings, nobody's face visible.",
+  "alt": "Un plateau de tournage la nuit : caméra sur travelling, lumières et fumée",
+  "beaute": 4,
+  "zone_texte": "gauche",
+  "source_mobile": "recu/grok/savoir-faire-plateau-mobile.jpg",
+  "mobile": "9:16"
+ },
+ {
+  "source": "recu/grok/creation.jpg",
+  "nom": "grok/creation",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "savoir-faire",
+  "emplacement": "Chapitre « Création de contenus »",
+  "priorite": "Conseillée",
+  "consigne_scene": "A director's work table at night: rough pencil storyboard frames with simple sketched figures pinned on a dark cork wall, loose sketches and two pencils on the table, a small director's viewfinder lying on the papers, a warm desk lamp, no readable words anywhere.",
+  "alt": "Un story-board au crayon épinglé au mur, un viseur de réalisateur sur la table",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/production.jpg",
+  "nom": "grok/production",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "savoir-faire",
+  "emplacement": "Chapitre « Production »",
+  "priorite": "Indispensable",
+  "consigne_scene": "Close-up of a professional cinema camera on set: matte box, follow-focus wheel with white focus marks, a small field monitor glowing softly beside it with a blurred abstract image, warm practical lights out of focus behind, deep shadows, no brand name visible.",
+  "alt": "Une caméra de cinéma en gros plan sur un plateau, bague de mise au point",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/post-production.jpg",
+  "nom": "grok/post-production",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "savoir-faire",
+  "emplacement": "Chapitre « Post-production »",
+  "priorite": "Indispensable",
+  "consigne_scene": "A dark colour-grading suite: a grading control surface with three trackballs and rings in the foreground, softly lit by a warm bias light, two large monitors behind showing an out-of-focus colourful cinematic image, nobody in the room, no readable interface text.",
+  "alt": "Une salle d'étalonnage : pupitre à trois boules et grands écrans",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/table-de-montage.jpg",
+  "nom": "grok/table-de-montage",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "page": "jean-klotz",
+  "emplacement": "Ouverture de la page Jean Klotz (à droite du générique)",
+  "priorite": "Indispensable",
+  "consigne_scene": "A vintage flatbed film editing table seen from above at three-quarter angle: large 35mm film reels on the plates, a strip of film running through the gate, a small viewing screen glowing, a grease pencil and splicer on the side, warm lamp light, dust in the air, nobody.",
+  "alt": "Une table de montage ancienne, bobines de pellicule 35 mm",
+  "beaute": 4,
+  "mobile": "4:5",
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/grok/contact.jpg",
+  "nom": "grok/contact",
+  "role": "ouverture",
+  "ratio": "3:2",
+  "page": "contact",
+  "emplacement": "Ouverture de la page Contact (à gauche du formulaire)",
+  "priorite": "Conseillée",
+  "consigne_scene": "A wooden film clapperboard with a completely blank black slate, lying on a wooden table next to a closed script bound with brass fasteners and a cup of black coffee, soft morning window light from the side, calm and quiet, no writing on the slate.",
+  "alt": "Un clap vierge, un scénario et un café sur une table",
+  "beaute": 4,
+  "mobile": "4:5",
+  "zone_texte": "droite"
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/404",
+  "role": "404",
+  "ratio": "16:9",
+  "page": "404",
+  "emplacement": "Page 404, en tête de page",
+  "priorite": "Conseillée",
+  "consigne_scene": "An empty director's chair with a plain black canvas back and no lettering, standing alone in the middle of a dark sound stage under a single spotlight, light haze, long soft shadow on the floor.",
+  "alt": "Une chaise de réalisateur vide sous un projecteur",
+  "beaute": 4,
+  "mobile": "9:16",
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/images-films/image-1.jpg",
+  "nom": "image-film-1",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-2.jpg",
+  "nom": "image-film-2",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-3.jpg",
+  "nom": "image-film-3",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-4.jpg",
+  "nom": "image-film-4",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-5.jpg",
+  "nom": "image-film-5",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-6.jpg",
+  "nom": "image-film-6",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-7.jpg",
+  "nom": "image-film-7",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-8.jpg",
+  "nom": "image-film-8",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-9.jpg",
+  "nom": "image-film-9",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/images-films/image-10.jpg",
+  "nom": "image-film-10",
+  "role": "galerie",
+  "ratio": "4:5",
+  "beaute": 3,
+  "largeurs": [
+   360,
+   600
+  ],
+  "alt": "Image extraite d'un film de 311 Films"
+ },
+ {
+  "source": "recu/grok/post-production-plat.jpg",
+  "nom": "grok/post-production-plat",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "page": "savoir-faire",
+  "emplacement": "Post-production : version avant étalonnage (dérivée de post-production.jpg)",
+  "priorite": "Facultative",
+  "consigne_scene": "A dark colour-grading suite: a grading control surface with three trackballs and rings in the foreground, softly lit by a warm bias light, two large monitors behind showing an out-of-focus colourful cinematic image, nobody in the room, no readable interface text.",
+  "alt": "",
+  "beaute": 3
+ }
+]

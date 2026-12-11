@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>311 Films · production audiovisuelle, brand content et formats courts</title>
+<meta name="description" content="311 Films produit publicités TV, films digitaux, formats verticaux, photo et print pour les marques et les agences, de la conception à l’étalonnage. Montrouge.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://311films-maquette.vercel.app/">
+<style>:root{--fond:#0F0E0D;--texte:#EFEAE0;--voile-fond:#0F0E0D;--ouverture-fond:#0F0E0D;--menu-fond:#0F0E0D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F0E0D">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="311 Films">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="311 Films · production audiovisuelle, brand content et formats courts">
+<meta property="og:description" content="311 Films produit publicités TV, films digitaux, formats verticaux, photo et print pour les marques et les agences, de la conception à l’étalonnage. Montrouge.">
+<meta property="og:url" content="https://311films-maquette.vercel.app/">
+<meta property="og:image" content="https://311films-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="311 Films : un joueur lève les yeux dans une salle de sport, plan d’un film produit par 311 Films">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"311 Films","url":"https://311films-maquette.vercel.app/","email":"jean@311films.com","telephone":"+33662198835","address":{"@type":"PostalAddress","streetAddress":"3 place Jules-Ferry","postalCode":"92120","addressLocality":"Montrouge","addressCountry":"FR"},"sameAs":["https://www.instagram.com/311_films/"],"founder":{"@type":"Person","name":"Jean Klotz","jobTitle":"Producteur créatif"},"description":"Société de production audiovisuelle : publicités TV, films digitaux, formats verticaux, photo et print, de la conception à la post-production."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="75"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="amorce-bande amorce-bande--haut"></span><span class="amorce-bande amorce-bande--bas"></span>
+  <div class="amorce">
+    <span class="amorce-cercle"></span><span class="amorce-balai"></span><span class="amorce-croix"></span>
+    <span class="amorce-chiffre" data-n="0">3</span><span class="amorce-chiffre" data-n="1">1</span><span class="amorce-chiffre" data-n="2">1</span>
+  </div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="200" height="157" data-ouverture-objet>
+  <p class="ouverture-ligne">Production audiovisuelle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="311 Films" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="56" height="44"><span class="visuellement-cache">311 Films</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <figure class="media ouv-media" data-prioritaire data-iris-centre data-effet="respiration" style="--cadrage:51% 27%;--cadrage-mobile:50% 30%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-ouverture-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/accueil-ouverture-1280.webp" srcset="/assets/images/accueil-ouverture-640.webp 640w, /assets/images/accueil-ouverture-1280.webp 1280w, /assets/images/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Un joueur en maillot lève les yeux dans une salle de sport vide : plan d’un film produit par 311 Films" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <span class="ouv-lumiere" aria-hidden="true" data-audit-ignorer></span>
+  <span class="ouv-bande ouv-bande--haut" aria-hidden="true"></span><span class="ouv-bande ouv-bande--bas" aria-hidden="true"></span>
+  <p class="ouv-rec" aria-hidden="true"><span class="rec-point"></span><span class="rec-libelle">Lecture</span><span class="rec-tc" data-timecode>00:00:00:00</span></p>
+  <div class="ouv-texte conteneur">
+    <h1 class="ouv-titre"><span class="ouv-ligne">Des films pour les marques,</span> <span class="ouv-ligne">avec un regard de cinéma.</span></h1>
+    <p class="ouv-intro masque-ecran-bas">311 Films produit publicités TV, films digitaux, formats verticaux, photos et affiches, de l’idée jusqu’à l’étalonnage.</p>
+    <p class="ouv-actions">
+      <a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parler de votre projet</a>
+      <a href="/realisations" class="lien-fleche masque-ecran-tres-bas" data-libelle="Réalisations">Voir les réalisations</a>
+    </p>
+    <p class="ouv-info" data-info-cle>Pub TV · films digitaux · formats verticaux · photo &amp; print</p>
+  </div>
+</section>
+<section class="claquette" id="prises" data-moment aria-labelledby="claquette-titre">
+  <div class="claquette-tete">
+    <p class="surtitre">Faites claquer le clap</p>
+    <h2 id="claquette-titre" data-anime="lignes">Une prise par claquement</h2>
+    <p class="claquette-texte masque-ecran-bas">Dix films de 311, quatre formats : télé, vertical, photo, affiche.</p>
+  </div>
+  <div class="claquette-scene">
+    <div class="claquette-zone"><div class="claquette-cadre" data-claquette-cadre style="--r:1.7778">
+      <figure class="prise est-active" data-prise="0" data-format="16:9" data-r="1.7778" style="--rr:16 / 9" data-marque="Région Île-de-France" data-type="TV &amp; digital · 16:9" data-titre="LABAZ · « T’es plus en file d’attente qu’en concert »" data-video="/assets/videos/tv-16.mp4">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-16-1600.webp" srcset="/assets/images/real-tv-16-480.webp 480w, /assets/images/real-tv-16-960.webp 960w, /assets/images/real-tv-16-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="LABAZ · « T’es plus en file d’attente qu’en concert »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Région Île-de-France</strong> · TV &amp; digital · 16:9</figcaption>
+      </figure><figure class="prise" data-prise="1" data-format="9:16" data-r="0.5625" style="--rr:9 / 16" data-marque="Citroën" data-type="Format vertical · 9:16" data-titre="Format vertical · sur le stand" data-video="/assets/videos/tv-18.mp4">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-18-1080.webp" srcset="/assets/images/real-tv-18-360.webp 360w, /assets/images/real-tv-18-540.webp 540w, /assets/images/real-tv-18-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 34vw" alt="Format vertical · sur le stand" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Citroën</strong> · Format vertical · 9:16</figcaption>
+      </figure><figure class="prise" data-prise="2" data-format="7:10" data-r="0.7000" style="--rr:7 / 10" data-marque="Région Île-de-France" data-type="Photo &amp; print" data-titre="Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-13-1400.webp" srcset="/assets/images/real-print-13-480.webp 480w, /assets/images/real-print-13-800.webp 800w, /assets/images/real-print-13-1400.webp 1400w" sizes="(max-width: 760px) 70vw, 34vw" alt="Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Région Île-de-France</strong> · Photo &amp; print</figcaption>
+      </figure><figure class="prise" data-prise="3" data-format="4:3" data-r="1.3333" style="--rr:4 / 3" data-marque="Région Île-de-France" data-type="TV &amp; digital · 16:9" data-titre="Photo · le saut">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-1-1600.webp" srcset="/assets/images/real-tv-1-480.webp 480w, /assets/images/real-tv-1-960.webp 960w, /assets/images/real-tv-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="Photo · le saut" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Région Île-de-France</strong> · TV &amp; digital · 16:9</figcaption>
+      </figure><figure class="prise" data-prise="4" data-format="9:16" data-r="0.5625" style="--rr:9 / 16" data-marque="Citroën" data-type="Format vertical · 9:16" data-titre="Format vertical · la tour de voitures" data-video="/assets/videos/tv-9.mp4">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-9-1080.webp" srcset="/assets/images/real-tv-9-360.webp 360w, /assets/images/real-tv-9-540.webp 540w, /assets/images/real-tv-9-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 34vw" alt="Format vertical · la tour de voitures" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Citroën</strong> · Format vertical · 9:16</figcaption>
+      </figure><figure class="prise" data-prise="5" data-format="16:9" data-r="1.7778" style="--rr:16 / 9" data-marque="Snapchat" data-type="TV &amp; digital · 16:9" data-titre="Film digital · le portrait animé">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-5-1600.webp" srcset="/assets/images/real-tv-5-480.webp 480w, /assets/images/real-tv-5-960.webp 960w, /assets/images/real-tv-5-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="Film digital · le portrait animé" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Snapchat</strong> · TV &amp; digital · 16:9</figcaption>
+      </figure><figure class="prise" data-prise="6" data-format="16:9" data-r="1.7778" style="--rr:16 / 9" data-marque="Région Île-de-France" data-type="TV &amp; digital · 16:9" data-titre="LABAZ · « Tu dis j’arrive alors que t’es pas partie »" data-video="/assets/videos/tv-15.mp4">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-15-1600.webp" srcset="/assets/images/real-tv-15-480.webp 480w, /assets/images/real-tv-15-960.webp 960w, /assets/images/real-tv-15-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Région Île-de-France</strong> · TV &amp; digital · 16:9</figcaption>
+      </figure><figure class="prise" data-prise="7" data-format="10:7" data-r="1.4286" style="--rr:10 / 7" data-marque="Région Île-de-France" data-type="Photo &amp; print" data-titre="Affiche · « Ça change la vie », Sophie">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-6-1600.webp" srcset="/assets/images/real-print-6-480.webp 480w, /assets/images/real-print-6-960.webp 960w, /assets/images/real-print-6-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="Affiche · « Ça change la vie », Sophie" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Région Île-de-France</strong> · Photo &amp; print</figcaption>
+      </figure><figure class="prise" data-prise="8" data-format="9:16" data-r="0.5625" style="--rr:9 / 16" data-marque="Citroën" data-type="Format vertical · 9:16" data-titre="Format vertical · le coffre" data-video="/assets/videos/tv-12.mp4">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-12-1080.webp" srcset="/assets/images/real-tv-12-360.webp 360w, /assets/images/real-tv-12-540.webp 540w, /assets/images/real-tv-12-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 34vw" alt="Format vertical · le coffre" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Citroën</strong> · Format vertical · 9:16</figcaption>
+      </figure><figure class="prise" data-prise="9" data-format="16:9" data-r="1.7778" style="--rr:16 / 9" data-marque="Film digital" data-type="TV &amp; digital · 16:9" data-titre="Film digital · le plongeon">
+        <figure class="media prise-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-2-1600.webp" srcset="/assets/images/real-tv-2-480.webp 480w, /assets/images/real-tv-2-960.webp 960w, /assets/images/real-tv-2-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 86vw" alt="Film digital · le plongeon" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figcaption class="prise-legende"><strong>Film digital</strong> · TV &amp; digital · 16:9</figcaption>
+      </figure>
+      <span class="claquette-flash" aria-hidden="true"></span>
+    </div></div>
+    <button type="button" class="ardoise" data-ardoise data-superpose aria-describedby="claquette-annonce">
+      <span class="visuellement-cache">Clap ! Film suivant</span>
+      <span class="ardoise-claquoir" aria-hidden="true"><span class="claquoir-haut" data-effet="claquette"></span></span>
+      <span class="ardoise-corps" aria-hidden="true">
+        <span class="ardoise-ligne ardoise-ligne--prod"><em>Prod.</em> 311 Films</span>
+        <span class="ardoise-ligne ardoise-ligne--marque"><em>Marque</em> <b data-champ="marque">Région Île-de-France</b></span>
+        <span class="ardoise-ligne ardoise-ligne--format"><em>Format</em> <b data-champ="format">TV &amp; digital · 16:9</b></span>
+        <span class="ardoise-ligne ardoise-ligne--prise"><em>Scène 1</em><span><em>Prise</em> <b data-champ="prise">01</b><small>/10</small></span></span>
+      </span>
+      <span class="ardoise-appel" aria-hidden="true">Clap ! Film suivant</span>
+    </button>
+    <p class="visuellement-cache" id="claquette-annonce" aria-live="polite" data-annonce data-modele="Prise {n} sur {total} : {titre}"></p>
+  </div>
+  <p class="claquette-suite">
+    <a href="/realisations" class="lien-fleche" data-libelle="Réalisations">Toutes les réalisations</a>
+    <a href="/contact" class="lien-fleche" data-libelle="Contact">Lancer votre prise</a>
+  </p>
+</section>
+<section class="regie" id="marques" data-visuel>
+  <div class="conteneur regie-grille">
+    <div class="regie-tete">
+      <h2 data-anime="lignes">19 marques, de la pub télé à l’affiche.</h2>
+      <p data-anime="mots">Elles ont confié à 311 Films leurs films, leurs formats courts ou leurs campagnes d’affichage.</p>
+    </div>
+    <div class="regie-tableau" data-effet="regie">
+      <p class="regie-groupe">TV &amp; digital</p>
+      <ul class="regie-liste"><li style="--i:0"><span class="voyant" aria-hidden="true"></span>Always</li><li style="--i:1"><span class="voyant" aria-hidden="true"></span>Saforelle</li><li style="--i:2"><span class="voyant" aria-hidden="true"></span>Genesis</li><li style="--i:3"><span class="voyant" aria-hidden="true"></span>Citroën</li><li style="--i:4"><span class="voyant" aria-hidden="true"></span>Snapchat</li><li style="--i:5"><span class="voyant" aria-hidden="true"></span>Monoprix</li><li style="--i:6"><span class="voyant" aria-hidden="true"></span>Casino</li><li style="--i:7"><span class="voyant" aria-hidden="true"></span>Région Île-de-France</li><li style="--i:8"><span class="voyant" aria-hidden="true"></span>TCM Cinéma</li><li style="--i:9"><span class="voyant" aria-hidden="true"></span>Neuflize OBC</li><li style="--i:10"><span class="voyant" aria-hidden="true"></span>CFBCT</li><li style="--i:11"><span class="voyant" aria-hidden="true"></span>Futuroscope</li><li style="--i:12"><span class="voyant" aria-hidden="true"></span>Subway</li><li style="--i:13"><span class="voyant" aria-hidden="true"></span>Orange</li><li style="--i:14"><span class="voyant" aria-hidden="true"></span>Savoye</li><li style="--i:15"><span class="voyant" aria-hidden="true"></span>Paris Habitat</li><li style="--i:16"><span class="voyant" aria-hidden="true"></span>Alterna Energies</li></ul>
+      <p class="regie-groupe">Photo &amp; print</p>
+      <ul class="regie-liste regie-liste--print"><li style="--i:17"><span class="voyant" aria-hidden="true"></span>Région Île-de-France</li><li style="--i:18"><span class="voyant" aria-hidden="true"></span>Caudalie</li><li style="--i:19"><span class="voyant" aria-hidden="true"></span>Subway</li><li style="--i:20"><span class="voyant" aria-hidden="true"></span>Neuflize OBC</li><li style="--i:21"><span class="voyant" aria-hidden="true"></span>Jardins d’Arcadie</li><li style="--i:22"><span class="voyant" aria-hidden="true"></span>Futuroscope</li></ul>
+    </div>
+  </div>
+</section>
+<section class="pistes fond-clair" id="metiers" data-visuel>
+  <div class="conteneur">
+    <div class="pistes-tete">
+      <h2 data-anime="lignes">De l’idée à la copie finale.</h2>
+      <p data-anime="mots">311 Films intervient dès la conception et livre des films clé en main : trois métiers sur la même table de montage.</p>
+    </div>
+    <div class="banc" data-effet="pistes">
+      <div class="banc-regle" aria-hidden="true"><span>00:00:00</span><span>00:01:00</span><span>00:02:00</span><span>00:03:00</span><span>00:04:00</span><span>00:05:00</span><span>00:06:00</span><span>00:07:00</span><span>00:08:00</span></div>
+      <div class="banc-piste banc-piste--creation">
+        <p class="banc-nom"><span aria-hidden="true">V2</span> Création</p>
+        <ul class="banc-clips"><li class="clip" style="--i:0">Films digitaux</li><li class="clip" style="--i:1">Publicités TV</li><li class="clip" style="--i:2">Photographie</li><li class="clip" style="--i:3">Graphisme</li><li class="clip" style="--i:4">Live stream multicam</li><li class="clip" style="--i:5">Films d’animation</li><li class="clip" style="--i:6">Motion design</li><li class="clip" style="--i:7">Reportages et captations d’événements</li></ul>
+      </div>
+      <div class="banc-piste banc-piste--production">
+        <p class="banc-nom"><span aria-hidden="true">V1</span> Production</p>
+        <ul class="banc-clips"><li class="clip" style="--i:0">Fictions</li><li class="clip" style="--i:1">Documentaires</li><li class="clip" style="--i:2">Prise de vue réelle</li><li class="clip" style="--i:3">Motion design</li><li class="clip" style="--i:4">Animation</li></ul>
+      </div>
+      <div class="banc-piste banc-piste--post">
+        <p class="banc-nom"><span aria-hidden="true">A1</span> Post-production</p>
+        <ul class="banc-clips"><li class="clip" style="--i:0">Habillage graphique</li><li class="clip" style="--i:1">Sous-titrage</li><li class="clip" style="--i:2">Création musicale</li><li class="clip" style="--i:3">Retouche photo</li><li class="clip" style="--i:4">Design sonore</li><li class="clip" style="--i:5">Étalonnage</li></ul>
+      </div>
+      <span class="banc-tete" aria-hidden="true"></span>
+    </div>
+    <p class="pistes-lien"><a href="/savoir-faire" class="bouton bouton--sombre" data-libelle="Savoir-faire">Voir le savoir-faire</a></p>
+  </div>
+</section>
+<section class="affiches" id="affiches">
+  <div class="conteneur affiches-tete">
+    <h2 data-anime="lignes">Sur les murs aussi.</h2>
+    <p data-anime="mots">Photo &amp; print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024.</p>
+  </div>
+  <ul class="mur conteneur" data-effet="affichage">
+    <li class="affiche" style="--i:0"><a href="/realisations?filtre=print#affiche-2" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-2-1400.webp" srcset="/assets/images/real-print-2-480.webp 480w, /assets/images/real-print-2-800.webp 800w, /assets/images/real-print-2-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:1"><a href="/realisations?filtre=print#affiche-22" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Quand tu as le talent »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-22-1400.webp" srcset="/assets/images/real-print-22-480.webp 480w, /assets/images/real-print-22-800.webp 800w, /assets/images/real-print-22-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Quand tu as le talent »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:2"><a href="/realisations?filtre=print#affiche-12" data-libelle="Réalisations" aria-label="Affiche · « Pour Matthieu, Laura et les Jeux »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-12-1400.webp" srcset="/assets/images/real-print-12-480.webp 480w, /assets/images/real-print-12-800.webp 800w, /assets/images/real-print-12-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · « Pour Matthieu, Laura et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:3"><a href="/realisations?filtre=print#affiche-4" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-4-1400.webp" srcset="/assets/images/real-print-4-480.webp 480w, /assets/images/real-print-4-800.webp 800w, /assets/images/real-print-4-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:4"><a href="/realisations?filtre=print#affiche-23" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Quand tu payes juste le pop-corn »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-23-1400.webp" srcset="/assets/images/real-print-23-480.webp 480w, /assets/images/real-print-23-800.webp 800w, /assets/images/real-print-23-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Quand tu payes juste le pop-corn »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:5"><a href="/realisations?filtre=print#affiche-17" data-libelle="Réalisations" aria-label="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-17-1400.webp" srcset="/assets/images/real-print-17-480.webp 480w, /assets/images/real-print-17-800.webp 800w, /assets/images/real-print-17-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li>
+  </ul>
+  <p class="conteneur affiches-lien"><a href="/realisations?filtre=print" class="lien-fleche" data-libelle="Réalisations">Toutes les affiches</a></p>
+</section>
+<section class="generique" id="jean" data-visuel>
+  <div class="conteneur generique-grille">
+    <div class="generique-tete">
+      <p class="surtitre">Le producteur</p>
+      <h2 data-anime="lignes">Jean Klotz, quinze ans de cinéma et de mode.</h2>
+      <p data-anime="mots">Diplômé de La Fémis en production, il a produit des courts métrages primés et des webséries pour TV5 Monde avant de fonder 311 Films pour les marques.</p>
+      <div class="lauriers">
+        <svg viewBox="0 0 220 120" aria-hidden="true" data-fx="trace" data-effet="lauriers">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path data-fx-trait d="M70 108 C 34 96 18 64 26 22"/>
+            <path data-fx-trait d="M150 108 C 186 96 202 64 194 22"/>
+            <path data-fx-trait d="M30 92 q -14 -6 -18 -20 q 14 4 18 20" transform="rotate(-40 30 92)"/><path data-fx-trait d="M190 92 q 14 -6 18 -20 q -14 4 -18 20" transform="rotate(40 190 92)"/><path data-fx-trait d="M24 74 q -14 -6 -18 -20 q 14 4 18 20" transform="rotate(-25 24 74)"/><path data-fx-trait d="M196 74 q 14 -6 18 -20 q -14 4 -18 20" transform="rotate(25 196 74)"/><path data-fx-trait d="M22 56 q -14 -6 -18 -20 q 14 4 18 20" transform="rotate(-10 22 56)"/><path data-fx-trait d="M198 56 q 14 -6 18 -20 q -14 4 -18 20" transform="rotate(10 198 56)"/><path data-fx-trait d="M24 38 q -14 -6 -18 -20 q 14 4 18 20" transform="rotate(5 24 38)"/><path data-fx-trait d="M196 38 q 14 -6 18 -20 q -14 4 -18 20" transform="rotate(-5 196 38)"/><path data-fx-trait d="M28 24 q -14 -6 -18 -20 q 14 4 18 20" transform="rotate(20 28 24)"/><path data-fx-trait d="M192 24 q 14 -6 18 -20 q -14 4 -18 20" transform="rotate(-20 192 24)"/>
+          </g>
+        </svg>
+        <p class="lauriers-texte"><span>Clermont-Ferrand</span><strong>Grand Prix</strong><em>La Tête froide</em></p>
+      </div>
+      <p><a href="/jean-klotz" class="lien-fleche" data-libelle="Jean Klotz">Son parcours</a></p>
+    </div>
+    <ol class="credits" data-anime="cascade" data-effet="generique">
+      <li style="--i:0"><span class="credit-role">Formation</span><span class="credit-nom">La Fémis, production · Paris 1 Panthéon-Sorbonne</span></li><li style="--i:1"><span class="credit-role">Assistant de production</span><span class="credit-nom">Hatari · Pelléas</span></li><li style="--i:2"><span class="credit-role">Coordination des défilés</span><span class="credit-nom">Issey Miyake</span></li><li style="--i:3"><span class="credit-role">Assistant</span><span class="credit-nom">Loïc Prigent</span></li><li style="--i:4"><span class="credit-role">Lecteur de scénarios</span><span class="credit-nom">CNC · StudioCanal</span></li><li style="--i:5"><span class="credit-role">Producteur délégué</span><span class="credit-nom">Forbach · La Tête froide</span></li><li style="--i:6"><span class="credit-role">Directeur de production</span><span class="credit-nom">Cagole Forever · Canal+</span></li><li style="--i:7"><span class="credit-role">Webséries</span><span class="credit-nom">TV5 Monde, avec Aurore Vincenti</span></li><li style="--i:8"><span class="credit-role">Brand content</span><span class="credit-nom">Twitter · Renault · Dyson · Nikon · Guerlain</span></li><li style="--i:9"><span class="credit-role">Fondateur</span><span class="credit-nom">311 Films</span></li>
+    </ol>
+  </div>
+</section>
+<section class="moteur" id="moteur">
+  <figure class="media moteur-media" data-grok data-fx="onde" style="--cadrage:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/savoir-faire-plateau-mobile-640.webp 640w, /assets/images/grok/savoir-faire-plateau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/savoir-faire-plateau-1280.webp" srcset="/assets/images/grok/savoir-faire-plateau-640.webp 640w, /assets/images/grok/savoir-faire-plateau-1280.webp 1280w, /assets/images/grok/savoir-faire-plateau-1920.webp 1920w" sizes="100vw" alt="Un plateau de tournage la nuit : caméra sur travelling, projecteur et fumée" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur moteur-texte">
+    <h2 class="moteur-titre" data-anime="lettres">Moteur ?</h2>
+    <p data-anime="mots">Une pub, une campagne, un format vertical pour la semaine prochaine : racontez-le à Jean.</p>
+    <p class="moteur-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Parler de votre projet</a><a class="lien-fleche" href="tel:+33662198835">06 62 19 88 35</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><img class="pied-logo" src="/assets/images/logo-clair.svg" alt="311 Films" width="120" height="94"></p>
+      <p>3 place Jules-Ferry, 92120 Montrouge<br><a href="tel:+33662198835">06 62 19 88 35</a><br><a href="mailto:jean@311films.com">jean@311films.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre 311</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/311_films/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33662198835">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+</div>
+</body>
+</html>

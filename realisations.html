@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations · 311 Films</title>
+<meta name="description" content="Publicités TV, films digitaux, formats verticaux et affiches produits par 311 Films pour la Région Île-de-France, Citroën, Snapchat et d’autres marques.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://311films-maquette.vercel.app/realisations">
+<style>:root{--fond:#0F0E0D;--texte:#EFEAE0;--voile-fond:#0F0E0D;--ouverture-fond:#0F0E0D;--menu-fond:#0F0E0D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F0E0D">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="311 Films">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisations · 311 Films">
+<meta property="og:description" content="Publicités TV, films digitaux, formats verticaux et affiches produits par 311 Films pour la Région Île-de-France, Citroën, Snapchat et d’autres marques.">
+<meta property="og:url" content="https://311films-maquette.vercel.app/realisations">
+<meta property="og:image" content="https://311films-maquette.vercel.app/assets/partage/realisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réalisations de 311 Films : films, formats verticaux et affiches">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"311 Films","url":"https://311films-maquette.vercel.app/","email":"jean@311films.com","telephone":"+33662198835","address":{"@type":"PostalAddress","streetAddress":"3 place Jules-Ferry","postalCode":"92120","addressLocality":"Montrouge","addressCountry":"FR"},"sameAs":["https://www.instagram.com/311_films/"],"founder":{"@type":"Person","name":"Jean Klotz","jobTitle":"Producteur créatif"},"description":"Société de production audiovisuelle : publicités TV, films digitaux, formats verticaux, photo et print, de la conception à la post-production."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="75"><span data-voile-libelle>Réalisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="amorce-bande amorce-bande--haut"></span><span class="amorce-bande amorce-bande--bas"></span>
+  <div class="amorce">
+    <span class="amorce-cercle"></span><span class="amorce-balai"></span><span class="amorce-croix"></span>
+    <span class="amorce-chiffre" data-n="0">3</span><span class="amorce-chiffre" data-n="1">1</span><span class="amorce-chiffre" data-n="2">1</span>
+  </div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="200" height="157" data-ouverture-objet>
+  <p class="ouverture-ligne">Production audiovisuelle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="311 Films" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="56" height="44"><span class="visuellement-cache">311 Films</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="real-ouv" id="debut">
+  <div class="conteneur real-ouv-texte">
+    <p class="surtitre">Réalisations</p>
+    <h1 class="real-titre">Des films pour tous les écrans.</h1>
+    <div class="real-ouv-bas">
+      <p class="real-intro masque-ecran-bas">Publicités télé, films digitaux, formats verticaux pour les réseaux, photos et affiches : une sélection des projets produits par 311 Films.</p>
+      <p class="real-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale>Parler de votre projet</a><span class="real-info" data-info-cle>49 projets · TV &amp; digital, vertical, print</span></p>
+    </div>
+  </div>
+  <div class="pellicule" data-iris-centre aria-hidden="true">
+    <div class="pellicule-piste" data-effet="pellicule">
+      <span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-1-600.webp" srcset="/assets/images/image-film-1-360.webp 360w, /assets/images/image-film-1-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-2-600.webp" srcset="/assets/images/image-film-2-360.webp 360w, /assets/images/image-film-2-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-3-600.webp" srcset="/assets/images/image-film-3-360.webp 360w, /assets/images/image-film-3-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-4-600.webp" srcset="/assets/images/image-film-4-360.webp 360w, /assets/images/image-film-4-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-5-600.webp" srcset="/assets/images/image-film-5-360.webp 360w, /assets/images/image-film-5-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-6-600.webp" srcset="/assets/images/image-film-6-360.webp 360w, /assets/images/image-film-6-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-7-600.webp" srcset="/assets/images/image-film-7-360.webp 360w, /assets/images/image-film-7-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-8-600.webp" srcset="/assets/images/image-film-8-360.webp 360w, /assets/images/image-film-8-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-9-600.webp" srcset="/assets/images/image-film-9-360.webp 360w, /assets/images/image-film-9-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span class="pellicule-image"><figure class="media pellicule-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/image-film-10-600.webp" srcset="/assets/images/image-film-10-360.webp 360w, /assets/images/image-film-10-600.webp 600w" sizes="(max-width: 760px) 50vw, 22vw" alt="" width="600" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+    </div>
+  </div>
+</section>
+<section class="real-liste" id="liste" aria-labelledby="liste-titre">
+  <div class="real-barre">
+    <div class="conteneur real-barre-dedans">
+      <h2 id="liste-titre" class="visuellement-cache">Filtrer les réalisations</h2>
+      <div class="filtres" role="group" aria-label="Filtrer les réalisations">
+        <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout<span class="filtre-n">49</span></button><button type="button" class="filtre" data-filtre="tv" aria-pressed="false">TV &amp; digital<span class="filtre-n">13</span></button><button type="button" class="filtre" data-filtre="vertical" aria-pressed="false">Vertical<span class="filtre-n">11</span></button><button type="button" class="filtre" data-filtre="print" aria-pressed="false">Photo &amp; print<span class="filtre-n">25</span></button>
+      </div>
+      <p class="real-compte" aria-live="polite" data-compte data-modele="{n} projets">49 projets</p>
+    </div>
+  </div>
+  <ul class="conteneur real-grille" data-effet="cartes">
+    <li class="carte-real carte-real--tv" id="labaz-concert" data-categorie="tv">
+      <a class="carte-lien" href="#labaz-concert" data-sans-transition data-ouvre="labaz-concert" data-video="/assets/videos/tv-16.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-16-1600.webp" srcset="/assets/images/real-tv-16-480.webp 480w, /assets/images/real-tv-16-960.webp 960w, /assets/images/real-tv-16-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="LABAZ · « T’es plus en file d’attente qu’en concert »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « T’es plus en file d’attente qu’en concert »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-rouge" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-rouge" data-sans-transition data-ouvre="citroen-rouge" data-video="/assets/videos/tv-18.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-18-1080.webp" srcset="/assets/images/real-tv-18-360.webp 360w, /assets/images/real-tv-18-540.webp 540w, /assets/images/real-tv-18-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · sur le stand" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · sur le stand</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="jeux-lou" data-categorie="print">
+      <a class="carte-lien" href="#jeux-lou" data-sans-transition data-ouvre="jeux-lou">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-13-1400.webp" srcset="/assets/images/real-print-13-480.webp 480w, /assets/images/real-print-13-800.webp 800w, /assets/images/real-print-13-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="region-saut" data-categorie="tv">
+      <a class="carte-lien" href="#region-saut" data-sans-transition data-ouvre="region-saut">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-1-1600.webp" srcset="/assets/images/real-tv-1-480.webp 480w, /assets/images/real-tv-1-960.webp 960w, /assets/images/real-tv-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Photo · le saut" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Photo · le saut</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-tour" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-tour" data-sans-transition data-ouvre="citroen-tour" data-video="/assets/videos/tv-9.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-9-1080.webp" srcset="/assets/images/real-tv-9-360.webp 360w, /assets/images/real-tv-9-540.webp 540w, /assets/images/real-tv-9-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · la tour de voitures" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · la tour de voitures</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="snapchat" data-categorie="tv">
+      <a class="carte-lien" href="#snapchat" data-sans-transition data-ouvre="snapchat">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-5-1600.webp" srcset="/assets/images/real-tv-5-480.webp 480w, /assets/images/real-tv-5-960.webp 960w, /assets/images/real-tv-5-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film digital · le portrait animé" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Snapchat</strong><span>Film digital · le portrait animé</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="labaz-partie" data-categorie="tv">
+      <a class="carte-lien" href="#labaz-partie" data-sans-transition data-ouvre="labaz-partie" data-video="/assets/videos/tv-15.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-15-1600.webp" srcset="/assets/images/real-tv-15-480.webp 480w, /assets/images/real-tv-15-960.webp 960w, /assets/images/real-tv-15-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « Tu dis j’arrive alors que t’es pas partie »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="sophie" data-categorie="print">
+      <a class="carte-lien" href="#sophie" data-sans-transition data-ouvre="sophie">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-6-1600.webp" srcset="/assets/images/real-print-6-480.webp 480w, /assets/images/real-print-6-960.webp 960w, /assets/images/real-print-6-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie », Sophie" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie », Sophie</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-coffre" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-coffre" data-sans-transition data-ouvre="citroen-coffre" data-video="/assets/videos/tv-12.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-12-1080.webp" srcset="/assets/images/real-tv-12-360.webp 360w, /assets/images/real-tv-12-540.webp 540w, /assets/images/real-tv-12-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · le coffre" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · le coffre</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="plongeon" data-categorie="tv">
+      <a class="carte-lien" href="#plongeon" data-sans-transition data-ouvre="plongeon">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-2-1600.webp" srcset="/assets/images/real-tv-2-480.webp 480w, /assets/images/real-tv-2-960.webp 960w, /assets/images/real-tv-2-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film digital · le plongeon" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Film digital</strong><span>Film digital · le plongeon</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="salle" data-categorie="tv">
+      <a class="carte-lien" href="#salle" data-sans-transition data-ouvre="salle">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-10-1600.webp" srcset="/assets/images/real-tv-10-480.webp 480w, /assets/images/real-tv-10-960.webp 960w, /assets/images/real-tv-10-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film · dans la salle" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Alterna Energies</strong><span>Film · dans la salle</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="labaz-banc" data-categorie="tv">
+      <a class="carte-lien" href="#labaz-banc" data-sans-transition data-ouvre="labaz-banc" data-video="/assets/videos/tv-14.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-14-1600.webp" srcset="/assets/images/real-tv-14-480.webp 480w, /assets/images/real-tv-14-960.webp 960w, /assets/images/real-tv-14-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="LABAZ · « T’es titulaire sur le banc »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « T’es titulaire sur le banc »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="labaz-voltaire" data-categorie="tv">
+      <a class="carte-lien" href="#labaz-voltaire" data-sans-transition data-ouvre="labaz-voltaire" data-video="/assets/videos/tv-17.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-17-1600.webp" srcset="/assets/images/real-tv-17-480.webp 480w, /assets/images/real-tv-17-960.webp 960w, /assets/images/real-tv-17-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="LABAZ · « Pour toi Voltaire c’est une station de métro »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « Pour toi Voltaire c’est une station de métro »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="labaz-bons-plans" data-categorie="tv">
+      <a class="carte-lien" href="#labaz-bons-plans" data-sans-transition data-ouvre="labaz-bons-plans">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-3-1600.webp" srcset="/assets/images/real-tv-3-480.webp 480w, /assets/images/real-tv-3-960.webp 960w, /assets/images/real-tv-3-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="LABAZ · « L’appli 100 % bons plans »" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « L’appli 100 % bons plans »</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="regard" data-categorie="tv">
+      <a class="carte-lien" href="#regard" data-sans-transition data-ouvre="regard">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-7-1600.webp" srcset="/assets/images/real-tv-7-480.webp 480w, /assets/images/real-tv-7-960.webp 960w, /assets/images/real-tv-7-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film digital · le regard" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Film digital</strong><span>Film digital · le regard</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="citroen-bache" data-categorie="tv">
+      <a class="carte-lien" href="#citroen-bache" data-sans-transition data-ouvre="citroen-bache">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-25-960.webp" srcset="/assets/images/real-tv-25-480.webp 480w, /assets/images/real-tv-25-960.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film · la bâche" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Film · la bâche</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="cour" data-categorie="tv">
+      <a class="carte-lien" href="#cour" data-sans-transition data-ouvre="cour">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-6-1600.webp" srcset="/assets/images/real-tv-6-480.webp 480w, /assets/images/real-tv-6-960.webp 960w, /assets/images/real-tv-6-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film digital · la cour de récréation" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Film digital</strong><span>Film digital · la cour de récréation</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--tv" id="deux-visages" data-categorie="tv">
+      <a class="carte-lien" href="#deux-visages" data-sans-transition data-ouvre="deux-visages">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-8-1600.webp" srcset="/assets/images/real-tv-8-480.webp 480w, /assets/images/real-tv-8-960.webp 960w, /assets/images/real-tv-8-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Film digital · deux visages" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Film digital</strong><span>Film digital · deux visages</span><em>TV &amp; digital · 16:9</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-19" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-19" data-sans-transition data-ouvre="citroen-19" data-video="/assets/videos/tv-19.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-19-1080.webp" srcset="/assets/images/real-tv-19-360.webp 360w, /assets/images/real-tv-19-540.webp 540w, /assets/images/real-tv-19-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · le détail" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · le détail</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-13" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-13" data-sans-transition data-ouvre="citroen-13" data-video="/assets/videos/tv-13.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-13-1080.webp" srcset="/assets/images/real-tv-13-360.webp 360w, /assets/images/real-tv-13-540.webp 540w, /assets/images/real-tv-13-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · le présentateur" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · le présentateur</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-20" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-20" data-sans-transition data-ouvre="citroen-20" data-video="/assets/videos/tv-20.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-20-1080.webp" srcset="/assets/images/real-tv-20-360.webp 360w, /assets/images/real-tv-20-540.webp 540w, /assets/images/real-tv-20-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · de face" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · de face</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-21" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-21" data-sans-transition data-ouvre="citroen-21" data-video="/assets/videos/tv-21.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-21-1080.webp" srcset="/assets/images/real-tv-21-360.webp 360w, /assets/images/real-tv-21-540.webp 540w, /assets/images/real-tv-21-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · au volant" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · au volant</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-22" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-22" data-sans-transition data-ouvre="citroen-22" data-video="/assets/videos/tv-22.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-22-1080.webp" srcset="/assets/images/real-tv-22-360.webp 360w, /assets/images/real-tv-22-540.webp 540w, /assets/images/real-tv-22-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · sur le stand" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · sur le stand</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-23" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-23" data-sans-transition data-ouvre="citroen-23" data-video="/assets/videos/tv-23.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-23-1080.webp" srcset="/assets/images/real-tv-23-360.webp 360w, /assets/images/real-tv-23-540.webp 540w, /assets/images/real-tv-23-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · à l’arrière" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · à l’arrière</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-24" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-24" data-sans-transition data-ouvre="citroen-24" data-video="/assets/videos/tv-24.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-24-1080.webp" srcset="/assets/images/real-tv-24-360.webp 360w, /assets/images/real-tv-24-540.webp 540w, /assets/images/real-tv-24-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · la présentatrice" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · la présentatrice</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-11" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-11" data-sans-transition data-ouvre="citroen-11" data-video="/assets/videos/tv-11.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-11-1080.webp" srcset="/assets/images/real-tv-11-360.webp 360w, /assets/images/real-tv-11-540.webp 540w, /assets/images/real-tv-11-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · l’intérieur" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · l’intérieur</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-1" data-categorie="print">
+      <a class="carte-lien" href="#affiche-1" data-sans-transition data-ouvre="affiche-1">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-1-1400.webp" srcset="/assets/images/real-print-1-480.webp 480w, /assets/images/real-print-1-800.webp 800w, /assets/images/real-print-1-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « T’es plus en file d’attente qu’en concert »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « T’es plus en file d’attente qu’en concert »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-2" data-categorie="print">
+      <a class="carte-lien" href="#affiche-2" data-sans-transition data-ouvre="affiche-2">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-2-1400.webp" srcset="/assets/images/real-print-2-480.webp 480w, /assets/images/real-print-2-800.webp 800w, /assets/images/real-print-2-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-3" data-categorie="print">
+      <a class="carte-lien" href="#affiche-3" data-sans-transition data-ouvre="affiche-3">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-3-1400.webp" srcset="/assets/images/real-print-3-480.webp 480w, /assets/images/real-print-3-800.webp 800w, /assets/images/real-print-3-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « T’es titulaire sur le banc »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « T’es titulaire sur le banc »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-4" data-categorie="print">
+      <a class="carte-lien" href="#affiche-4" data-sans-transition data-ouvre="affiche-4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-4-1400.webp" srcset="/assets/images/real-print-4-480.webp 480w, /assets/images/real-print-4-800.webp 800w, /assets/images/real-print-4-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-22" data-categorie="print">
+      <a class="carte-lien" href="#affiche-22" data-sans-transition data-ouvre="affiche-22">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-22-1400.webp" srcset="/assets/images/real-print-22-480.webp 480w, /assets/images/real-print-22-800.webp 800w, /assets/images/real-print-22-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Quand tu as le talent »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Quand tu as le talent »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-23" data-categorie="print">
+      <a class="carte-lien" href="#affiche-23" data-sans-transition data-ouvre="affiche-23">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-23-1400.webp" srcset="/assets/images/real-print-23-480.webp 480w, /assets/images/real-print-23-800.webp 800w, /assets/images/real-print-23-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Quand tu payes juste le pop-corn »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Quand tu payes juste le pop-corn »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-20" data-categorie="print">
+      <a class="carte-lien" href="#affiche-20" data-sans-transition data-ouvre="affiche-20">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-20-1600.webp" srcset="/assets/images/real-print-20-480.webp 480w, /assets/images/real-print-20-960.webp 960w, /assets/images/real-print-20-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Quand t’as 100 € pour t’acheter un vélo »" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Quand t’as 100 € pour t’acheter un vélo »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-21" data-categorie="print">
+      <a class="carte-lien" href="#affiche-21" data-sans-transition data-ouvre="affiche-21">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-21-1600.webp" srcset="/assets/images/real-print-21-480.webp 480w, /assets/images/real-print-21-960.webp 960w, /assets/images/real-print-21-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · LABAZ · « Quand tu ne rates aucun bon plan »" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · LABAZ · « Quand tu ne rates aucun bon plan »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-12" data-categorie="print">
+      <a class="carte-lien" href="#affiche-12" data-sans-transition data-ouvre="affiche-12">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-12-1400.webp" srcset="/assets/images/real-print-12-480.webp 480w, /assets/images/real-print-12-800.webp 800w, /assets/images/real-print-12-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Matthieu, Laura et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Matthieu, Laura et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-14" data-categorie="print">
+      <a class="carte-lien" href="#affiche-14" data-sans-transition data-ouvre="affiche-14">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-14-1400.webp" srcset="/assets/images/real-print-14-480.webp 480w, /assets/images/real-print-14-800.webp 800w, /assets/images/real-print-14-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Caroline, Ulysse et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Caroline, Ulysse et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-15" data-categorie="print">
+      <a class="carte-lien" href="#affiche-15" data-sans-transition data-ouvre="affiche-15">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-15-1400.webp" srcset="/assets/images/real-print-15-480.webp 480w, /assets/images/real-print-15-800.webp 800w, /assets/images/real-print-15-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Dominique, Pierre-Louis et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Dominique, Pierre-Louis et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-16" data-categorie="print">
+      <a class="carte-lien" href="#affiche-16" data-sans-transition data-ouvre="affiche-16">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-16-1400.webp" srcset="/assets/images/real-print-16-480.webp 480w, /assets/images/real-print-16-800.webp 800w, /assets/images/real-print-16-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Mélanie, Mehdi et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Mélanie, Mehdi et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-17" data-categorie="print">
+      <a class="carte-lien" href="#affiche-17" data-sans-transition data-ouvre="affiche-17">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-17-1400.webp" srcset="/assets/images/real-print-17-480.webp 480w, /assets/images/real-print-17-800.webp 800w, /assets/images/real-print-17-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Nicole, Sergei, Stella et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-18" data-categorie="print">
+      <a class="carte-lien" href="#affiche-18" data-sans-transition data-ouvre="affiche-18">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-18-1400.webp" srcset="/assets/images/real-print-18-480.webp 480w, /assets/images/real-print-18-800.webp 800w, /assets/images/real-print-18-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Ibrahima et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Ibrahima et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-19" data-categorie="print">
+      <a class="carte-lien" href="#affiche-19" data-sans-transition data-ouvre="affiche-19">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-19-1400.webp" srcset="/assets/images/real-print-19-480.webp 480w, /assets/images/real-print-19-800.webp 800w, /assets/images/real-print-19-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Yann, Malka, Inès et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Yann, Malka, Inès et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-5" data-categorie="print">
+      <a class="carte-lien" href="#affiche-5" data-sans-transition data-ouvre="affiche-5">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-5-1600.webp" srcset="/assets/images/real-print-5-480.webp 480w, /assets/images/real-print-5-960.webp 960w, /assets/images/real-print-5-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · Karim" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · Karim</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-7" data-categorie="print">
+      <a class="carte-lien" href="#affiche-7" data-sans-transition data-ouvre="affiche-7">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-7-1600.webp" srcset="/assets/images/real-print-7-480.webp 480w, /assets/images/real-print-7-960.webp 960w, /assets/images/real-print-7-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · Agnès" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · Agnès</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-8" data-categorie="print">
+      <a class="carte-lien" href="#affiche-8" data-sans-transition data-ouvre="affiche-8">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-8-1600.webp" srcset="/assets/images/real-print-8-480.webp 480w, /assets/images/real-print-8-960.webp 960w, /assets/images/real-print-8-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · Eliott" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · Eliott</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-9" data-categorie="print">
+      <a class="carte-lien" href="#affiche-9" data-sans-transition data-ouvre="affiche-9">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-9-1600.webp" srcset="/assets/images/real-print-9-480.webp 480w, /assets/images/real-print-9-960.webp 960w, /assets/images/real-print-9-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · France et Claude" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · France et Claude</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-10" data-categorie="print">
+      <a class="carte-lien" href="#affiche-10" data-sans-transition data-ouvre="affiche-10">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-10-1600.webp" srcset="/assets/images/real-print-10-480.webp 480w, /assets/images/real-print-10-960.webp 960w, /assets/images/real-print-10-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · Inès" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · Inès</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="affiche-11" data-categorie="print">
+      <a class="carte-lien" href="#affiche-11" data-sans-transition data-ouvre="affiche-11">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-11-1600.webp" srcset="/assets/images/real-print-11-480.webp 480w, /assets/images/real-print-11-960.webp 960w, /assets/images/real-print-11-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie » · Kylian" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie » · Kylian</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-24" data-categorie="print">
+      <a class="carte-lien" href="#affiche-24" data-sans-transition data-ouvre="affiche-24">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-24-800.webp" srcset="/assets/images/real-print-24-480.webp 480w, /assets/images/real-print-24-800.webp 800w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Maintenant c’est à vous » · le métro" width="800" height="1143" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Maintenant c’est à vous » · le métro</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print" id="affiche-25" data-categorie="print">
+      <a class="carte-lien" href="#affiche-25" data-sans-transition data-ouvre="affiche-25">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-25-800.webp" srcset="/assets/images/real-print-25-480.webp 480w, /assets/images/real-print-25-800.webp 800w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Maintenant c’est à vous » · les amis" width="800" height="1143" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Maintenant c’est à vous » · les amis</span><em>Photo &amp; print</em></span>
+      </a>
+    </li>
+  </ul>
+</section>
+<section class="bande-appel fond-clair" id="appel">
+  <div class="conteneur bande-appel-dedans">
+    <h2 data-anime="lignes">Votre film manque à la liste ?</h2>
+    <p data-anime="mots">Racontez-le à Jean : il vous répond lui-même.</p>
+    <p><a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Écrire à Jean</a></p>
+  </div>
+</section>
+<div class="visionneuse" data-visionneuse data-recouvrement hidden role="dialog" aria-modal="true" aria-label="Visionneuse des réalisations">
+  <figure class="visionneuse-cadre"><div class="visionneuse-media" data-v-media></div><figcaption class="visionneuse-legende" data-v-legende></figcaption></figure>
+  <button type="button" class="v-bouton v-fermer" data-v-fermer aria-label="Fermer la visionneuse">×</button>
+  <button type="button" class="v-bouton v-prec" data-v-prec aria-label="Film précédent">←</button>
+  <button type="button" class="v-bouton v-suiv" data-v-suiv aria-label="Film suivant">→</button>
+</div>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><img class="pied-logo" src="/assets/images/logo-clair.svg" alt="311 Films" width="120" height="94"></p>
+      <p>3 place Jules-Ferry, 92120 Montrouge<br><a href="tel:+33662198835">06 62 19 88 35</a><br><a href="mailto:jean@311films.com">jean@311films.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre 311</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/311_films/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33662198835">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+</div>
+</body>
+</html>

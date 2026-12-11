@@ -1,0 +1,204 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "accueil-ouverture-1280.webp",
+      "poids": 50592,
+      "sujet": {
+        "x": 663,
+        "y": 0,
+        "l": 472,
+        "h": 503
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 56,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/contact-1280.webp",
+      "poids": 55953,
+      "sujet": {
+        "x": 660,
+        "y": 0,
+        "l": 355,
+        "h": 487
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 52,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "jean-klotz",
+      "langue": "fr",
+      "fichier": "assets/partage/jean-klotz-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/table-de-montage-1280.webp",
+      "poids": 63776,
+      "sujet": {
+        "x": 727,
+        "y": 35,
+        "l": 351,
+        "h": 420
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "realisations",
+      "langue": "fr",
+      "fichier": "assets/partage/realisations-fr.jpg",
+      "gabarit": "droite",
+      "image": "real-tv-2-1600.webp",
+      "poids": 76427,
+      "sujet": {
+        "x": 635,
+        "y": 275,
+        "l": 525,
+        "h": 330
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 29,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "savoir-faire",
+      "langue": "fr",
+      "fichier": "assets/partage/savoir-faire-fr.jpg",
+      "gabarit": "plein",
+      "image": "grok/savoir-faire-plateau-1280.webp",
+      "poids": 45106,
+      "sujet": {
+        "x": 676,
+        "y": 105,
+        "l": 263,
+        "h": 225
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 404,
+          "l": 820,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 820,
+          "h": 35
+        },
+        {
+          "x": 1072,
+          "y": 518,
+          "l": 64,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

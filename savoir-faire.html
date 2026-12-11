@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Savoir-faire · 311 Films</title>
+<meta name="description" content="Création de contenus, production et post-production : 311 Films intervient dès la conception et livre des films clé en main.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://311films-maquette.vercel.app/savoir-faire">
+<style>:root{--fond:#0F0E0D;--texte:#EFEAE0;--voile-fond:#0F0E0D;--ouverture-fond:#0F0E0D;--menu-fond:#0F0E0D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F0E0D">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="311 Films">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Savoir-faire · 311 Films">
+<meta property="og:description" content="Création de contenus, production et post-production : 311 Films intervient dès la conception et livre des films clé en main.">
+<meta property="og:url" content="https://311films-maquette.vercel.app/savoir-faire">
+<meta property="og:image" content="https://311films-maquette.vercel.app/assets/partage/savoir-faire-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Savoir-faire de 311 Films : un plateau de tournage la nuit">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"311 Films","url":"https://311films-maquette.vercel.app/","email":"jean@311films.com","telephone":"+33662198835","address":{"@type":"PostalAddress","streetAddress":"3 place Jules-Ferry","postalCode":"92120","addressLocality":"Montrouge","addressCountry":"FR"},"sameAs":["https://www.instagram.com/311_films/"],"founder":{"@type":"Person","name":"Jean Klotz","jobTitle":"Producteur créatif"},"description":"Société de production audiovisuelle : publicités TV, films digitaux, formats verticaux, photo et print, de la conception à la post-production."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="96" height="75"><span data-voile-libelle>Savoir-faire</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="amorce-bande amorce-bande--haut"></span><span class="amorce-bande amorce-bande--bas"></span>
+  <div class="amorce">
+    <span class="amorce-cercle"></span><span class="amorce-balai"></span><span class="amorce-croix"></span>
+    <span class="amorce-chiffre" data-n="0">3</span><span class="amorce-chiffre" data-n="1">1</span><span class="amorce-chiffre" data-n="2">1</span>
+  </div>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="200" height="157" data-ouverture-objet>
+  <p class="ouverture-ligne">Production audiovisuelle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="311 Films" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="56" height="44"><span class="visuellement-cache">311 Films</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="sf-ouv" id="debut">
+  <div class="sf-ouv-texte">
+    <p class="surtitre">Savoir-faire</p>
+    <h1 class="sf-titre">Trois métiers, un seul plateau.</h1>
+    <p class="sf-intro masque-ecran-bas">311 Films intervient dès la conception et propose des solutions clé en main : on écrit, on tourne, on monte, on livre.</p>
+    <p class="sf-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parler de votre projet</a></p>
+    <p class="sf-info" data-info-cle>Création · production · post-production</p>
+  </div>
+  <div class="viseur" data-iris-centre>
+    <figure class="media viseur-media" data-grok data-prioritaire style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/savoir-faire-plateau-mobile-640.webp 640w, /assets/images/grok/savoir-faire-plateau-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/savoir-faire-plateau-1280.webp" srcset="/assets/images/grok/savoir-faire-plateau-640.webp 640w, /assets/images/grok/savoir-faire-plateau-1280.webp 1280w, /assets/images/grok/savoir-faire-plateau-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Un plateau de tournage la nuit : caméra sur travelling, lumières et fumée" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <span class="viseur-coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="viseur-centre" aria-hidden="true"></span>
+  </div>
+</section>
+<section class="sf-chapitre sf-creation" id="creation">
+  <div class="conteneur sf-grille">
+    <div class="sf-texte">
+      <p class="surtitre">Création</p>
+      <h2 data-anime="lignes">Création de contenus</h2>
+      <p data-anime="mots">Le bon format pour le bon écran, décidé avec vous avant le premier jour de tournage.</p>
+      <figure class="media sf-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/creation-1168.webp" srcset="/assets/images/grok/creation-480.webp 480w, /assets/images/grok/creation-640.webp 640w, /assets/images/grok/creation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Un story-board au crayon épinglé au mur, un viseur de réalisateur sur la table" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <div class="feuille" data-effet="feuille-de-service">
+      <p class="feuille-titre"><span>Feuille de service</span><span aria-hidden="true">311 Films</span></p>
+      <ul class="feuille-liste">
+        <li style="--i:0"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Films digitaux</span></li><li style="--i:1"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Publicités TV</span></li><li style="--i:2"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Photographie</span></li><li style="--i:3"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Graphisme</span></li><li style="--i:4"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Live stream multicam</span></li><li style="--i:5"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Films d’animation</span></li><li style="--i:6"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Motion design</span></li><li style="--i:7"><span class="case" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5 L8.5 15 L16 5"/></svg></span><span>Reportages et captations d’événements</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="sf-chapitre sf-production fond-clair" id="production">
+  <div class="conteneur sf-grille sf-grille--inverse">
+    <div class="sf-texte">
+      <p class="surtitre">Production</p>
+      <h2 data-anime="lignes">Production</h2>
+      <p data-anime="mots">Fiction, documentaire, prise de vue réelle, motion design ou animation : 311 Films monte l’équipe et conduit le projet, dès la conception.</p>
+      <ul class="sf-liste-grande" data-anime="cascade"><li>Fictions</li><li>Documentaires</li><li>Prise de vue réelle</li><li>Motion design</li><li>Animation</li></ul>
+      <p class="tampon">Clé en main</p>
+    </div>
+    <div class="sf-prod-visuel">
+      <figure class="media sf-media sf-media--grand" data-grok data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/production-1168.webp" srcset="/assets/images/grok/production-480.webp 480w, /assets/images/grok/production-640.webp 640w, /assets/images/grok/production-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Une caméra de cinéma en gros plan sur un plateau, bague de mise au point" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <svg class="bague" viewBox="0 0 200 200" aria-hidden="true" data-effet="bague" data-audit-ignorer>
+        <g class="bague-tourne">
+          <circle cx="100" cy="100" r="92" fill="#0F0E0D" stroke="#EFEAE0" stroke-width="2"/>
+          <circle cx="100" cy="100" r="62" fill="#1B1915" stroke="#5A544B" stroke-width="1"/>
+          <line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(0 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(5 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(10 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(15 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(20 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(25 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(30 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(35 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(40 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(45 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(50 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(55 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(60 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(65 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(70 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(75 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(80 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(85 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(90 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(95 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(100 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(105 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(110 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(115 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(120 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(125 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(130 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(135 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(140 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(145 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(150 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(155 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(160 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(165 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(170 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(175 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(180 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(185 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(190 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(195 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(200 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(205 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(210 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(215 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(220 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(225 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(230 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(235 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(240 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(245 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(250 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(255 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(260 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(265 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(270 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(275 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(280 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(285 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(290 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(295 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(300 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(305 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(310 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(315 100 100)"/><line x1="100" y1="10" x2="100" y2="24" stroke="#EFEAE0" stroke-width="2" transform="rotate(320 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(325 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(330 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(335 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(340 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(345 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(350 100 100)"/><line x1="100" y1="10" x2="100" y2="17" stroke="#EFEAE0" stroke-width="1" transform="rotate(355 100 100)"/>
+          <text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(-120 100 100)">0,5</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(-90 100 100)">0,7</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(-60 100 100)">1</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(-30 100 100)">1,5</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(0 100 100)">2</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(30 100 100)">3</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(60 100 100)">5</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(90 100 100)">10</text><text x="100" y="40" text-anchor="middle" fill="#EFEAE0" font-size="14" font-family="Antonio, sans-serif" transform="rotate(120 100 100)">∞</text>
+        </g>
+        <path d="M100 2 L94 -8 L106 -8 Z" fill="#D7301F" transform="translate(0 6)"/>
+        <text x="100" y="106" text-anchor="middle" fill="#EFEAE0" font-size="13" font-family="Antonio, sans-serif">m</text>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="sf-chapitre sf-post" id="post-production">
+  <div class="conteneur">
+    <div class="sf-post-tete">
+      <div>
+        <p class="surtitre">Post-production</p>
+        <h2 data-anime="lignes">Post-production</h2>
+      </div>
+      <p data-anime="mots">Le film se finit en salle : l’image, les titres, le son et la musique, jusqu’à la copie finale.</p>
+    </div>
+    <div class="etalonnage">
+      <div class="etalonnage-image">
+        <figure class="media etal-avant" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/post-production-plat-1168.webp" srcset="/assets/images/grok/post-production-plat-480.webp 480w, /assets/images/grok/post-production-plat-640.webp 640w, /assets/images/grok/post-production-plat-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 70vw" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="etal-apres" data-effet="etalonnage"><figure class="media etal-apres-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/post-production-1168.webp" srcset="/assets/images/grok/post-production-480.webp 480w, /assets/images/grok/post-production-640.webp 640w, /assets/images/grok/post-production-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 70vw" alt="Une salle d’étalonnage : pupitre à trois boules et grands écrans" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure></div>
+        <span class="etal-tete" aria-hidden="true"></span>
+        <p class="etal-libelle etal-libelle--avant">Avant étalonnage</p>
+        <p class="etal-libelle etal-libelle--apres">Après étalonnage</p>
+      </div>
+      <ol class="pistes-post" data-anime="cascade">
+        <li style="--i:0"><span class="piste-code" aria-hidden="true">V1</span><span class="piste-nom">Habillage graphique</span><span class="piste-barre" aria-hidden="true"></span></li><li style="--i:1"><span class="piste-code" aria-hidden="true">V2</span><span class="piste-nom">Sous-titrage</span><span class="piste-barre" aria-hidden="true"></span></li><li style="--i:2"><span class="piste-code" aria-hidden="true">A3</span><span class="piste-nom">Création musicale</span><span class="piste-barre" aria-hidden="true"></span></li><li style="--i:3"><span class="piste-code" aria-hidden="true">A4</span><span class="piste-nom">Retouche photo</span><span class="piste-barre" aria-hidden="true"></span></li><li style="--i:4"><span class="piste-code" aria-hidden="true">A5</span><span class="piste-nom">Design sonore</span><span class="piste-barre" aria-hidden="true"></span></li><li style="--i:5"><span class="piste-code" aria-hidden="true">A6</span><span class="piste-nom">Étalonnage</span><span class="piste-barre" aria-hidden="true"></span></li>
+      </ol>
+    </div>
+    <p class="mention-donnees">Démonstration : l’image avant est une version désaturée de l’illustration.</p>
+  </div>
+</section>
+<section class="action-fin" id="appel">
+  <span class="action-claquoir" aria-hidden="true" data-effet="claquoir-fin"></span>
+  <div class="conteneur action-fin-dedans">
+    <h2 data-anime="lignes">Un film à faire ?</h2>
+    <p data-anime="mots">Décrivez le format, l’écran et l’échéance : Jean revient vers vous.</p>
+    <p><a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Décrire votre projet</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><img class="pied-logo" src="/assets/images/logo-clair.svg" alt="311 Films" width="120" height="94"></p>
+      <p>3 place Jules-Ferry, 92120 Montrouge<br><a href="tel:+33662198835">06 62 19 88 35</a><br><a href="mailto:jean@311films.com">jean@311films.com</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li><a href="/jean-klotz" data-libelle="Jean Klotz">Jean Klotz</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre 311</strong></p>
+      <ul>
+        <li><a href="https://www.instagram.com/311_films/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33662198835">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+</div>
+</body>
+</html>

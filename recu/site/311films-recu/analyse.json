@@ -1,0 +1,5225 @@
+{
+  "dossier": "/Users/paul/Downloads/311films-recu",
+  "date": "2026-12-11T15:14:53.833Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-sombre.gif",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "gif",
+      "poids": 431456,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "logo",
+        "calme gauche/droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "photo-print.jpg",
+      "nom": "photo-print",
+      "drapeau": "produit",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 386051,
+      "transparence": false,
+      "sujet": {
+        "x": 41.5,
+        "y": 29.9,
+        "l": 42.4,
+        "h": 46.8,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        66,
+        43
+      ],
+      "cadrage_css": "66% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 76.5,
+        "bruit": 0.72,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "T'ES PLUS EN FILE · D'ATTENTE QU'EN · CONCERT ETC'EST OK · 2.908 · 86 547 · *après participation à un jeu concours sur tirage au sort / © Clovis Porcher · DES P",
+        "blocs": 16,
+        "surface": 24.9,
+        "details": [
+          {
+            "texte": "T'ES PLUS EN FILE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D'ATTENTE QU'EN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONCERT ETC'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2.908",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "86 547",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*après participation à un jeu concours sur tirage au sort / © Clovis Porcher",
+            "niveau": "marque"
+          },
+          {
+            "texte": "DES PLACES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GRATUITES SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4f6703435b63515d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-2.jpg",
+      "nom": "photo-print-2",
+      "drapeau": "produit",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 363451,
+      "transparence": false,
+      "sujet": {
+        "x": 50.7,
+        "y": 31.1,
+        "l": 27.6,
+        "h": 56.9,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        57,
+        47
+      ],
+      "cadrage_css": "57% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 70,
+        "bruit": 0.61,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TU DIS « J'ARRIVE» · ALORS QUE T'ES PAS · PARTIE ET C'EST OK · 030G · 100€ POUR · TON PASSE · IMAGINE R SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger",
+        "blocs": 16,
+        "surface": 26.4,
+        "details": [
+          {
+            "texte": "TU DIS « J'ARRIVE»",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ALORS QUE T'ES PAS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARTIE ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "030G",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TON PASSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IMAGINE R SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "534b5f1d7977070f",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-3.jpg",
+      "nom": "photo-print-3",
+      "drapeau": "produit",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 410595,
+      "transparence": false,
+      "sujet": {
+        "x": 41.8,
+        "y": 31.3,
+        "l": 42.6,
+        "h": 46.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        44
+      ],
+      "cadrage_css": "60% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 76.5,
+        "bruit": 0.69,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "T'ES TITULAIRE · SUR LE BANG · ET C'EST OK · *pour les 15-17 ans lors d'une inscription auprès d'un partenaire Labaz / © Clovis Porchen · 100€ POUR · TA LICENCE",
+        "blocs": 14,
+        "surface": 20,
+        "details": [
+          {
+            "texte": "T'ES TITULAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SUR LE BANG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*pour les 15-17 ans lors d'une inscription auprès d'un partenaire Labaz / © Clovis Porchen",
+            "niveau": "marque"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TA LICENCE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Google Play",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2b73654d47434d1d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-4.jpg",
+      "nom": "photo-print-4",
+      "drapeau": "produit",
+      "largeur": 1414,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.707,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 402592,
+      "transparence": false,
+      "sujet": {
+        "x": 45.7,
+        "y": 30.7,
+        "l": 26.2,
+        "h": 58.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        46
+      ],
+      "cadrage_css": "60% 46%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 76.7,
+        "bruit": 0.59,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR TOI VOLTAIRE · C'EST UNE STATION · DE METRO · ET C'EST OK · 100€ POUR · T'ACHETER · DES LIVRES SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger dan",
+        "blocs": 18,
+        "surface": 26.7,
+        "details": [
+          {
+            "texte": "POUR TOI VOLTAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "C'EST UNE STATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE METRO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "T'ACHETER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES LIVRES SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "454543736545594d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital.jpg",
+      "nom": "tv-digital",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 713135,
+      "transparence": false,
+      "sujet": {
+        "x": 44.2,
+        "y": 31.4,
+        "l": 13.3,
+        "h": 52.2,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        41,
+        47
+      ],
+      "cadrage_css": "41% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 51.6,
+        "bruit": 1.12,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8ecefeeeea8b0f0",
+      "drapeaux": [
+        "produit",
+        "3 visages",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "tv-digital-2.png",
+      "nom": "tv-digital-2",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1136,
+      "ratio": "16:9",
+      "ratio_valeur": 1.761,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 4783714,
+      "transparence": true,
+      "sujet": {
+        "x": 6.4,
+        "y": 44.2,
+        "l": 46.9,
+        "h": 51.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        58
+      ],
+      "cadrage_css": "42% 58%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 23.3,
+        "bruit": 0.6,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c36e7696d4fcb85f",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "tv-digital-3.png",
+      "nom": "tv-digital-3",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1123,
+      "ratio": "16:9",
+      "ratio_valeur": 1.781,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 4752744,
+      "transparence": true,
+      "sujet": {
+        "x": 63.6,
+        "y": 34.9,
+        "l": 35.9,
+        "h": 64.4,
+        "source": "corps"
+      },
+      "visages": 5,
+      "cadrage": [
+        57,
+        51
+      ],
+      "cadrage_css": "57% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 23.9,
+        "bruit": 0.54,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LAPPLI · 100% · BONS PLANS",
+        "blocs": 3,
+        "surface": 7.6,
+        "details": [
+          {
+            "texte": "LAPPLI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100%",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BONS PLANS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "250d0f46474f0d09",
+      "drapeaux": [
+        "produit",
+        "5 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "photo-print-5.jpg",
+      "nom": "photo-print-5",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 343481,
+      "transparence": false,
+      "sujet": {
+        "x": 44.7,
+        "y": 14.1,
+        "l": 26.8,
+        "h": 68.8,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        61,
+        31
+      ],
+      "cadrage_css": "61% 31%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 48.4,
+        "bruit": 0.7,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "• Valenti · ine Perrin-Morali & Christophe Berlet. CD/PHOTONONSTOP · Karim, policier municipal, · suit une formation à la · vidéoprotection et rejoint · plus vi",
+        "blocs": 17,
+        "surface": 11.6,
+        "details": [
+          {
+            "texte": "• Valenti",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ine Perrin-Morali & Christophe Berlet. CD/PHOTONONSTOP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Karim, policier municipal,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "suit une formation à la",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vidéoprotection et rejoint",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "plus vite son commissariat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rénové, avec la ligne 14.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "65755d4d5d5d1d16",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-6.jpg",
+      "nom": "photo-print-6",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 316925,
+      "transparence": false,
+      "sujet": {
+        "x": 50.4,
+        "y": 12.7,
+        "l": 28.2,
+        "h": 70.5,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        30
+      ],
+      "cadrage_css": "67% 30%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 55,
+        "bruit": 0.6,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "HOTONONSTOP · Sophie, infirmière formée · par la Région, fait des économies · grâce aux tarifs réduits de la · cantine de son fils et profite · de notre nouveau",
+        "blocs": 17,
+        "surface": 13.1,
+        "details": [
+          {
+            "texte": "HOTONONSTOP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Sophie, infirmière formée",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "par la Région, fait des économies",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "grâce aux tarifs réduits de la",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cantine de son fils et profite",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de notre nouveau parc",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "à 5 minutes de chez elle.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5957574f4f4b0b17",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-7.jpg",
+      "nom": "photo-print-7",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 428535,
+      "transparence": false,
+      "sujet": {
+        "x": 56.3,
+        "y": 13.5,
+        "l": 22.9,
+        "h": 63.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        64,
+        29
+      ],
+      "cadrage_css": "64% 29%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.83,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Valentine · Agnès, agricultrice, a fait passer · son exploitation au bio, vend · ses produits en ligne et fournit · les cantines de nos lycées. · Ça change la v",
+        "blocs": 15,
+        "surface": 11.7,
+        "details": [
+          {
+            "texte": "Valentine",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Agnès, agricultrice, a fait passer",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "son exploitation au bio, vend",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ses produits en ligne et fournit",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les cantines de nos lycées.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "lledefrance.fr/maregionchangemavie",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d537374554d611c",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-8.jpg",
+      "nom": "photo-print-8",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 377695,
+      "transparence": false,
+      "sujet": {
+        "x": 48.4,
+        "y": 12,
+        "l": 18.5,
+        "h": 71.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        29
+      ],
+      "cadrage_css": "60% 29%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 48.4,
+        "bruit": 0.6,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "© Valentine Perrin-Morali & Christophe Berlet. CD/PH · TONONST · Eliott, 16 ans, étudie dans · un lycée tout neuf, a reçu · un ordinateur, des manuels · gratuit",
+        "blocs": 17,
+        "surface": 11.9,
+        "details": [
+          {
+            "texte": "© Valentine Perrin-Morali & Christophe Berlet. CD/PH",
+            "niveau": "marque"
+          },
+          {
+            "texte": "TONONST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Eliott, 16 ans, étudie dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "un lycée tout neuf, a reçu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "un ordinateur, des manuels",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "gratuits et 100€ pour faire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du sport.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "45656d2525252517",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-9.jpg",
+      "nom": "photo-print-9",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 516846,
+      "transparence": false,
+      "sujet": {
+        "x": 3.5,
+        "y": 46.8,
+        "l": 43,
+        "h": 28.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        54
+      ],
+      "cadrage_css": "36% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 54.9,
+        "bruit": 0.96,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "© Valentine Perrin-Morali & Christophe Berlet. CD/PHOTONONS · France et Claude, retraités, bénéficient · de notre mutuelle régionale plus · avantageuse, d'une m",
+        "blocs": 16,
+        "surface": 14.6,
+        "details": [
+          {
+            "texte": "© Valentine Perrin-Morali & Christophe Berlet. CD/PHOTONONS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "France et Claude, retraités, bénéficient",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de notre mutuelle régionale plus",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "avantageuse, d'une maison de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "santé près de chez eux et de -50%",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sur leur passe Navigo.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Iledefrance.fr/maregionchangemavie",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "6363534b03131116",
+      "drapeaux": [
+        "produit",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-10.jpg",
+      "nom": "photo-print-10",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 496123,
+      "transparence": false,
+      "sujet": {
+        "x": 61.7,
+        "y": 17.2,
+        "l": 9.7,
+        "h": 18.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        25
+      ],
+      "cadrage_css": "67% 25%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 46,
+        "bruit": 1,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "© Valentine Perrin-Morali & Christophe Berlet. Colors Hunter porchaipic /Getty images · Inès, para-athlète, bénéficie · d'équipements adaptés dans · son club et",
+        "blocs": 14,
+        "surface": 11.3,
+        "details": [
+          {
+            "texte": "© Valentine Perrin-Morali & Christophe Berlet. Colors Hunter porchaipic /Getty images",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Inès, para-athlète, bénéficie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "d'équipements adaptés dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "son club et de transports",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "accessibles pour s'y rendre.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Iledefrance.fr/maregionchangemavie",
+            "niveau": "marque"
+          },
+          {
+            "texte": "* iledeffrance",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5d53735343674714",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-11.jpg",
+      "nom": "photo-print-11",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 487081,
+      "transparence": false,
+      "sujet": {
+        "x": 49.8,
+        "y": 15.6,
+        "l": 22.9,
+        "h": 58.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        64,
+        31
+      ],
+      "cadrage_css": "64% 31%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 57.4,
+        "bruit": 1.07,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "© Valentine Perrin-Morali & Christophe Berlet/Colors Hunter, Josh Hawley · Kylian, entrepreneur, a eu · un financement pour lancer · son entreprise et s'acheter",
+        "blocs": 16,
+        "surface": 12.9,
+        "details": [
+          {
+            "texte": "© Valentine Perrin-Morali & Christophe Berlet/Colors Hunter, Josh Hawley",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Kylian, entrepreneur, a eu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "un financement pour lancer",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "son entreprise et s'acheter",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "un vélo qu'il utilisera sur nos",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "450km de pistes cyclables.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ça change la vie.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrez",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ce qui change",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour vous.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Iledefrance.fr/maregionchangemavie",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "41450527252d6917",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-4.jpg",
+      "nom": "tv-digital-4",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 254583,
+      "transparence": false,
+      "sujet": {
+        "x": 5,
+        "y": 9.2,
+        "l": 84.9,
+        "h": 90.8,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        48,
+        44
+      ],
+      "cadrage_css": "48% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 0.52,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "cee · ĐO00",
+        "blocs": 2,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "cee",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ĐO00",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "97932d2d155d5b33",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "tv-digital-5.jpg",
+      "nom": "tv-digital-5",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1115,
+      "ratio": "16:9",
+      "ratio_valeur": 1.794,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 152234,
+      "transparence": false,
+      "sujet": {
+        "x": 46.7,
+        "y": 37,
+        "l": 26.2,
+        "h": 62.5,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        49,
+        55
+      ],
+      "cadrage_css": "49% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 13.5,
+        "bruit": 0.22,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6969687060667664",
+      "drapeaux": [
+        "produit",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "tv-digital-6.jpg",
+      "nom": "tv-digital-6",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1096,
+      "ratio": "1.82",
+      "ratio_valeur": 1.825,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 247552,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 19.1,
+        "l": 48.5,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        38
+      ],
+      "cadrage_css": "55% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 10.7,
+        "bruit": 0.43,
+        "compression": 1.57,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "TES · Une escouso · POUR GLANDER · CEST JUS · GLES · O POUR SE",
+        "blocs": 6,
+        "surface": 16.1,
+        "details": [
+          {
+            "texte": "TES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Une escouso",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POUR GLANDER",
+            "niveau": "marque"
+          },
+          {
+            "texte": "CEST JUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GLES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "O POUR SE",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "63b8786919919676",
+      "drapeaux": [
+        "produit",
+        "compression visible",
+        "filigrane ou marque",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "tv-digital-7.jpg",
+      "nom": "tv-digital-7",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1099,
+      "ratio": "16:9",
+      "ratio_valeur": 1.82,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 103871,
+      "transparence": false,
+      "sujet": {
+        "x": 52.3,
+        "y": 0,
+        "l": 33,
+        "h": 64.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        69,
+        32
+      ],
+      "cadrage_css": "69% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 9.7,
+        "bruit": 0.19,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f2f3f3f2f2e34541",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "compression visible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "tv-digital-8.jpg",
+      "nom": "tv-digital-8",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1091,
+      "ratio": "1.83",
+      "ratio_valeur": 1.833,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 138439,
+      "transparence": false,
+      "sujet": {
+        "x": 26,
+        "y": 0,
+        "l": 46.2,
+        "h": 90.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 5.3,
+        "bruit": 0.31,
+        "compression": 1.61,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "db7f373f77c7e7e7",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "floue",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "photo-print-12.jpg",
+      "nom": "photo-print-12",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 370907,
+      "transparence": false,
+      "sujet": {
+        "x": 20.3,
+        "y": 48.2,
+        "l": 42.9,
+        "h": 29.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        57
+      ],
+      "cadrage_css": "42% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 56.1,
+        "bruit": 1.03,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR MATTHIEU, · LAURA · et les Jeux · La Région Île-de-France rend · les sites olympiques et paralympiques · accessibles à vélo. · PARIS 2024 · 000 · COLLECTIV",
+        "blocs": 16,
+        "surface": 12.8,
+        "details": [
+          {
+            "texte": "POUR MATTHIEU,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LAURA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France rend",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les sites olympiques et paralympiques",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "accessibles à vélo.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÎledeFrance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR GAGNER ensemble",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d69616db1394d8d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-13.jpg",
+      "nom": "photo-print-13",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 370018,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 5.9,
+        "l": 50,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        34
+      ],
+      "cadrage_css": "49% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 49.8,
+        "bruit": 0.85,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR LOU, · ANTOINE, WILLIAMS, · INES, DAMIEN · et les Jeux · La Région Île-de-France offre plus · de 30 000 places pour assister · aux Jeux de 2024 sur l'appli",
+        "blocs": 17,
+        "surface": 14.6,
+        "details": [
+          {
+            "texte": "POUR LOU,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ANTOINE, WILLIAMS,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INES, DAMIEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France offre plus",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de 30 000 places pour assister",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aux Jeux de 2024 sur l'application LABAZ.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© Matthieu Quatravaux",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour en savoir plus : www.iledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d6961694e694d4c",
+      "drapeaux": [
+        "produit",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-14.jpg",
+      "nom": "photo-print-14",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 412876,
+      "transparence": false,
+      "sujet": {
+        "x": 45.5,
+        "y": 43.3,
+        "l": 20.7,
+        "h": 31.9,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 53.4,
+        "bruit": 1.31,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR CAROLINE, · ULYSSE · et les Jeux · La Région Île-de-France a développé · l'application gratuite de langues @iOZ, · au service des volontaires de Paris 2024",
+        "blocs": 16,
+        "surface": 13.6,
+        "details": [
+          {
+            "texte": "POUR CAROLINE,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ULYSSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France a développé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'application gratuite de langues @iOZ,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "au service des volontaires de Paris 2024.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© Matthieu Quatravaux",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour en savoir plus : www.iledefrance.f",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d6961655567454d",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-15.jpg",
+      "nom": "photo-print-15",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 283380,
+      "transparence": false,
+      "sujet": {
+        "x": 33.6,
+        "y": 41.5,
+        "l": 30.1,
+        "h": 34.7,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 44.7,
+        "bruit": 0.57,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR DOMINIQUE, · PIERRE-LOUIS · eles Jeux · La Région Ile-de-France · finance des formations · aux métiers de la sécurité. · © Matthieu Quatravaux · Pour en sa",
+        "blocs": 16,
+        "surface": 13.6,
+        "details": [
+          {
+            "texte": "POUR DOMINIQUE,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PIERRE-LOUIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "eles Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Ile-de-France",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "finance des formations",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aux métiers de la sécurité.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© Matthieu Quatravaux",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour en savoir plus : www.iledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d69614d4d494d4d",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-16.jpg",
+      "nom": "photo-print-16",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 338488,
+      "transparence": false,
+      "sujet": {
+        "x": 38.1,
+        "y": 40.3,
+        "l": 27.4,
+        "h": 33.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        50
+      ],
+      "cadrage_css": "52% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 48,
+        "bruit": 0.81,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR MÉLANIE, · MEHDI · đt les Jeux · La Région finance · des équipements sportifs extérieurs · partout en Île-de-France. · PARIS 2024 · 000 · COLLECTIVITÉ HÔTE",
+        "blocs": 16,
+        "surface": 13.8,
+        "details": [
+          {
+            "texte": "POUR MÉLANIE,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MEHDI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "đt les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région finance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des équipements sportifs extérieurs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "partout en Île-de-France.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÎledeFrance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR GAGNER ensemble",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d69615d0d657d8d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-17.jpg",
+      "nom": "photo-print-17",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 403652,
+      "transparence": false,
+      "sujet": {
+        "x": 37.4,
+        "y": 43.1,
+        "l": 27.2,
+        "h": 36.6,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        54
+      ],
+      "cadrage_css": "51% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 55,
+        "bruit": 1.01,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR NICOLE® · SERGEI, STELLA · et les Jeux · La Région Île-de-France finance · 100 écoquartiers innovants, qui accueilleront · des milliers d'habitants et une ",
+        "blocs": 17,
+        "surface": 16.8,
+        "details": [
+          {
+            "texte": "POUR NICOLE®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "SERGEI, STELLA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France finance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100 écoquartiers innovants, qui accueilleront",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des milliers d'habitants et une partie du village",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "olympique et paralympique.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "0 Matthieu Quatravaux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour en savoir plus: www.iledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d69616d4d0d4d4d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-18.jpg",
+      "nom": "photo-print-18",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 333566,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 51.3,
+        "l": 20.8,
+        "h": 20.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        57
+      ],
+      "cadrage_css": "49% 57%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 47.9,
+        "bruit": 0.81,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR IBRAHIMA · et les Jeux · La Région Île-de-France améliore · l'accessibilité de plus de 200 gares · aux personnes en situation de handicap. · © Matthieu Qua",
+        "blocs": 15,
+        "surface": 11.1,
+        "details": [
+          {
+            "texte": "POUR IBRAHIMA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "et les Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France améliore",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'accessibilité de plus de 200 gares",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aux personnes en situation de handicap.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© Matthieu Quatravaux",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour en savoir plus : www.iledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "iledeFrance",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d696145054dcc4d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-19.jpg",
+      "nom": "photo-print-19",
+      "drapeau": "produit",
+      "largeur": 1394,
+      "hauteur": 2000,
+      "ratio": "0.7",
+      "ratio_valeur": 0.697,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 454740,
+      "transparence": false,
+      "sujet": {
+        "x": 32.3,
+        "y": 41.8,
+        "l": 42.6,
+        "h": 38.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        54,
+        53
+      ],
+      "cadrage_css": "54% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 54.4,
+        "bruit": 1.44,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR YANN , · MALKA, INES · đles Jeux · La Région Île-de-France organise · plus de 3 000 stages de découverte · des Jeux de 2024 pour les élèves de 3e. · © Matt",
+        "blocs": 16,
+        "surface": 13.9,
+        "details": [
+          {
+            "texte": "POUR YANN ,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MALKA, INES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "đles Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Région Île-de-France organise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "plus de 3 000 stages de découverte",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des Jeux de 2024 pour les élèves de 3e.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "© Matthieu Quatravaux",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pour en savoir plus: www.iledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PARIS 2024",
+            "niveau": "marque"
+          },
+          {
+            "texte": "000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "COLLECTIVITÉ HÔTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4d696975212d5d4d",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-9.jpg",
+      "nom": "tv-digital-9",
+      "drapeau": "produit",
+      "largeur": 1124,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.562,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 246380,
+      "transparence": false,
+      "sujet": {
+        "x": 0.6,
+        "y": 4.8,
+        "l": 78.5,
+        "h": 87.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        48
+      ],
+      "cadrage_css": "47% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 24.6,
+        "bruit": 0.41,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ami · ami",
+        "blocs": 2,
+        "surface": 0.2,
+        "details": [
+          {
+            "texte": "ami",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ami",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "88a09cebc3c9a996",
+      "drapeaux": [
+        "produit",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "tv-digital-10.png",
+      "nom": "tv-digital-10",
+      "drapeau": "produit",
+      "largeur": 1990,
+      "hauteur": 1082,
+      "ratio": "1.84",
+      "ratio_valeur": 1.839,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3097538,
+      "transparence": true,
+      "sujet": {
+        "x": 31,
+        "y": 0,
+        "l": 40.7,
+        "h": 79.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        27
+      ],
+      "cadrage_css": "51% 27%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 8.5,
+        "bruit": 0.55,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "IEP · hummel · alterna · SPVB",
+        "blocs": 4,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "IEP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "hummel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "alterna",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SPVB",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f0b0ac6e6a969a73",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "tv-digital-11.jpg",
+      "nom": "tv-digital-11",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1922,
+      "ratio": "9:16",
+      "ratio_valeur": 0.562,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 124224,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 7.4,
+        "l": 39.7,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        29
+      ],
+      "cadrage_css": "38% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.82,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 5.2,
+        "bruit": 0.18,
+        "compression": 0.87,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "14dc4a671d10b170",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "tv-digital-12.jpg",
+      "nom": "tv-digital-12",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1922,
+      "ratio": "9:16",
+      "ratio_valeur": 0.562,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 192332,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 37.3,
+        "l": 83.8,
+        "h": 62.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        58
+      ],
+      "cadrage_css": "42% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 7.5,
+        "bruit": 0.18,
+        "compression": 0.79,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "C HYBRID",
+        "blocs": 1,
+        "surface": 1,
+        "details": [
+          {
+            "texte": "C HYBRID",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e6472b22574791a7",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "tv-digital-13.jpg",
+      "nom": "tv-digital-13",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1922,
+      "ratio": "9:16",
+      "ratio_valeur": 0.562,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 153025,
+      "transparence": false,
+      "sujet": {
+        "x": 26.9,
+        "y": 12.9,
+        "l": 42.9,
+        "h": 31.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        48,
+        27
+      ],
+      "cadrage_css": "48% 27%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 12.6,
+        "bruit": 0.27,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "7c69ed460f061797",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "tv-digital-14.jpg",
+      "nom": "tv-digital-14",
+      "drapeau": "produit",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 339943,
+      "transparence": false,
+      "sujet": {
+        "x": 38.9,
+        "y": 8.5,
+        "l": 42.7,
+        "h": 81.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        52
+      ],
+      "cadrage_css": "60% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 70.8,
+        "bruit": 0.51,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "T'ES TITULAIRE SUR LE BANC · ET C'EST OK · 100€ POUR · TA LICENCE SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger dans · DISPONIBLE SUR · l'App Store ·",
+        "blocs": 13,
+        "surface": 30.5,
+        "details": [
+          {
+            "texte": "T'ES TITULAIRE SUR LE BANC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TA LICENCE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Google Play",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*pour les 15-17 ans lors d'une inscription auprès d'un partenaire Labaz",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b2ceccd9d92d2c84",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-15.jpg",
+      "nom": "tv-digital-15",
+      "drapeau": "produit",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 378813,
+      "transparence": false,
+      "sujet": {
+        "x": 22.3,
+        "y": 2.4,
+        "l": 49.5,
+        "h": 94,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        52
+      ],
+      "cadrage_css": "47% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 78.2,
+        "bruit": 0.58,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TU DIS \"J'ARRIVE\" ALORS QUE · T'ES PAS PARTIE ETC'EST OK · 100€ POUR · TON PASSE · IMAGINE R SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger dans · l'A",
+        "blocs": 14,
+        "surface": 34.6,
+        "details": [
+          {
+            "texte": "TU DIS \"J'ARRIVE\" ALORS QUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "T'ES PAS PARTIE ETC'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TON PASSE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IMAGINE R SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Google Play",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*aide réservée aux lycéens franciliens sur le montant du reste à charge",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b6f7d7c56425cdd8",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-16.jpg",
+      "nom": "tv-digital-16",
+      "drapeau": "produit",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 359995,
+      "transparence": false,
+      "sujet": {
+        "x": 30.3,
+        "y": 13,
+        "l": 38.7,
+        "h": 73.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 81.7,
+        "bruit": 0.48,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "T'ES + EN FILE D'ATTENTE · QU'EN CONCERT ET C'EST OK · DES PLACES · GRATUITES SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger dans · l'App Store · DISP",
+        "blocs": 13,
+        "surface": 31.7,
+        "details": [
+          {
+            "texte": "T'ES + EN FILE D'ATTENTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QU'EN CONCERT ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES PLACES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GRATUITES SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Google Play",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*après participation à un jeu concours sur tirage au sort",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3471c6c626274786",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-17.jpg",
+      "nom": "tv-digital-17",
+      "drapeau": "produit",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 333411,
+      "transparence": false,
+      "sujet": {
+        "x": 40.5,
+        "y": 18.7,
+        "l": 39.2,
+        "h": 74.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        58
+      ],
+      "cadrage_css": "60% 58%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 72.6,
+        "bruit": 0.46,
+        "compression": 1.06,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "POUR TOI VOLTAIRE C'EST UNE · STATION DE METRO ET C'EST OK · 100€ POUR T'ACHETER · DES LIVRES SUR · LABAZ · L'APP RÉSERVÉE AUX 15-25 ANS · Télécharger dans · l'",
+        "blocs": 13,
+        "surface": 33.8,
+        "details": [
+          {
+            "texte": "POUR TOI VOLTAIRE C'EST UNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "STATION DE METRO ET C'EST OK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR T'ACHETER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES LIVRES SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "L'APP RÉSERVÉE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Google Play",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "*pour les 15-17 ans dans les librairies partenaires",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "92d2d48bcbdad266",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-18.jpg",
+      "nom": "tv-digital-18",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 308469,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 44.1,
+        "l": 86.2,
+        "h": 42,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        57
+      ],
+      "cadrage_css": "48% 57%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 28.5,
+        "bruit": 0.55,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "7ab48882f0f2bec8",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "tv-digital-19.jpg",
+      "nom": "tv-digital-19",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 167949,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 17.6,
+        "l": 50,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        39
+      ],
+      "cadrage_css": "55% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 9.5,
+        "bruit": 0.32,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "010ffe300f3c2007",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "tv-digital-20.jpg",
+      "nom": "tv-digital-20",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 207316,
+      "transparence": false,
+      "sujet": {
+        "x": 27.7,
+        "y": 31.6,
+        "l": 58,
+        "h": 28.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        52
+      ],
+      "cadrage_css": "54% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 19.4,
+        "bruit": 0.28,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "It adapts to the varied needs",
+        "blocs": 1,
+        "surface": 1.5,
+        "details": [
+          {
+            "texte": "It adapts to the varied needs",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "68a117fb010d6f3e",
+      "drapeaux": [
+        "produit",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "tv-digital-21.jpg",
+      "nom": "tv-digital-21",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 162924,
+      "transparence": false,
+      "sujet": {
+        "x": 60.4,
+        "y": 6.7,
+        "l": 23.1,
+        "h": 17.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        72,
+        14
+      ],
+      "cadrage_css": "72% 14%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 7.6,
+        "bruit": 0.3,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6e27b31fcbe10dce",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "tv-digital-22.jpg",
+      "nom": "tv-digital-22",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 202331,
+      "transparence": false,
+      "sujet": {
+        "x": 12.4,
+        "y": 11.7,
+        "l": 87.6,
+        "h": 39.4,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        58,
+        29
+      ],
+      "cadrage_css": "58% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 10.5,
+        "bruit": 0.35,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "486026173126163f",
+      "drapeaux": [
+        "produit",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "tv-digital-23.jpg",
+      "nom": "tv-digital-23",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 205904,
+      "transparence": false,
+      "sujet": {
+        "x": 47.4,
+        "y": 24.7,
+        "l": 38.1,
+        "h": 28.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        66,
+        37
+      ],
+      "cadrage_css": "66% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 15.6,
+        "bruit": 0.36,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Inside, you'll find seats equipped with",
+        "blocs": 1,
+        "surface": 1.7,
+        "details": [
+          {
+            "texte": "Inside, you'll find seats equipped with",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4f178d9d1836e2e0",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "tv-digital-24.jpg",
+      "nom": "tv-digital-24",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1920,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 224350,
+      "transparence": false,
+      "sujet": {
+        "x": 12.9,
+        "y": 9,
+        "l": 66.9,
+        "h": 49.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        30
+      ],
+      "cadrage_css": "46% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 15,
+        "bruit": 0.38,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4cb2f23133b2d699",
+      "drapeaux": [
+        "produit",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "photo-print-20.png",
+      "nom": "photo-print-20",
+      "drapeau": "produit",
+      "largeur": 1596,
+      "hauteur": 1212,
+      "ratio": "4:3",
+      "ratio_valeur": 1.317,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3375787,
+      "transparence": true,
+      "sujet": {
+        "x": 38,
+        "y": 5.7,
+        "l": 31.8,
+        "h": 72,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        25
+      ],
+      "cadrage_css": "46% 25%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 68.4,
+        "bruit": 1.22,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "10250 · POL, · QUAND T'AS · 100€ POUR · T'ACHETER · UNLÉLO · TOUS LES · AVANTAGES · DE LA RÉGION, · DANS UNE · APPLICATION · LABAZ · •Google F · Coups de pouce ",
+        "blocs": 17,
+        "surface": 17.3,
+        "details": [
+          {
+            "texte": "10250",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POL,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QUAND T'AS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€ POUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "T'ACHETER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UNLÉLO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TOUS LES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AVANTAGES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA RÉGION,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DANS UNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "APPLICATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "153531cd89131f4d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-21.png",
+      "nom": "photo-print-21",
+      "drapeau": "produit",
+      "largeur": 1596,
+      "hauteur": 1210,
+      "ratio": "4:3",
+      "ratio_valeur": 1.319,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3543858,
+      "transparence": true,
+      "sujet": {
+        "x": 4.4,
+        "y": 11.8,
+        "l": 30.6,
+        "h": 74.4,
+        "source": "corps"
+      },
+      "visages": 5,
+      "cadrage": [
+        47,
+        40
+      ],
+      "cadrage_css": "47% 40%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 70.4,
+        "bruit": 1.93,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "AUX • · 15-25 · POL® · QUAND TUNE · RATESAUGUL · BON PLANDE- · TA RÉGION- · TOUS LES · AVANTAGES · DE LA RÉGION, · DANS UNE · APPLICATION · LABAZ · 1/003104 · G",
+        "blocs": 19,
+        "surface": 19.6,
+        "details": [
+          {
+            "texte": "AUX •",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "15-25",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POL®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "QUAND TUNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RATESAUGUL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BON PLANDE-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TA RÉGION-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TOUS LES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AVANTAGES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA RÉGION,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DANS UNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "APPLICATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "642f0565694b334d",
+      "drapeaux": [
+        "produit",
+        "5 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-22.png",
+      "nom": "photo-print-22",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1512,
+      "ratio": "2:3",
+      "ratio_valeur": 0.677,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2220735,
+      "transparence": true,
+      "sujet": {
+        "x": 17.4,
+        "y": 15.6,
+        "l": 42.6,
+        "h": 62.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        31,
+        35
+      ],
+      "cadrage_css": "31% 35%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 67.7,
+        "bruit": 0.96,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "© Wiad Simitch · QUAND TU AS · LE TALENT · ET LABAZ · 100€ · POUR T'INSCRIRE · DANS TON CLUB* · LABAZ · TÉLÉCHARGE L'APPLI BONS PLANS · DE LA RÉGION INDISPENSAB",
+        "blocs": 17,
+        "surface": 17.9,
+        "details": [
+          {
+            "texte": "© Wiad Simitch",
+            "niveau": "marque"
+          },
+          {
+            "texte": "QUAND TU AS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LE TALENT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ET LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "100€",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POUR T'INSCRIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DANS TON CLUB*",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TÉLÉCHARGE L'APPLI BONS PLANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA RÉGION INDISPENSABLE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6935154d6565270d",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-23.png",
+      "nom": "photo-print-23",
+      "drapeau": "produit",
+      "largeur": 1018,
+      "hauteur": 1512,
+      "ratio": "2:3",
+      "ratio_valeur": 0.673,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2013657,
+      "transparence": true,
+      "sujet": {
+        "x": 21.8,
+        "y": 31.9,
+        "l": 35.3,
+        "h": 46.1,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 65.9,
+        "bruit": 1.35,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "QUAND TU PAYES · JUSTE LE POP-CORN · PARCE QUE TUAS LABAZ · DES PLACES · DE CINÉ À GAGNER · LABAZ · o Wind Simitel · TÉLÉCHARGE L'APPLI BONS PLANS · DE LA RÉGIO",
+        "blocs": 15,
+        "surface": 24.9,
+        "details": [
+          {
+            "texte": "QUAND TU PAYES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JUSTE LE POP-CORN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARCE QUE TUAS LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES PLACES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE CINÉ À GAGNER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LABAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "o Wind Simitel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TÉLÉCHARGE L'APPLI BONS PLANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA RÉGION INDISPENSABLE AUX 15-25 ANS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Télécharger dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DISPONIBLE SUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'App Store",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "69496171715d170d",
+      "drapeaux": [
+        "produit",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-24.png",
+      "nom": "photo-print-24",
+      "drapeau": "produit",
+      "largeur": 892,
+      "hauteur": 1314,
+      "ratio": "2:3",
+      "ratio_valeur": 0.679,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1390564,
+      "transparence": true,
+      "sujet": {
+        "x": 37.5,
+        "y": 52.9,
+        "l": 17.8,
+        "h": 28.5,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        61
+      ],
+      "cadrage_css": "46% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 44.7,
+        "bruit": 0.65,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "B.VA-101 · Région · • îledeFrance · WRKIS X0X4 · PRRIS 2024 · Maintenant · C'EST À VOUS · Pour vous, nous avons créé · des lignes pour diminuer · les temps de t",
+        "blocs": 20,
+        "surface": 14.3,
+        "details": [
+          {
+            "texte": "B.VA-101",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Région",
+            "niveau": "marque"
+          },
+          {
+            "texte": "• îledeFrance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WRKIS X0X4",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRRIS 2024",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maintenant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "C'EST À VOUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour vous, nous avons créé",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des lignes pour diminuer",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les temps de trajet.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DIRECTION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Aéroport d'Orly >",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "71f296ccdcdaca1c",
+      "drapeaux": [
+        "produit",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "photo-print-25.png",
+      "nom": "photo-print-25",
+      "drapeau": "produit",
+      "largeur": 892,
+      "hauteur": 1312,
+      "ratio": "2:3",
+      "ratio_valeur": 0.68,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1871213,
+      "transparence": true,
+      "sujet": {
+        "x": 25.2,
+        "y": 41.3,
+        "l": 55.8,
+        "h": 41.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        53,
+        54
+      ],
+      "cadrage_css": "53% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        }
+      ],
+      "qualite": {
+        "nettete": 48.6,
+        "bruit": 1.9,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Région · *iledefrance · Maintenant · C'EST À VOUS · Pour vous, nous avons · rendu la Région Ile-de-France · plus agréable à vivre. · En savoir plus sur · l'héri",
+        "blocs": 12,
+        "surface": 13.1,
+        "details": [
+          {
+            "texte": "Région",
+            "niveau": "marque"
+          },
+          {
+            "texte": "*iledefrance",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Maintenant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "C'EST À VOUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour vous, nous avons",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rendu la Région Ile-de-France",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "plus agréable à vivre.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "En savoir plus sur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "l'héritage des Jeux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "suriledefrance.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Région",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ÎledeFrance",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "71e8e160d0848d1e",
+      "drapeaux": [
+        "produit",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tv-digital-25.png",
+      "nom": "tv-digital-25",
+      "drapeau": "produit",
+      "largeur": 900,
+      "hauteur": 548,
+      "ratio": "1.64",
+      "ratio_valeur": 1.642,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 880293,
+      "transparence": true,
+      "sujet": {
+        "x": 54.4,
+        "y": 35.3,
+        "l": 36.8,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        76,
+        57
+      ],
+      "cadrage_css": "76% 57%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 34.6,
+        "bruit": 0.92,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "900 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "new ë-C3 Aircross",
+        "blocs": 1,
+        "surface": 1.5,
+        "details": [
+          {
+            "texte": "new ë-C3 Aircross",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c2c6a8bcb88e8ccd",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "jean-klotz.jpg",
+      "nom": "jean-klotz",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1188,
+      "ratio": "1.68",
+      "ratio_valeur": 1.684,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 289109,
+      "transparence": false,
+      "sujet": {
+        "x": 36.9,
+        "y": 11.9,
+        "l": 33.3,
+        "h": 87.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        38
+      ],
+      "cadrage_css": "50% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 17.8,
+        "bruit": 0.65,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "09121033b2f2b1e6",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme gauche/haut"
+      ]
+    }
+  ]
+}

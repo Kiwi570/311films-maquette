@@ -1,0 +1,118 @@
+{
+  "client": "311 Films",
+  "activite": "média",
+  "direction": "Plateau de nuit",
+  "date": "2026-12-11T15:24:31.278Z",
+  "images": [
+    {
+      "nom": "grok/savoir-faire-plateau",
+      "fichier": "savoir-faire-plateau.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Ouverture de la page Savoir-faire (à droite du titre)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A film set at night seen from a low angle: a cinema camera on a dolly track in the foreground, a large soft light and a black flag on stands, a few C-stands, light haze catching warm tungsten beams, two crew members far in the background as soft out-of-focus silhouettes, deep black surroundings, nobody's face visible. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/savoir-faire-plateau-mobile",
+      "fichier": "savoir-faire-plateau-mobile.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Ouverture de la page Savoir-faire, version téléphone (portrait)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Vertical composition of a film set at night: a cinema camera on a dolly track in the lower half, a large soft light on a stand above it, light haze catching warm tungsten beams, deep black surroundings, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/creation",
+      "fichier": "creation.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Chapitre « Création de contenus »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A director's work table at night: rough pencil storyboard frames with simple sketched figures pinned on a dark cork wall, loose sketches and two pencils on the table, a small director's viewfinder lying on the papers, a warm desk lamp, no readable words anywhere. Landscape composition, aspect ratio 3:2. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/production",
+      "fichier": "production.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Chapitre « Production »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "Close-up of a professional cinema camera on set: matte box, follow-focus wheel with white focus marks, a small field monitor glowing softly beside it with a blurred abstract image, warm practical lights out of focus behind, deep shadows, no brand name visible. Landscape composition, aspect ratio 3:2. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/post-production",
+      "fichier": "post-production.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Chapitre « Post-production »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A dark colour-grading suite: a grading control surface with three trackballs and rings in the foreground, softly lit by a warm bias light, two large monitors behind showing an out-of-focus colourful cinematic image, nobody in the room, no readable interface text. Landscape composition, aspect ratio 3:2. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/table-de-montage",
+      "fichier": "table-de-montage.jpg",
+      "page": "jean-klotz",
+      "emplacement": "Ouverture de la page Jean Klotz (à droite du générique)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A vintage flatbed film editing table seen from above at three-quarter angle: large 35mm film reels on the plates, a strip of film running through the gate, a small viewing screen glowing, a grease pencil and splicer on the side, warm lamp light, dust in the air, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact",
+      "fichier": "contact.jpg",
+      "page": "contact",
+      "emplacement": "Ouverture de la page Contact (à gauche du formulaire)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A wooden film clapperboard with a completely blank black slate, lying on a wooden table next to a closed script bound with brass fasteners and a cup of black coffee, soft morning window light from the side, calm and quiet, no writing on the slate. Landscape composition, aspect ratio 3:2, calm empty area in the right third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Page 404, en tête de page",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty director's chair with a plain black canvas back and no lettering, standing alone in the middle of a dark sound stage under a single spotlight, light haze, long soft shadow on the floor. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, cinematic, nocturnal, quiet and precise mood, palette of deep warm blacks, charcoal, warm tungsten highlights and a single small touch of red, low-key practical lighting with soft haze, warm tungsten pools and deep shadows, tactile matte black metal, worn gaffer tape, film stock, brushed aluminium, wood, set in a film production set or post-production room, never a recognisable real place on a winter evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "20261211-180247-complet-cible-partiel",
+ "date": "2026-12-11T17:04:44.089Z",
+ "date_locale": "2026-12-11T18:04:44+01:00",
+ "niveau": "complet",
+ "pages": "/,/jean-klotz",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

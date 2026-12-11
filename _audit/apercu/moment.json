@@ -1,0 +1,62 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 43,
+  "main": 61,
+  "arret": 0,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Clap ! Film suivant Prod. 311 ",
+    "Clap ! Film suivant Prod. 311 ",
+    "Région Île-de-France · TV & di"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 25,
+  "main": 67,
+  "arret": 6,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Clap ! Film suivant Prod. 311 ",
+    "Clap ! Film suivant Prod. 311 ",
+    "Région Île-de-France · TV & di"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 23,
+  "main": 64,
+  "arret": 6,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Clap ! Film suivant Prod. 311 ",
+    "Clap ! Film suivant Prod. 311 ",
+    "Région Île-de-France · TV & di"
+   ]
+  }
+ }
+]

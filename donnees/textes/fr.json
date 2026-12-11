@@ -1,0 +1,273 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "English version",
+  "actionEntete": "Votre projet",
+  "appeler": "Appeler",
+  "sommaire": "Sommaire",
+  "confort": "Suivre 311",
+  "retourHaut": "Retour en haut",
+  "instagram": "Instagram",
+  "maquette": "Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.",
+  "mentions": "Mentions légales · à compléter",
+  "confidentialite": "Politique de confidentialité · à compléter",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Production audiovisuelle",
+  "coordonnees": "Coordonnées",
+  "ecrire": "Écrire à Jean",
+  "copyright": "© 311 Films",
+  "fermerVisionneuse": "Fermer la visionneuse",
+  "precedent": "Film précédent",
+  "suivant": "Film suivant",
+  "voirFilm": "Voir",
+  "format": {
+   "tv": "TV & digital · 16:9",
+   "vertical": "Format vertical · 9:16",
+   "print": "Photo & print"
+  }
+ },
+ "pages": {
+  "accueil": {
+   "titre": "311 Films · production audiovisuelle, brand content et formats courts",
+   "description": "311 Films produit publicités TV, films digitaux, formats verticaux, photo et print pour les marques et les agences, de la conception à l’étalonnage. Montrouge.",
+   "nav": "Accueil",
+   "partageAlt": "311 Films : un joueur lève les yeux dans une salle de sport, plan d’un film produit par 311 Films",
+   "accroche": "Des films pour les marques"
+  },
+  "realisations": {
+   "titre": "Réalisations · 311 Films",
+   "description": "Publicités TV, films digitaux, formats verticaux et affiches produits par 311 Films pour la Région Île-de-France, Citroën, Snapchat et d’autres marques.",
+   "nav": "Réalisations",
+   "partageAlt": "Réalisations de 311 Films : films, formats verticaux et affiches",
+   "accroche": "Films, formats verticaux, affiches"
+  },
+  "savoir-faire": {
+   "titre": "Savoir-faire · 311 Films",
+   "description": "Création de contenus, production et post-production : 311 Films intervient dès la conception et livre des films clé en main.",
+   "nav": "Savoir-faire",
+   "partageAlt": "Savoir-faire de 311 Films : un plateau de tournage la nuit",
+   "accroche": "Création, production, post-production"
+  },
+  "jean-klotz": {
+   "titre": "Jean Klotz, producteur créatif · 311 Films",
+   "description": "Diplômé de La Fémis, Jean Klotz a travaillé une quinzaine d’années dans le cinéma et la mode avant de fonder 311 Films.",
+   "nav": "Jean Klotz",
+   "partageAlt": "Jean Klotz, producteur créatif : une table de montage et ses bobines",
+   "accroche": "Du cinéma aux marques"
+  },
+  "contact": {
+   "titre": "Contact · 311 Films",
+   "description": "Racontez votre projet à Jean Klotz : publicité, film digital, format vertical, photo ou captation. jean@311films.com · 06 62 19 88 35.",
+   "nav": "Contact",
+   "partageAlt": "Contacter 311 Films : un clap vierge et un scénario sur une table",
+   "accroche": "Parlons de votre film"
+  },
+  "404": {
+   "titre": "Coupez ! Page introuvable · 311 Films",
+   "description": "Cette page n’existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable de 311 Films",
+   "accroche": "Page introuvable"
+  }
+ },
+ "intro": {
+  "trois": "3",
+  "un": "1"
+ },
+ "accueil": {
+  "ouv": {
+   "titre1": "Des films pour les marques,",
+   "titre2": "avec un regard de cinéma.",
+   "texte": "311 Films produit publicités TV, films digitaux, formats verticaux, photos et affiches, de l’idée jusqu’à l’étalonnage.",
+   "action": "Parler de votre projet",
+   "secondaire": "Voir les réalisations",
+   "info": "Pub TV · films digitaux · formats verticaux · photo & print",
+   "rec": "Lecture",
+   "alt": "Un joueur en maillot lève les yeux dans une salle de sport vide : plan d’un film produit par 311 Films"
+  },
+  "clap": {
+   "surtitre": "Faites claquer le clap",
+   "titre": "Une prise par claquement",
+   "texte": "Dix films de 311, quatre formats : télé, vertical, photo, affiche.",
+   "bouton": "Clap ! Film suivant",
+   "prod": "Prod.",
+   "marque": "Marque",
+   "format": "Format",
+   "scene": "Scène 1",
+   "prise": "Prise",
+   "sur": "sur",
+   "film": "Film digital",
+   "tous": "Toutes les réalisations",
+   "votre": "Lancer votre prise",
+   "annonce": "Prise {n} sur {total} : {titre}"
+  },
+  "marques": {
+   "titre": "19 marques, de la pub télé à l’affiche.",
+   "texte": "Elles ont confié à 311 Films leurs films, leurs formats courts ou leurs campagnes d’affichage.",
+   "tv": "TV & digital",
+   "print": "Photo & print"
+  },
+  "pistes": {
+   "titre": "De l’idée à la copie finale.",
+   "texte": "311 Films intervient dès la conception et livre des films clé en main : trois métiers sur la même table de montage.",
+   "lien": "Voir le savoir-faire",
+   "creation": "Création",
+   "production": "Production",
+   "post": "Post-production",
+   "tete": "Tête de lecture"
+  },
+  "affiches": {
+   "titre": "Sur les murs aussi.",
+   "texte": "Photo & print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024.",
+   "lien": "Toutes les affiches"
+  },
+  "jean": {
+   "surtitre": "Le producteur",
+   "titre": "Jean Klotz, quinze ans de cinéma et de mode.",
+   "texte": "Diplômé de La Fémis en production, il a produit des courts métrages primés et des webséries pour TV5 Monde avant de fonder 311 Films pour les marques.",
+   "lien": "Son parcours",
+   "laurier": "Clermont-Ferrand",
+   "laurierPrix": "Grand Prix",
+   "laurierFilm": "La Tête froide"
+  },
+  "moteur": {
+   "titre": "Moteur ?",
+   "texte": "Une pub, une campagne, un format vertical pour la semaine prochaine : racontez-le à Jean.",
+   "action": "Parler de votre projet",
+   "alt": "Un plateau de tournage la nuit : caméra sur travelling, projecteur et fumée"
+  }
+ },
+ "realisations": {
+  "surtitre": "Réalisations",
+  "titre": "Des films pour tous les écrans.",
+  "texte": "Publicités télé, films digitaux, formats verticaux pour les réseaux, photos et affiches : une sélection des projets produits par 311 Films.",
+  "action": "Parler de votre projet",
+  "info": "49 projets · TV & digital, vertical, print",
+  "filtres": "Filtrer les réalisations",
+  "tout": "Tout",
+  "tv": "TV & digital",
+  "vertical": "Vertical",
+  "print": "Photo & print",
+  "compte": "{n} projets",
+  "video": "Vidéo",
+  "visionneuse": "Visionneuse des réalisations",
+  "appelTitre": "Votre film manque à la liste ?",
+  "appelTexte": "Racontez-le à Jean : il vous répond lui-même.",
+  "appelBouton": "Écrire à Jean"
+ },
+ "savoir": {
+  "surtitre": "Savoir-faire",
+  "titre": "Trois métiers, un seul plateau.",
+  "texte": "311 Films intervient dès la conception et propose des solutions clé en main : on écrit, on tourne, on monte, on livre.",
+  "action": "Parler de votre projet",
+  "info": "Création · production · post-production",
+  "alt": "Un plateau de tournage la nuit : caméra sur travelling, lumières et fumée",
+  "creation": {
+   "num": "Création",
+   "titre": "Création de contenus",
+   "texte": "Le bon format pour le bon écran, décidé avec vous avant le premier jour de tournage.",
+   "feuille": "Feuille de service",
+   "alt": "Un story-board au crayon épinglé au mur, un viseur de réalisateur sur la table"
+  },
+  "production": {
+   "num": "Production",
+   "titre": "Production",
+   "texte": "Fiction, documentaire, prise de vue réelle, motion design ou animation : 311 Films monte l’équipe et conduit le projet, dès la conception.",
+   "cle": "Clé en main",
+   "alt": "Une caméra de cinéma en gros plan sur un plateau, bague de mise au point"
+  },
+  "post": {
+   "num": "Post-production",
+   "titre": "Post-production",
+   "texte": "Le film se finit en salle : l’image, les titres, le son et la musique, jusqu’à la copie finale.",
+   "avant": "Avant étalonnage",
+   "apres": "Après étalonnage",
+   "demo": "Démonstration : l’image avant est une version désaturée de l’illustration.",
+   "alt": "Une salle d’étalonnage : pupitre à trois boules et grands écrans"
+  },
+  "appelTitre": "Un film à faire ?",
+  "appelTexte": "Décrivez le format, l’écran et l’échéance : Jean revient vers vous.",
+  "appelBouton": "Décrire votre projet"
+ },
+ "jean": {
+  "surtitre": "Producteur créatif",
+  "nom": "Jean Klotz",
+  "texte": "Diplômé de La Fémis en production, Jean Klotz a travaillé une quinzaine d’années dans le cinéma et la mode. Il a créé 311 Films pour faire du brand content et donner vie à des contenus culturels.",
+  "action": "Écrire à Jean",
+  "info": "La Fémis · cinéma · mode · brand content",
+  "alt": "Une table de montage ancienne, bobines de pellicule 35 mm",
+  "parcours": {
+   "titre": "Le parcours, image par image.",
+   "texte": "Du plateau aux défilés, des commissions du CNC aux marques."
+  },
+  "filmo": {
+   "titre": "Filmographie choisie.",
+   "texte": "Ce que Jean a produit avant 311 Films, tel que présenté sur le site actuel.",
+   "laurier": "Clermont-Ferrand",
+   "laurierPrix": "Grand Prix"
+  },
+  "marques": {
+   "titre": "Avant 311, déjà des marques.",
+   "texte": "Les formats courts produits par Jean pour :"
+  },
+  "appelTitre": "Un projet à lui confier ?",
+  "appelTexte": "Jean répond lui-même, par e-mail ou au téléphone.",
+  "appelBouton": "Écrire à Jean"
+ },
+ "contact": {
+  "surtitre": "Contact",
+  "titre": "Parlons de votre film.",
+  "texte": "Trois questions, et Jean revient vers vous. Vous préférez parler tout de suite ? Appelez-le.",
+  "action": "Remplir le brief",
+  "info": "Réponse de Jean Klotz en personne",
+  "alt": "Un clap vierge, un scénario et un café sur une table",
+  "brief": {
+   "titre": "Le brief",
+   "etapes": "Trois étapes : le projet, l’échéance, vos coordonnées.",
+   "e1": "Quel projet ?",
+   "e2": "Pour quand ?",
+   "e3": "Vos coordonnées",
+   "nom": "Nom",
+   "societe": "Société ou agence",
+   "email": "E-mail",
+   "telephone": "Téléphone (facultatif)",
+   "message": "Votre projet en quelques lignes",
+   "suivant": "Continuer",
+   "retour": "Retour",
+   "envoyer": "Envoyer le brief",
+   "rgpd": "Vos coordonnées servent seulement à répondre à votre demande.",
+   "confidentialite": "Politique de confidentialité · à compléter",
+   "simule": "Maquette : rien n’a été envoyé. Sur le site final, votre brief arrivera chez Jean.",
+   "choisir": "Choisissez au moins un type de projet.",
+   "choisirDelai": "Choisissez une échéance."
+  },
+  "ardoise": {
+   "titre": "Votre ardoise",
+   "prod": "Prod.",
+   "projet": "Projet",
+   "delai": "Échéance",
+   "client": "Client",
+   "vide": "à choisir"
+  },
+  "coord": {
+   "titre": "En direct",
+   "email": "E-mail",
+   "tel": "Téléphone",
+   "adresse": "Adresse",
+   "plan": "Voir sur la carte",
+   "instagram": "Les coulisses sur Instagram"
+  }
+ },
+ "introuvable": {
+  "surtitre": "Erreur 404",
+  "titre": "Coupez ! Cette prise n’existe pas.",
+  "texte": "La page que vous cherchez a été coupée au montage, ou n’a jamais été tournée.",
+  "retour": "Revenir à l’accueil",
+  "alt": "Une chaise de réalisateur vide sous un projecteur"
+ }
+}

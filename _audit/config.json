@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.311films.com",
+  "pagesTypes": ["/", "/realisations", "/savoir-faire", "/jean-klotz", "/contact"],
+  "effets": ["claquette", "respiration", "regie", "pistes", "affichage", "generique", "lauriers", "pellicule", "viseur", "feuille-de-service", "bague", "etalonnage", "frise", "ardoise"],
+  "lieuxReels": ["Montrouge", "Paris", "Île-de-France", "Clermont-Ferrand"],
+  "momentGestes": [".ardoise", ".ardoise", "[data-claquette-cadre]"]
+}
