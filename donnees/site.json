@@ -2,14 +2,40 @@
   "nom": "311 Films",
   "adresse": "https://311films-maquette.vercel.app",
   "siteActuel": "www.311films.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "realisations", "savoir-faire", "jean-klotz", "contact"],
-  "actionEntete": { "page": "contact" },
-  "couleurs": { "fond": "#0F0E0D", "texte": "#EFEAE0", "voile": "#0F0E0D", "theme": "#0F0E0D", "ouverture": "#0F0E0D", "menu": "#0F0E0D" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "realisations",
+    "savoir-faire",
+    "jean-klotz",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact"
+  },
+  "couleurs": {
+    "fond": "#0F0E0D",
+    "texte": "#EFEAE0",
+    "voile": "#0F0E0D",
+    "theme": "#0F0E0D",
+    "ouverture": "#0F0E0D",
+    "menu": "#0F0E0D"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "06 62 19 88 35", "telephoneLien": "+33662198835", "email": "jean@311films.com", "adresse": "3 place Jules-Ferry, 92120 Montrouge", "instagram": "https://www.instagram.com/311_films/" },
-  "polices": ["/assets/fonts/antonio.woff2", "/assets/fonts/schibsted.woff2"],
+  "contact": {
+    "telephone": "06 62 19 88 35",
+    "telephoneLien": "+33662198835",
+    "email": "jean@311films.com",
+    "adresse": "3 place Jules-Ferry, 92120 Montrouge",
+    "instagram": "https://www.instagram.com/311_films/"
+  },
+  "polices": [
+    "/assets/fonts/antonio.woff2",
+    "/assets/fonts/schibsted.woff2"
+  ],
   "imagePartage": "accueil-ouverture-1280.webp",
-  "curseur": false
+  "curseur": true
 }

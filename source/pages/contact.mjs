@@ -53,7 +53,6 @@ export default (c) => {
       </form>
     </div>
     <aside class="ardoise-recap" data-effet="ardoise" aria-label="${c.s('contact.ardoise.titre')}">
-      <p class="ardoise-recap-titre">${c.t('contact.ardoise.titre')}</p>
       <div class="ardoise ardoise--recap">
         <span class="ardoise-claquoir" aria-hidden="true"><span class="claquoir-haut"></span></span>
         <span class="ardoise-corps">
@@ -63,6 +62,7 @@ export default (c) => {
           <span class="ardoise-ligne"><em>${c.t('contact.ardoise.client')}</em> <b data-recap="client">${c.t('contact.ardoise.vide')}</b></span>
         </span>
       </div>
+      <p class="ardoise-recap-titre">${c.t('contact.ardoise.titre')}</p>
     </aside>
   </div>
 </section>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F0E0D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,7 +106,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-actions"><a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a><a class="bouton bouton--contour" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-coord"><span class="courriel">jean@311films.com</span><span>3 place Jules-Ferry, 92120 Montrouge</span></p>
+  <span class="menu-claquoir" aria-hidden="true"></span>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ecran" id="debut">
@@ -208,6 +210,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <figcaption class="prise-legende"><strong>Film digital</strong> · TV &amp; digital · 16:9</figcaption>
       </figure>
       <span class="claquette-flash" aria-hidden="true"></span>
+      <span class="moniteur" aria-hidden="true">
+        <span class="moniteur-coin"></span><span class="moniteur-coin"></span><span class="moniteur-coin"></span><span class="moniteur-coin"></span>
+        <span class="moniteur-rec"><i></i>REC <b data-moniteur-tc>00:00:00:00</b></span>
+        <span class="moniteur-format" data-moniteur-format>16:9</span>
+      </span>
     </div></div>
     <button type="button" class="ardoise" data-ardoise data-superpose aria-describedby="claquette-annonce">
       <span class="visuellement-cache">Clap ! Film suivant</span>
@@ -234,6 +241,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime="mots">Elles ont confié à 311 Films leurs films, leurs formats courts ou leurs campagnes d’affichage.</p>
     </div>
     <div class="regie-tableau" data-effet="regie">
+      <p class="regie-direct" aria-hidden="true"><i></i>À l’antenne</p>
       <p class="regie-groupe">TV &amp; digital</p>
       <ul class="regie-liste"><li style="--i:0"><span class="voyant" aria-hidden="true"></span>Always</li><li style="--i:1"><span class="voyant" aria-hidden="true"></span>Saforelle</li><li style="--i:2"><span class="voyant" aria-hidden="true"></span>Genesis</li><li style="--i:3"><span class="voyant" aria-hidden="true"></span>Citroën</li><li style="--i:4"><span class="voyant" aria-hidden="true"></span>Snapchat</li><li style="--i:5"><span class="voyant" aria-hidden="true"></span>Monoprix</li><li style="--i:6"><span class="voyant" aria-hidden="true"></span>Casino</li><li style="--i:7"><span class="voyant" aria-hidden="true"></span>Région Île-de-France</li><li style="--i:8"><span class="voyant" aria-hidden="true"></span>TCM Cinéma</li><li style="--i:9"><span class="voyant" aria-hidden="true"></span>Neuflize OBC</li><li style="--i:10"><span class="voyant" aria-hidden="true"></span>CFBCT</li><li style="--i:11"><span class="voyant" aria-hidden="true"></span>Futuroscope</li><li style="--i:12"><span class="voyant" aria-hidden="true"></span>Subway</li><li style="--i:13"><span class="voyant" aria-hidden="true"></span>Orange</li><li style="--i:14"><span class="voyant" aria-hidden="true"></span>Savoye</li><li style="--i:15"><span class="voyant" aria-hidden="true"></span>Paris Habitat</li><li style="--i:16"><span class="voyant" aria-hidden="true"></span>Alterna Energies</li></ul>
       <p class="regie-groupe">Photo &amp; print</p>
@@ -269,35 +277,45 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="affiches" id="affiches">
   <div class="conteneur affiches-tete">
     <h2 data-anime="lignes">Sur les murs aussi.</h2>
-    <p data-anime="mots">Photo &amp; print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024.</p>
+    <p data-anime="mots">Photo &amp; print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024, comme dans un couloir de métro.</p>
   </div>
-  <ul class="mur conteneur" data-effet="affichage">
+  <div class="couloir" data-galerie tabindex="0" role="region" aria-label="Affiches de la Région Île-de-France, défilement horizontal">
+  <ul class="mur" data-effet="affichage">
     <li class="affiche" style="--i:0"><a href="/realisations?filtre=print#affiche-2" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-2-1400.webp" srcset="/assets/images/real-print-2-480.webp 480w, /assets/images/real-print-2-800.webp 800w, /assets/images/real-print-2-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-2-1400.webp" srcset="/assets/images/real-print-2-480.webp 480w, /assets/images/real-print-2-800.webp 800w, /assets/images/real-print-2-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · LABAZ · « Tu dis j’arrive alors que t’es pas partie »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li><li class="affiche" style="--i:1"><a href="/realisations?filtre=print#affiche-22" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Quand tu as le talent »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-22-1400.webp" srcset="/assets/images/real-print-22-480.webp 480w, /assets/images/real-print-22-800.webp 800w, /assets/images/real-print-22-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Quand tu as le talent »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-22-1400.webp" srcset="/assets/images/real-print-22-480.webp 480w, /assets/images/real-print-22-800.webp 800w, /assets/images/real-print-22-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · LABAZ · « Quand tu as le talent »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li><li class="affiche" style="--i:2"><a href="/realisations?filtre=print#affiche-12" data-libelle="Réalisations" aria-label="Affiche · « Pour Matthieu, Laura et les Jeux »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-12-1400.webp" srcset="/assets/images/real-print-12-480.webp 480w, /assets/images/real-print-12-800.webp 800w, /assets/images/real-print-12-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · « Pour Matthieu, Laura et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-12-1400.webp" srcset="/assets/images/real-print-12-480.webp 480w, /assets/images/real-print-12-800.webp 800w, /assets/images/real-print-12-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · « Pour Matthieu, Laura et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li><li class="affiche" style="--i:3"><a href="/realisations?filtre=print#affiche-4" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-4-1400.webp" srcset="/assets/images/real-print-4-480.webp 480w, /assets/images/real-print-4-800.webp 800w, /assets/images/real-print-4-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-4-1400.webp" srcset="/assets/images/real-print-4-480.webp 480w, /assets/images/real-print-4-800.webp 800w, /assets/images/real-print-4-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · LABAZ · « Pour toi Voltaire c’est une station de métro »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li><li class="affiche" style="--i:4"><a href="/realisations?filtre=print#affiche-23" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « Quand tu payes juste le pop-corn »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-23-1400.webp" srcset="/assets/images/real-print-23-480.webp 480w, /assets/images/real-print-23-800.webp 800w, /assets/images/real-print-23-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · LABAZ · « Quand tu payes juste le pop-corn »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-23-1400.webp" srcset="/assets/images/real-print-23-480.webp 480w, /assets/images/real-print-23-800.webp 800w, /assets/images/real-print-23-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · LABAZ · « Quand tu payes juste le pop-corn »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li><li class="affiche" style="--i:5"><a href="/realisations?filtre=print#affiche-17" data-libelle="Réalisations" aria-label="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »"><figure class="media affiche-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/real-print-17-1400.webp" srcset="/assets/images/real-print-17-480.webp 480w, /assets/images/real-print-17-800.webp 800w, /assets/images/real-print-17-1400.webp 1400w" sizes="(max-width: 760px) 45vw, 16vw" alt="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+    <img src="/assets/images/real-print-17-1400.webp" srcset="/assets/images/real-print-17-480.webp 480w, /assets/images/real-print-17-800.webp 800w, /assets/images/real-print-17-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · « Pour Nicole, Sergei, Stella et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:6"><a href="/realisations?filtre=print#affiche-1" data-libelle="Réalisations" aria-label="Affiche · LABAZ · « T’es plus en file d’attente qu’en concert »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-1-1400.webp" srcset="/assets/images/real-print-1-480.webp 480w, /assets/images/real-print-1-800.webp 800w, /assets/images/real-print-1-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · LABAZ · « T’es plus en file d’attente qu’en concert »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></a></li><li class="affiche" style="--i:7"><a href="/realisations?filtre=print#affiche-14" data-libelle="Réalisations" aria-label="Affiche · « Pour Caroline, Ulysse et les Jeux »"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-14-1400.webp" srcset="/assets/images/real-print-14-480.webp 480w, /assets/images/real-print-14-800.webp 800w, /assets/images/real-print-14-1400.webp 1400w" sizes="(max-width: 760px) 62vw, 30vw" alt="Affiche · « Pour Caroline, Ulysse et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure></a></li>
   </ul>
+  </div>
   <p class="conteneur affiches-lien"><a href="/realisations?filtre=print" class="lien-fleche" data-libelle="Réalisations">Toutes les affiches</a></p>
 </section>
 <section class="generique" id="jean" data-visuel>
@@ -324,7 +342,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="moteur" id="moteur">
-  <figure class="media moteur-media" data-grok data-fx="onde" style="--cadrage:60% 50%">
+  <figure class="media moteur-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:60% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/savoir-faire-plateau-mobile-640.webp 640w, /assets/images/grok/savoir-faire-plateau-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/grok/savoir-faire-plateau-1280.webp" srcset="/assets/images/grok/savoir-faire-plateau-640.webp 640w, /assets/images/grok/savoir-faire-plateau-1280.webp 1280w, /assets/images/grok/savoir-faire-plateau-1920.webp 1920w" sizes="100vw" alt="Un plateau de tournage la nuit : caméra sur travelling, projecteur et fumée" width="1280" height="720" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
@@ -354,6 +372,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
+  <p class="conteneur pied-fin"><span class="pied-fin-mot">Fin</span><span>Une production 311 Films</span></p>
   <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
 </footer>
 <div data-barre-fixe>

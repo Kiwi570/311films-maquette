@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F0E0D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,7 +106,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz" aria-current="page">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-actions"><a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a><a class="bouton bouton--contour" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-coord"><span class="courriel">jean@311films.com</span><span>3 place Jules-Ferry, 92120 Montrouge</span></p>
+  <span class="menu-claquoir" aria-hidden="true"></span>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="jk-ouv" id="debut">
@@ -166,15 +168,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </ul>
   </div>
 </section>
-<section class="jk-marques" id="marques" data-visuel>
-  <div class="conteneur jk-marques-grille">
-    <div>
-      <h2 data-anime="lignes">Avant 311, déjà des marques.</h2>
-      <p data-anime="mots">Les formats courts produits par Jean pour :</p>
-    </div>
-    <ul class="jk-marques-liste" data-anime="cascade"><li>Twitter</li><li>Renault</li><li>Dyson</li><li>Nikon</li><li>Guerlain</li></ul>
-  </div>
-</section>
 <section class="carte-visite-section fond-sombre2" id="appel">
   <div class="conteneur carte-visite-grille">
     <div>
@@ -208,6 +201,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
+  <p class="conteneur pied-fin"><span class="pied-fin-mot">Fin</span><span>Une production 311 Films</span></p>
   <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
 </footer>
 <div data-barre-fixe>

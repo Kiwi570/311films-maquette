@@ -6,7 +6,9 @@ export const page = { cle: 'realisations', fichier: 'realisations', imagePartage
 const PELLICULE = Array.from({ length: 10 }, (_, i) => `image-film-${i + 1}`);
 
 export default (c) => {
-  const R = c.donnees.realisations;
+  const ORDRE = ['tv', 'vertical', 'print'];
+  const R = ORDRE.flatMap((k) => c.donnees.realisations.filter((r) => r.categorie === k));
+  const CHAP = { tv: 'Tv', vertical: 'Vertical', print: 'Print' };
   const fmt = (r) => c.s(`commun.format.${r.categorie}`);
   const imgDe = (nom) => R.find((r) => r.image === nom);
   return html`
@@ -37,7 +39,7 @@ export default (c) => {
     </div>
   </div>
   <ul class="conteneur real-grille" data-effet="cartes">
-    ${R.map((r) => html`<li class="carte-real carte-real--${r.categorie}${r.categorie === 'print' && (r.format === '10:7' || r.format === '4:3') ? ' carte-real--large' : ''}" id="${r.id}" data-categorie="${r.categorie}">
+    ${R.map((r, i) => html`${i === 0 || R[i - 1].categorie !== r.categorie ? html`<li class="real-chapitre" data-chapitre="${r.categorie}"><h3>${c.t(`realisations.chap${CHAP[r.categorie]}`)}</h3><p><span class="real-chapitre-n">${R.filter((x) => x.categorie === r.categorie).length} ${c.t('realisations.projets')}</span> · ${c.t(`realisations.chap${CHAP[r.categorie]}Texte`)}</p></li>` : ''}<li class="carte-real carte-real--${r.categorie}${r.categorie === 'print' && (r.format === '10:7' || r.format === '4:3') ? ' carte-real--large' : ''}" id="${r.id}" data-categorie="${r.categorie}">
       <a class="carte-lien" href="#${r.id}" data-sans-transition data-ouvre="${r.id}"${r.video ? html` data-video="/assets/videos/${r.video}"` : ''}>
         ${c.media({ nom: r.image, alt: r.titre, sizes: r.categorie === 'tv' ? '(max-width: 760px) 100vw, 40vw' : '(max-width: 760px) 50vw, 20vw', classe: 'carte-real-media' })}
         <span class="carte-real-texte"><strong>${r.marque || c.s('accueil.clap.film')}</strong><span>${r.titre}</span><em>${fmt(r)}${r.video ? html` · ${c.t('realisations.video')}` : ''}</em></span>
@@ -55,6 +57,7 @@ export default (c) => {
 </section>
 
 <div class="visionneuse" data-visionneuse data-recouvrement hidden role="dialog" aria-modal="true" aria-label="${c.s('realisations.visionneuse')}">
+  <p class="v-compteur" data-v-compteur aria-live="polite" data-modele="${c.s('commun.compteur')}"></p>
   <figure class="visionneuse-cadre"><div class="visionneuse-media" data-v-media></div><figcaption class="visionneuse-legende" data-v-legende></figcaption></figure>
   <button type="button" class="v-bouton v-fermer" data-v-fermer aria-label="${c.s('commun.fermerVisionneuse')}">×</button>
   <button type="button" class="v-bouton v-prec" data-v-prec aria-label="${c.s('commun.precedent')}">←</button>

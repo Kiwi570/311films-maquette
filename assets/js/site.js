@@ -1,6 +1,6 @@
 /* 311 Films · effets propres au projet. Le socle gère ouverture, voile, en-tête, défilement et la bibliothèque d'effets.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -32,6 +32,13 @@ function claquette() {
   const cadre = $('[data-claquette-cadre]', sec), bouton = $('[data-ardoise]', sec), haut = $('.claquoir-haut', sec);
   const prises = $$('.prise', sec), flash = $('.claquette-flash', sec), annonce = $('[data-annonce]', sec);
   const champs = { marque: $('[data-champ="marque"]', sec), format: $('[data-champ="format"]', sec), prise: $('[data-champ="prise"]', sec) };
+  const tcEl = $('[data-moniteur-tc]', sec), fmtEl = $('[data-moniteur-format]', sec);
+  let t0 = 0;
+  if (tcEl) boucle(cadre, (dt, t) => {
+    if (!t0) t0 = t; if (t - (tcEl.__t || 0) < 0.2) return; tcEl.__t = t;
+    const e = t - t0, p = (n) => String(n).padStart(2, '0');
+    tcEl.textContent = `00:${p(Math.floor(e / 60) % 60)}:${p(Math.floor(e) % 60)}:${p(Math.floor((e % 1) * 25))}`;
+  });
   let i = 0, occupe = false, touche = false, invite = null;
   const p2 = (n) => String(n).padStart(2, '0');
 
@@ -66,6 +73,8 @@ function claquette() {
     ecrire(champs.marque, nouvelle.dataset.marque);
     ecrire(champs.format, nouvelle.dataset.type);
     champs.prise.textContent = p2(i + 1);
+    t0 = 0;
+    if (fmtEl) fmtEl.textContent = nouvelle.dataset.format === '9:16' ? '9:16' : (nouvelle.dataset.format === '16:9' || nouvelle.dataset.format === '4:3') ? nouvelle.dataset.format : nouvelle.dataset.type;
     if (annonce) annonce.textContent = annonce.dataset.modele.replace('{n}', i + 1).replace('{total}', prises.length).replace('{titre}', `${nouvelle.dataset.marque}, ${nouvelle.dataset.type}`);
   };
 
@@ -98,18 +107,20 @@ function claquette() {
   cadre.addEventListener('pointerup', (e) => { if (x0 !== null && Math.abs(e.clientX - x0) > 50) claquer(); x0 = null; }, { passive: true });
 }
 
-/* ---------- Les marques s'allument comme des voyants de régie. ---------- */
+/* ---------- Les marques s'allument comme des voyants de régie, puis une seule passe « à l'antenne ». ---------- */
 function regie() {
   const t = $('[data-effet="regie"]'); if (!t || !gsap) return;
   const items = $$('.regie-liste li', t);
-  let fait = false;
+  let fait = false, k = 0, acc = 0;
   window.ScrollTrigger.create({ trigger: t.closest('section'), start: 'top 70%', onEnter: () => {
     if (fait) return; fait = true;
-    items.forEach((li, k) => gsap.delayedCall(0.08 * k, () => li.classList.add('allume')));
+    items.forEach((li, j) => gsap.delayedCall(0.06 * j, () => li.classList.add('allume')));
   } });
-  /* Ensuite, un voyant change de temps en temps, comme une régie en direct. */
-  let acc = 0;
-  boucle(t, (dt) => { if (!fait) return; acc += dt; if (acc > 0.9) { acc = 0; const li = items[Math.floor(Math.random() * items.length)]; li.classList.toggle('allume'); if (!li.classList.contains('allume')) gsap.delayedCall(0.5, () => li.classList.add('allume')); } });
+  boucle(t, (dt) => {
+    if (!fait) return; acc += dt; if (acc < 1.1) return; acc = 0;
+    items.forEach((li) => li.classList.remove('antenne'));
+    k = (k + 1 + Math.floor(Math.random() * 4)) % items.length; items[k].classList.add('antenne');
+  });
 }
 
 /* ---------- Les trois métiers : les plans entrent dans leur piste, la tête de lecture avance. ---------- */
@@ -128,7 +139,20 @@ function pistes() {
 /* ---------- Le mur d'affiches : elles se collent une à une. ---------- */
 function affichage() {
   const mur = $('[data-effet="affichage"]'); if (!mur || !gsap) return;
-  const items = $$('.affiche', mur);
+  const items = $$('.affiche', mur), couloir = mur.closest('.couloir');
+  if (couloir) {
+    gsap.matchMedia().add('(min-width: 761px)', () => {
+      const tw = gsap.fromTo(mur, { x: 0 }, { x: () => -Math.max(0, mur.scrollWidth - window.innerWidth + 24), ease: 'none', scrollTrigger: { trigger: couloir, start: 'top 85%', end: 'bottom 10%', scrub: 0.6, invalidateOnRefresh: true } });
+      return () => tw.kill();
+    });
+    /* Clavier : l'affiche qui reçoit le focus est ramenée à l'écran, le temps du clavier. */
+    mur.addEventListener('focusin', (e) => {
+      const r = e.target.getBoundingClientRect(), d = parseFloat(mur.style.translate) || 0;
+      if (r.right > innerWidth - 16) mur.style.translate = `${d - (r.right - innerWidth + 32)}px 0`;
+      else if (r.left < 16) mur.style.translate = `${d + (16 - r.left + 16)}px 0`;
+    });
+    mur.addEventListener('focusout', (e) => { if (!mur.contains(e.relatedTarget)) mur.style.translate = ''; });
+  }
   let fait = false;
   window.ScrollTrigger.create({ trigger: mur, start: 'top 78%', onEnter: () => {
     if (fait) return; fait = true;
@@ -175,6 +199,7 @@ function realisations() {
     const faire = () => {
       let n = 0;
       cartes.forEach((c) => { const ok = f === 'tout' || c.dataset.categorie === f; c.hidden = !ok; if (ok) n++; });
+      $$('.real-chapitre', grille).forEach((h) => { h.hidden = !(f === 'tout' || h.dataset.chapitre === f); });
       if (compte) compte.textContent = compte.dataset.modele.replace('{n}', n);
       grille.classList.remove('change');
       window.ScrollTrigger.refresh();
@@ -223,6 +248,8 @@ function visionneuse(cartes) {
     }
     const t = carte.querySelector('.carte-real-texte');
     legende.innerHTML = t ? t.innerHTML : '';
+    const cpt = $('[data-v-compteur]', v), l = visibles();
+    if (cpt) cpt.textContent = cpt.dataset.modele.replace('{n}', String(l.indexOf(carte) + 1).padStart(2, '0')).replace('{total}', l.length);
     history.replaceState(history.state, '', location.pathname + location.search + '#' + carte.id);
   };
   const ouvrir = (carte, origine) => {

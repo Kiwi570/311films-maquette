@@ -1,0 +1,19 @@
+{
+ "id": "20261211-195323-complet-cible-partiel",
+ "date": "2026-12-11T18:55:44.617Z",
+ "date_locale": "2026-12-11T19:55:44+01:00",
+ "niveau": "complet",
+ "pages": "/",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "fluidite",
+  "mouvement"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 5,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

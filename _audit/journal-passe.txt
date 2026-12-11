@@ -1,38 +1,47 @@
 … fichiers
-  fait en 0 s
+  fait en 2 s
 … ouverture
-  fait en 19 s
+  fait en 31 s
 … mesures
-  20/33
-  fait en 49 s
+  18/234
+  45/234
+  77/234
+  104/234
+  129/234
+  160/234
+  175/234
+  196/234
+  217/234
+  fait en 290 s
 … mesures:balayage
-  fait en 18 s
+  fait en 48 s
 … films
-  fait en 89 s
+  fait en 134 s
 … bords
-  fait en 42 s
+  fait en 64 s
 … parcours:intro
-  fait en 37 s
+  fait en 56 s
 … parcours:menu
   fait en 4 s
 … parcours:liens
-  fait en 76 s
+  fait en 104 s
 … parcours:hauteur
-  fait en 22 s
+  fait en 35 s
 … parcours:projet
   fait en 0 s
 … ecran
-  fait en 8 s
+  fait en 13 s
 … fluidite
-  fait en 110 s
+  fait en 182 s
 … mouvement
-  fait en 85 s
+  fait en 131 s
 … vitesse
-  fait en 10 s
+  fait en 16 s
 … captures
-  fait en 71 s
+  fait en 141 s
 … safari
   fait en 0 s
 
-Échecs : 0 · À regarder : 13 · Non lancé : 1
-Rapport : /home/claude/311films-maquette/_audit/rapport/rapport.md (passe 20261211-174500-standard-cible)
+Échecs : 1 · À regarder : 20 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/ --seulement=fichiers,fluidite
+Rapport : /home/claude/311films-maquette/_audit/rapport/rapport.md (passe 20261211-192557-complet)

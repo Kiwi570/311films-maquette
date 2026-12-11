@@ -7,7 +7,7 @@ export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'accueil-o
 
 const MARQUES_TV = ['Always', 'Saforelle', 'Genesis', 'Citroën', 'Snapchat', 'Monoprix', 'Casino', 'Région Île-de-France', 'TCM Cinéma', 'Neuflize OBC', 'CFBCT', 'Futuroscope', 'Subway', 'Orange', 'Savoye', 'Paris Habitat', 'Alterna Energies'];
 const MARQUES_PRINT = ['Région Île-de-France', 'Caudalie', 'Subway', 'Neuflize OBC', 'Jardins d’Arcadie', 'Futuroscope'];
-const AFFICHES = ['real-print-2', 'real-print-22', 'real-print-12', 'real-print-4', 'real-print-23', 'real-print-17'];
+const AFFICHES = ['real-print-2', 'real-print-22', 'real-print-12', 'real-print-4', 'real-print-23', 'real-print-17', 'real-print-1', 'real-print-14'];
 
 const ratioNum = (f) => ({ '16:9': 16 / 9, '9:16': 9 / 16, '7:10': 0.7, '10:7': 10 / 7, '4:3': 4 / 3 }[f] || 16 / 9).toFixed(4);
 const ratioCss = (f) => ({ '16:9': '16 / 9', '9:16': '9 / 16', '7:10': '7 / 10', '10:7': '10 / 7', '4:3': '4 / 3' }[f] || '16 / 9');
@@ -46,6 +46,11 @@ export default (c) => {
         <figcaption class="prise-legende"><strong>${r.marque || c.s('accueil.clap.film')}</strong> · ${fmt(r)}</figcaption>
       </figure>`)}
       <span class="claquette-flash" aria-hidden="true"></span>
+      <span class="moniteur" aria-hidden="true">
+        <span class="moniteur-coin"></span><span class="moniteur-coin"></span><span class="moniteur-coin"></span><span class="moniteur-coin"></span>
+        <span class="moniteur-rec"><i></i>${c.t('accueil.clap.rec')} <b data-moniteur-tc>00:00:00:00</b></span>
+        <span class="moniteur-format" data-moniteur-format>${prises[0].format === '9:16' ? '9:16' : prises[0].format === '7:10' || prises[0].format === '10:7' ? c.s('commun.format.print') : '16:9'}</span>
+      </span>
     </div></div>
     <button type="button" class="ardoise" data-ardoise data-superpose aria-describedby="claquette-annonce">
       <span class="visuellement-cache">${c.t('accueil.clap.bouton')}</span>
@@ -73,6 +78,7 @@ export default (c) => {
       <p data-anime="mots">${c.t('accueil.marques.texte')}</p>
     </div>
     <div class="regie-tableau" data-effet="regie">
+      <p class="regie-direct" aria-hidden="true"><i></i>${c.t('accueil.marques.direct')}</p>
       <p class="regie-groupe">${c.t('accueil.marques.tv')}</p>
       <ul class="regie-liste">${MARQUES_TV.map((m, i) => html`<li style="--i:${i}"><span class="voyant" aria-hidden="true"></span>${m}</li>`)}</ul>
       <p class="regie-groupe">${c.t('accueil.marques.print')}</p>
@@ -105,12 +111,14 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('accueil.affiches.titre')}</h2>
     <p data-anime="mots">${c.t('accueil.affiches.texte')}</p>
   </div>
-  <ul class="mur conteneur" data-effet="affichage">
+  <div class="couloir" data-galerie tabindex="0" role="region" aria-label="${c.s('accueil.affiches.region')}">
+  <ul class="mur" data-effet="affichage">
     ${AFFICHES.map((nom, i) => {
       const r = c.donnees.realisations.find((x) => x.image === nom);
-      return html`<li class="affiche" style="--i:${i}">${c.lien('realisations', { params: 'filtre=print', ancre: r.id, texte: c.media({ nom, alt: r.titre, sizes: '(max-width: 760px) 45vw, 16vw', classe: 'affiche-media' }), attrs: `aria-label="${r.titre}"` })}</li>`;
+      return html`<li class="affiche" style="--i:${i}">${c.lien('realisations', { params: 'filtre=print', ancre: r.id, texte: c.media({ nom, alt: r.titre, sizes: '(max-width: 760px) 62vw, 30vw', classe: 'affiche-media' }), attrs: `aria-label="${r.titre}"` })}</li>`;
     })}
   </ul>
+  </div>
   <p class="conteneur affiches-lien">${c.lien('realisations', { params: 'filtre=print', classe: 'lien-fleche', texte: c.t('accueil.affiches.lien') })}</p>
 </section>
 
@@ -139,7 +147,7 @@ export default (c) => {
 </section>
 
 <section class="moteur" id="moteur">
-  ${c.media({ nom: 'grok/savoir-faire-plateau', alt: c.s('accueil.moteur.alt'), cadrage: '60% 50%', sizes: '100vw', classe: 'moteur-media', attrs: 'data-fx="onde"' })}
+  ${c.media({ nom: 'grok/savoir-faire-plateau', alt: c.s('accueil.moteur.alt'), cadrage: '60% 50%', sizes: '100vw', classe: 'moteur-media', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="conteneur moteur-texte">
     <h2 class="moteur-titre" data-anime="lettres">${c.t('accueil.moteur.titre')}</h2>
     <p data-anime="mots">${c.t('accueil.moteur.texte')}</p>

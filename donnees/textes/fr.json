@@ -29,7 +29,11 @@
    "tv": "TV & digital · 16:9",
    "vertical": "Format vertical · 9:16",
    "print": "Photo & print"
-  }
+  },
+  "fin": "Fin",
+  "production": "Une production 311 Films",
+  "menuProjet": "Votre projet",
+  "compteur": "{n} sur {total}"
  },
  "pages": {
   "accueil": {
@@ -104,13 +108,17 @@
    "film": "Film digital",
    "tous": "Toutes les réalisations",
    "votre": "Lancer votre prise",
-   "annonce": "Prise {n} sur {total} : {titre}"
+   "annonce": "Prise {n} sur {total} : {titre}",
+   "format16": "16:9",
+   "rec": "REC",
+   "moniteur": "Moniteur"
   },
   "marques": {
    "titre": "19 marques, de la pub télé à l’affiche.",
    "texte": "Elles ont confié à 311 Films leurs films, leurs formats courts ou leurs campagnes d’affichage.",
    "tv": "TV & digital",
-   "print": "Photo & print"
+   "print": "Photo & print",
+   "direct": "À l’antenne"
   },
   "pistes": {
    "titre": "De l’idée à la copie finale.",
@@ -123,8 +131,9 @@
   },
   "affiches": {
    "titre": "Sur les murs aussi.",
-   "texte": "Photo & print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024.",
-   "lien": "Toutes les affiches"
+   "texte": "Photo & print : les campagnes d’affichage de la Région Île-de-France, de LABAZ aux Jeux de 2024, comme dans un couloir de métro.",
+   "lien": "Toutes les affiches",
+   "region": "Affiches de la Région Île-de-France, défilement horizontal"
   },
   "jean": {
    "surtitre": "Le producteur",
@@ -158,7 +167,14 @@
   "visionneuse": "Visionneuse des réalisations",
   "appelTitre": "Votre film manque à la liste ?",
   "appelTexte": "Racontez-le à Jean : il vous répond lui-même.",
-  "appelBouton": "Écrire à Jean"
+  "appelBouton": "Écrire à Jean",
+  "chapTv": "Télé & digital",
+  "chapTvTexte": "Publicités, films de marque et campagnes en 16:9.",
+  "chapVertical": "Formats verticaux",
+  "chapVerticalTexte": "Pensés pour les réseaux, tournés en 9:16.",
+  "chapPrint": "Photo & print",
+  "chapPrintTexte": "Les campagnes d’affichage et leurs photos.",
+  "projets": "projets"
  },
  "savoir": {
   "surtitre": "Savoir-faire",
@@ -247,7 +263,7 @@
    "choisirDelai": "Choisissez une échéance."
   },
   "ardoise": {
-   "titre": "Votre ardoise",
+   "titre": "Votre ardoise : elle s’écrit à chaque choix",
    "prod": "Prod.",
    "projet": "Projet",
    "delai": "Échéance",

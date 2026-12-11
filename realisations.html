@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Antonio';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Antonio repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F0E0D">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,7 +106,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:2"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:3"><a href="/jean-klotz" class="menu-lien" data-libelle="Jean Klotz">Jean Klotz</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-actions"><a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a><a class="bouton bouton--contour" href="tel:+33662198835">Appeler 06 62 19 88 35</a></p>
+  <p class="menu-coord"><span class="courriel">jean@311films.com</span><span>3 place Jules-Ferry, 92120 Montrouge</span></p>
+  <span class="menu-claquoir" aria-hidden="true"></span>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="real-ouv" id="debut">
@@ -175,7 +177,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <ul class="conteneur real-grille" data-effet="cartes">
-    <li class="carte-real carte-real--tv" id="labaz-concert" data-categorie="tv">
+    <li class="real-chapitre" data-chapitre="tv"><h3>Télé &amp; digital</h3><p><span class="real-chapitre-n">13 projets</span> · Publicités, films de marque et campagnes en 16:9.</p></li><li class="carte-real carte-real--tv" id="labaz-concert" data-categorie="tv">
       <a class="carte-lien" href="#labaz-concert" data-sans-transition data-ouvre="labaz-concert" data-video="/assets/videos/tv-16.mp4">
         <figure class="media carte-real-media" style="--cadrage:50% 50%">
   <picture>
@@ -183,24 +185,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
         <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « T’es plus en file d’attente qu’en concert »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
-      </a>
-    </li><li class="carte-real carte-real--vertical" id="citroen-rouge" data-categorie="vertical">
-      <a class="carte-lien" href="#citroen-rouge" data-sans-transition data-ouvre="citroen-rouge" data-video="/assets/videos/tv-18.mp4">
-        <figure class="media carte-real-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/real-tv-18-1080.webp" srcset="/assets/images/real-tv-18-360.webp 360w, /assets/images/real-tv-18-540.webp 540w, /assets/images/real-tv-18-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · sur le stand" width="1080" height="1920" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · sur le stand</span><em>Format vertical · 9:16 · Vidéo</em></span>
-      </a>
-    </li><li class="carte-real carte-real--print" id="jeux-lou" data-categorie="print">
-      <a class="carte-lien" href="#jeux-lou" data-sans-transition data-ouvre="jeux-lou">
-        <figure class="media carte-real-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/real-print-13-1400.webp" srcset="/assets/images/real-print-13-480.webp 480w, /assets/images/real-print-13-800.webp 800w, /assets/images/real-print-13-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »</span><em>Photo &amp; print</em></span>
       </a>
     </li><li class="carte-real carte-real--tv" id="region-saut" data-categorie="tv">
       <a class="carte-lien" href="#region-saut" data-sans-transition data-ouvre="region-saut">
@@ -210,15 +194,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
         <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Photo · le saut</span><em>TV &amp; digital · 16:9</em></span>
-      </a>
-    </li><li class="carte-real carte-real--vertical" id="citroen-tour" data-categorie="vertical">
-      <a class="carte-lien" href="#citroen-tour" data-sans-transition data-ouvre="citroen-tour" data-video="/assets/videos/tv-9.mp4">
-        <figure class="media carte-real-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/real-tv-9-1080.webp" srcset="/assets/images/real-tv-9-360.webp 360w, /assets/images/real-tv-9-540.webp 540w, /assets/images/real-tv-9-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · la tour de voitures" width="1080" height="1920" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · la tour de voitures</span><em>Format vertical · 9:16 · Vidéo</em></span>
       </a>
     </li><li class="carte-real carte-real--tv" id="snapchat" data-categorie="tv">
       <a class="carte-lien" href="#snapchat" data-sans-transition data-ouvre="snapchat">
@@ -237,24 +212,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
         <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>LABAZ · « Tu dis j’arrive alors que t’es pas partie »</span><em>TV &amp; digital · 16:9 · Vidéo</em></span>
-      </a>
-    </li><li class="carte-real carte-real--print carte-real--large" id="sophie" data-categorie="print">
-      <a class="carte-lien" href="#sophie" data-sans-transition data-ouvre="sophie">
-        <figure class="media carte-real-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/real-print-6-1600.webp" srcset="/assets/images/real-print-6-480.webp 480w, /assets/images/real-print-6-960.webp 960w, /assets/images/real-print-6-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie », Sophie" width="1600" height="1120" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie », Sophie</span><em>Photo &amp; print</em></span>
-      </a>
-    </li><li class="carte-real carte-real--vertical" id="citroen-coffre" data-categorie="vertical">
-      <a class="carte-lien" href="#citroen-coffre" data-sans-transition data-ouvre="citroen-coffre" data-video="/assets/videos/tv-12.mp4">
-        <figure class="media carte-real-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/real-tv-12-1080.webp" srcset="/assets/images/real-tv-12-360.webp 360w, /assets/images/real-tv-12-540.webp 540w, /assets/images/real-tv-12-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · le coffre" width="1080" height="1920" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · le coffre</span><em>Format vertical · 9:16 · Vidéo</em></span>
       </a>
     </li><li class="carte-real carte-real--tv" id="plongeon" data-categorie="tv">
       <a class="carte-lien" href="#plongeon" data-sans-transition data-ouvre="plongeon">
@@ -337,6 +294,33 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <span class="carte-real-texte"><strong>Film digital</strong><span>Film digital · deux visages</span><em>TV &amp; digital · 16:9</em></span>
       </a>
+    </li><li class="real-chapitre" data-chapitre="vertical"><h3>Formats verticaux</h3><p><span class="real-chapitre-n">11 projets</span> · Pensés pour les réseaux, tournés en 9:16.</p></li><li class="carte-real carte-real--vertical" id="citroen-rouge" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-rouge" data-sans-transition data-ouvre="citroen-rouge" data-video="/assets/videos/tv-18.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-18-1080.webp" srcset="/assets/images/real-tv-18-360.webp 360w, /assets/images/real-tv-18-540.webp 540w, /assets/images/real-tv-18-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · sur le stand" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · sur le stand</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-tour" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-tour" data-sans-transition data-ouvre="citroen-tour" data-video="/assets/videos/tv-9.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-9-1080.webp" srcset="/assets/images/real-tv-9-360.webp 360w, /assets/images/real-tv-9-540.webp 540w, /assets/images/real-tv-9-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · la tour de voitures" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · la tour de voitures</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="carte-real carte-real--vertical" id="citroen-coffre" data-categorie="vertical">
+      <a class="carte-lien" href="#citroen-coffre" data-sans-transition data-ouvre="citroen-coffre" data-video="/assets/videos/tv-12.mp4">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-tv-12-1080.webp" srcset="/assets/images/real-tv-12-360.webp 360w, /assets/images/real-tv-12-540.webp 540w, /assets/images/real-tv-12-1080.webp 1080w" sizes="(max-width: 760px) 50vw, 20vw" alt="Format vertical · le coffre" width="1080" height="1920" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · le coffre</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
     </li><li class="carte-real carte-real--vertical" id="citroen-19" data-categorie="vertical">
       <a class="carte-lien" href="#citroen-19" data-sans-transition data-ouvre="citroen-19" data-video="/assets/videos/tv-19.mp4">
         <figure class="media carte-real-media" style="--cadrage:50% 50%">
@@ -408,6 +392,24 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
         <span class="carte-real-texte"><strong>Citroën</strong><span>Format vertical · l’intérieur</span><em>Format vertical · 9:16 · Vidéo</em></span>
+      </a>
+    </li><li class="real-chapitre" data-chapitre="print"><h3>Photo &amp; print</h3><p><span class="real-chapitre-n">25 projets</span> · Les campagnes d’affichage et leurs photos.</p></li><li class="carte-real carte-real--print" id="jeux-lou" data-categorie="print">
+      <a class="carte-lien" href="#jeux-lou" data-sans-transition data-ouvre="jeux-lou">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-13-1400.webp" srcset="/assets/images/real-print-13-480.webp 480w, /assets/images/real-print-13-800.webp 800w, /assets/images/real-print-13-1400.webp 1400w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »" width="1400" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Pour Lou, Antoine, Williams, Inès, Damien et les Jeux »</span><em>Photo &amp; print</em></span>
+      </a>
+    </li><li class="carte-real carte-real--print carte-real--large" id="sophie" data-categorie="print">
+      <a class="carte-lien" href="#sophie" data-sans-transition data-ouvre="sophie">
+        <figure class="media carte-real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-print-6-1600.webp" srcset="/assets/images/real-print-6-480.webp 480w, /assets/images/real-print-6-960.webp 960w, /assets/images/real-print-6-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 20vw" alt="Affiche · « Ça change la vie », Sophie" width="1600" height="1120" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-real-texte"><strong>Région Île-de-France</strong><span>Affiche · « Ça change la vie », Sophie</span><em>Photo &amp; print</em></span>
       </a>
     </li><li class="carte-real carte-real--print" id="affiche-1" data-categorie="print">
       <a class="carte-lien" href="#affiche-1" data-sans-transition data-ouvre="affiche-1">
@@ -627,6 +629,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <div class="visionneuse" data-visionneuse data-recouvrement hidden role="dialog" aria-modal="true" aria-label="Visionneuse des réalisations">
+  <p class="v-compteur" data-v-compteur aria-live="polite" data-modele="{n} sur {total}"></p>
   <figure class="visionneuse-cadre"><div class="visionneuse-media" data-v-media></div><figcaption class="visionneuse-legende" data-v-legende></figcaption></figure>
   <button type="button" class="v-bouton v-fermer" data-v-fermer aria-label="Fermer la visionneuse">×</button>
   <button type="button" class="v-bouton v-prec" data-v-prec aria-label="Film précédent">←</button>
@@ -651,6 +654,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
+  <p class="conteneur pied-fin"><span class="pied-fin-mot">Fin</span><span>Une production 311 Films</span></p>
   <div class="conteneur pied-bas"><p>Maquette de démonstration. Les informations marquées « à compléter » seront fournies par 311 Films.</p><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>© 311 Films</p></div>
 </footer>
 <div data-barre-fixe>

@@ -298,7 +298,7 @@ html:not(.js) .regie-liste li, html.secours .regie-liste li { color: var(--creme
 .carte-real-texte em { font-style: normal; font-size: .85rem; color: #CFC8BA; }
 .carte-real-media::after { content: "▶"; position: absolute; right: 10px; bottom: 10px; z-index: 2; display: none; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(15, 14, 13, .85); color: var(--creme); font-size: .8rem; }
 .carte-lien[data-video] .carte-real-media::after { display: grid; }
-.visionneuse { position: fixed; inset: 0; z-index: 950; display: grid; place-items: center; padding: 64px clamp(16px, 6vw, 96px); background: rgba(15, 14, 13, .97); }
+.visionneuse { position: fixed; inset: 0; z-index: 950; display: grid; place-items: center; padding: 64px clamp(16px, 6vw, 96px); background: rgba(15, 14, 13, .99); }
 .visionneuse[hidden] { display: none; }
 .visionneuse-cadre { margin: 0; display: grid; gap: 12px; justify-items: center; max-width: 100%; }
 .visionneuse-media img, .visionneuse-media video { display: block; max-width: min(100%, 1400px); max-height: calc(100svh - 190px); width: auto; height: auto; }
@@ -579,3 +579,110 @@ html:not(.js) .frise, html.secours .frise { overflow-x: auto; }
   .ouv-texte { padding-top: calc(var(--entete-h) + var(--bande) + 24px); padding-bottom: calc(var(--bande) + 16px); }
   .ouv-actions { margin-bottom: 8px; }
 }
+
+/* ===== v2 ===== */
+/* Moniteur de tournage autour du film de la claquette. */
+.moniteur { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.moniteur-coin { position: absolute; width: clamp(18px, 3vw, 34px); height: clamp(18px, 3vw, 34px); border: 0 solid rgba(239, 234, 224, .85); }
+.moniteur-coin:nth-child(1) { left: 10px; top: 10px; border-width: 2px 0 0 2px; }
+.moniteur-coin:nth-child(2) { right: 10px; top: 10px; border-width: 2px 2px 0 0; }
+.moniteur-coin:nth-child(3) { left: 10px; bottom: 10px; border-width: 0 0 2px 2px; }
+.moniteur-coin:nth-child(4) { right: 10px; bottom: 10px; border-width: 0 2px 2px 0; }
+.moniteur-rec, .moniteur-format { position: absolute; top: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 999px; background: #0F0E0D; color: #EFEAE0; font: 600 .8rem/1.2 var(--police-texte); font-variant-numeric: tabular-nums; }
+.moniteur-rec { left: 18px; }
+.moniteur-rec i { width: 9px; height: 9px; border-radius: 50%; background: var(--rouge); animation: rec 1.2s steps(1) infinite; }
+.moniteur-rec b { display: inline-block; min-width: 10.5ch; font-weight: 600; }
+.moniteur-format { right: 18px; }
+html:not(.js) .moniteur, html.secours .moniteur { display: none; }
+@media (max-width: 760px) {
+  .claquette-texte { display: none; }
+  .claquette-tete .surtitre { margin-bottom: 2px; }
+  .moniteur-rec, .moniteur-format { top: 8px; font-size: .75rem; padding: 3px 8px; }
+  .moniteur-rec { left: 8px; } .moniteur-format { right: 8px; }
+  .moniteur-coin { width: 16px; height: 16px; }
+  .moniteur-coin:nth-child(1), .moniteur-coin:nth-child(3) { left: 4px; }
+  .moniteur-coin:nth-child(2), .moniteur-coin:nth-child(4) { right: 4px; }
+  .moniteur-coin:nth-child(1), .moniteur-coin:nth-child(2) { top: 4px; }
+  .moniteur-coin:nth-child(3), .moniteur-coin:nth-child(4) { bottom: 4px; }
+}
+
+/* Régie : toutes les marques allumées, une seule « à l'antenne » qui passe de l'une à l'autre. */
+.regie-direct { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 5px 12px; border-radius: 999px; background: var(--noir2); font-weight: 600; font-size: .85rem; }
+.regie-direct i { width: 9px; height: 9px; border-radius: 50%; background: var(--rouge); animation: rec 1.2s steps(1) infinite; }
+.regie-liste li { color: var(--creme); }
+.regie-liste li .voyant { background: #5A544B; }
+.regie-liste li.allume .voyant { background: #8FA36B; box-shadow: none; }
+.regie-liste li.antenne { background: var(--rouge); color: #fff; }
+.regie-liste li.antenne .voyant { background: #fff; box-shadow: 0 0 0 4px rgba(255, 255, 255, .25); }
+@media (max-width: 760px) {
+  .regie-liste { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .regie-liste li { min-height: 44px; padding: 6px 8px; font-size: .95rem; gap: 6px; line-height: 1.1; }
+  .voyant { width: 8px; height: 8px; }
+}
+
+/* Affiches : un couloir de métro qui défile. */
+.affiches { padding-bottom: clamp(56px, 9vw, 110px); }
+.couloir { position: relative; padding: clamp(26px, 4vw, 48px) 0; background-color: #1B1915; background-image: linear-gradient(#25221E 2px, transparent 2px), linear-gradient(90deg, #25221E 2px, transparent 2px); background-size: 64px 32px; border-block: 6px solid #2C2823; }
+.couloir .mur { display: flex; gap: clamp(18px, 2.6vw, 40px); width: max-content; padding-inline: var(--gouttiere); grid-template-columns: none; }
+.couloir .affiche { flex: none; width: clamp(200px, 22vw, 330px); }
+.couloir .affiche-media { box-shadow: 0 22px 46px rgba(0, 0, 0, .55), 0 0 0 8px #0F0E0D; }
+html:not(.js) .couloir, html.secours .couloir { overflow-x: auto; }
+@media (max-width: 760px) {
+  .couloir { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .couloir .affiche { width: 62vw; scroll-snap-align: center; }
+}
+
+/* Réalisations : chapitres. */
+.real-chapitre { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: clamp(16px, 3vw, 36px); border-top: 1px solid var(--ligne); }
+.real-chapitre:first-child { padding-top: 0; border-top: 0; }
+.real-chapitre h3 { margin: 0; font-size: clamp(2rem, 1.4rem + 2.4vw, 3.6rem); }
+.real-chapitre p { margin: 0; color: var(--texte-doux); }
+.real-chapitre-n { font-weight: 600; color: var(--creme); }
+@media (max-width: 760px) { .real-ouv { min-height: 0; grid-template-rows: auto auto; padding-bottom: 0; } .pellicule { margin-top: 12px; } }
+
+/* Visionneuse : compteur et boutons plus francs. */
+.v-compteur { position: absolute; top: 24px; left: 50%; translate: -50% 0; margin: 0; padding: 4px 12px; border-radius: 999px; background: var(--noir2); font-weight: 600; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.v-bouton { width: 56px; height: 56px; font-size: 1.5rem; }
+.v-bouton:hover { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+
+/* Menu du téléphone : actions, coordonnées et claquoir. */
+.menu-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+[data-menu] .bouton--contour { color: var(--creme); }
+.menu-coord { display: grid; gap: 4px; margin-top: 18px; color: #CFC8BA; font-size: .95rem; }
+.menu-claquoir { display: block; height: 22px; margin-top: 28px; background: repeating-linear-gradient(-58deg, #EFEAE0 0 18px, #0F0E0D 18px 36px); border: 2px solid #EFEAE0; border-radius: 3px; }
+
+/* Pied de page : le carton de fin. */
+.pied-fin { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 6px 20px; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--ligne); text-align: center; color: #CFC8BA; }
+.pied-fin-mot { font-family: var(--police-titres); font-size: clamp(2.4rem, 1.6rem + 3vw, 4rem); line-height: 1; color: var(--creme); font-weight: 600; }
+
+/* Contact : la légende de l'ardoise passe dessous. */
+.ardoise-recap-titre { margin: 14px 0 0; }
+.ardoise-recap { padding-top: 40px; }
+@media (max-width: 900px) { .ardoise-recap-titre { margin-bottom: 0; } .ardoise-recap { padding-top: 34px; } }
+
+/* Filmographie : des lauriers à la bonne taille. */
+.film-laurier { flex-direction: column; align-items: flex-start; }
+.film-laurier svg { width: 170px; }
+.film-laurier p { margin-top: -6px; }
+
+/* Fin de Savoir-faire : un vrai claquoir. */
+.action-claquoir { height: 34px; border-bottom: 3px solid #EFEAE0; }
+
+/* Curseur : un viseur. */
+.curseur { width: 30px; height: 30px; left: -15px; top: -15px; border: 0; border-radius: 0; background:
+  linear-gradient(#EFEAE0, #EFEAE0) 0 0 / 9px 2px no-repeat, linear-gradient(#EFEAE0, #EFEAE0) 0 0 / 2px 9px no-repeat,
+  linear-gradient(#EFEAE0, #EFEAE0) 100% 0 / 9px 2px no-repeat, linear-gradient(#EFEAE0, #EFEAE0) 100% 0 / 2px 9px no-repeat,
+  linear-gradient(#EFEAE0, #EFEAE0) 0 100% / 9px 2px no-repeat, linear-gradient(#EFEAE0, #EFEAE0) 0 100% / 2px 9px no-repeat,
+  linear-gradient(#EFEAE0, #EFEAE0) 100% 100% / 9px 2px no-repeat, linear-gradient(#EFEAE0, #EFEAE0) 100% 100% / 2px 9px no-repeat,
+  radial-gradient(circle, #D7301F 0 3px, transparent 3.5px) center / 100% 100% no-repeat; transition: opacity .2s, width .25s var(--courbe), height .25s var(--courbe), left .25s var(--courbe), top .25s var(--courbe); filter: drop-shadow(0 0 1px rgba(0, 0, 0, .9)); }
+.curseur.curseur-lien { width: 50px; height: 50px; left: -25px; top: -25px; }
+@media (max-width: 760px) {
+  .claquette-zone { place-items: end center; margin-inline: calc(-1 * var(--gouttiere)); width: auto; }
+}
+@media (max-width: 760px) { .claquette-scene { row-gap: 30px; } }
+/* Fluidité : les éléments qui bougent en continu ont leur propre calque. */
+.couloir .mur { will-change: transform; }
+.couloir .affiche-media { box-shadow: 0 14px 28px rgba(0, 0, 0, .5), 0 0 0 8px #0F0E0D; }
+.banc-tete { will-change: transform; }
+.moniteur-rec, .moniteur-format { font-size: .85rem; }
+@media (max-width: 760px) { .moniteur-rec, .moniteur-format { font-size: .8rem; } }

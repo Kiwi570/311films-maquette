@@ -46,16 +46,6 @@ export default (c) => {
   </div>
 </section>
 
-<section class="jk-marques" id="marques" data-visuel>
-  <div class="conteneur jk-marques-grille">
-    <div>
-      <h2 data-anime="lignes">${c.t('jean.marques.titre')}</h2>
-      <p data-anime="mots">${c.t('jean.marques.texte')}</p>
-    </div>
-    <ul class="jk-marques-liste" data-anime="cascade">${C['jean.marques.liste'].map((m) => html`<li>${m}</li>`)}</ul>
-  </div>
-</section>
-
 <section class="carte-visite-section fond-sombre2" id="appel">
   <div class="conteneur carte-visite-grille">
     <div>
